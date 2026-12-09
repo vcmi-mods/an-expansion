@@ -12,14 +12,50 @@
 	],
 
 	"trueType" : {
-		"BIGFONT" : { "file" : "heroes.ttf", "size" : 20, "noShadow": true },
-		"CALLI10R" : { "file" : "heroes.ttf", "size" : 12, "noShadow" : true },
-		"CREDITS" : { "file" : "heroes.ttf", "size" : 25, "noShadow" : true },
-		"HISCORE" : { "file" : "heroes.ttf", "size" : 18, "noShadow" : true },
-		"MEDFONT" : { "file" : "heroes.ttf", "size" : 16, "noShadow" : true },
-		"SMALFONT" : { "file" : "heroes.ttf", "size" : 13, "noShadow" : true },
-		"TIMES08R" : { "file" : "heroes.ttf", "size" : 9, "noShadow" : true },
-		"TINY" : { "file" : "heroes.ttf", "size" : 9, "noShadow" : true },
-		"VERD10B" : { "file" : "heroes.ttf", "size" : 13, "noShadow" : true }
+		"BIGFONT" : {
+			"file" : "heroes.ttf",
+			"size" : 20,
+			"noShadow" : true
+		},
+		"CALLI10R" : {
+			"file" : "heroes.ttf",
+			"size" : 12,
+			"noShadow" : true
+		},
+		"CREDITS" : {
+			"file" : "heroes.ttf",
+			"size" : 25,
+			"noShadow" : true
+		},
+		"HISCORE" : {
+			"file" : "heroes.ttf",
+			"size" : 18,
+			"noShadow" : true
+		},
+		"MEDFONT" : {
+			"file" : "heroes.ttf",
+			"size" : 16,
+			"noShadow" : true
+		},
+		"SMALFONT" : {
+			"file" : "heroes.ttf",
+			"size" : 13,
+			"noShadow" : true
+		},
+		"TIMES08R" : {
+			"file" : "heroes.ttf",
+			"size" : 9,
+			"noShadow" : true
+		},
+		"TINY" : {
+			"file" : "heroes.ttf",
+			"size" : 9,
+			"noShadow" : true
+		},
+		"VERD10B" : {
+			"file" : "heroes.ttf",
+			"size" : 13,
+			"noShadow" : true
+		}
 	}
 }

@@ -29,7 +29,7 @@
 	"mod.light-dark.name" : "Light & Dark",
 	"mod.light-dark.description" : "New experience for player",
 	"mod.light-dark.light.name" : "Light",
-	"mod.light-dark.light.description" : "Increase scouting range of heroes to 9, towns to 15, Lookout Tower to 30",
+	"mod.light-dark.light.description" : "Increase scouting range of heroes to 7, towns to 10, Lookout Tower to 25",
 	"mod.long-live-paletxtin.name" : "Long Live Peasant",
 	"mod.long-live-paletxtin.description" : "Peasants now have 2 hit points and damage 1 - 2",
 	"mod.modern-font.name" : "Modern Font",
@@ -89,5 +89,7 @@
 	"mod.war-machine.war-machine-2.name" : "War Machine 2",
 	"mod.war-machine.war-machine-2.description" : "Enhanced war machines 2",
 	"mod.witch-hut.name" : "Witch Hut",
-	"mod.witch-hut.description" : "Witch hut can teach high level skill"
+	"mod.witch-hut.description" : "Witch hut can teach high level skill",
+	"mod.light-dark.dark.name" : "Dark",
+	"mod.light-dark.dark.description" : "Bots produce the shroud around heroes, towns and map"
 }
