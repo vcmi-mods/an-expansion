@@ -28,7 +28,7 @@
 		}
 	},
 
-	"hota.bulwark:shaman" : {
+	"hota.bulwark:grandshaman" : {
 		"abilities" : {
 			"earn" : {
 				"type" : "GENERATE_RESOURCE",

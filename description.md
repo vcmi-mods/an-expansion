@@ -36,6 +36,7 @@ Tướng 1 số thành có thể tạo tài nguyên:
 
 ## Sáng & Tối
 - Sáng: Tăng tầm nhìn của tướng, thành
+- Tối: Máy tạo màn sương xung quanh tướng, thành và bản đồ
 
 
 # english
@@ -76,3 +77,4 @@ Hero of some factions can earn resources:
 
 ## Light & Dark
 - Light: Increase scouting range of heroes, towns
+- Dark: Bots produce the shroud around heroes, towns and map
