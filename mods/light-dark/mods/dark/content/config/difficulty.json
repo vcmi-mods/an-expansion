@@ -1,0 +1,77 @@
+{
+	"ai" : {
+		"pawn" : {
+			"globalBonuses" : [
+				{
+					"type" : "DARKNESS",
+					"val" : 10,
+					"sourceType" : "OTHER"
+				}
+			]
+		},
+
+		"knight" : {
+			"globalBonuses" : [
+				{
+					"type" : "DARKNESS",
+					"val" : 10,
+					"sourceType" : "OTHER"
+				},
+
+				{
+					"type" : "FULL_MAP_DARKNESS",
+					"addInfo" : 28,
+					"sourceType" : "OTHER"
+				}
+			]
+		},
+
+		"rook" : {
+			"globalBonuses" : [
+				{
+					"type" : "DARKNESS",
+					"val" : 10,
+					"sourceType" : "OTHER"
+				},
+
+				{
+					"type" : "FULL_MAP_DARKNESS",
+					"addInfo" : 21,
+					"sourceType" : "OTHER"
+				}
+			]
+		},
+
+		"queen" : {
+			"globalBonuses" : [
+				{
+					"type" : "DARKNESS",
+					"val" : 10,
+					"sourceType" : "OTHER"
+				},
+
+				{
+					"type" : "FULL_MAP_DARKNESS",
+					"addInfo" : 14,
+					"sourceType" : "OTHER"
+				}
+			]
+		},
+
+		"king" : {
+			"globalBonuses" : [
+				{
+					"type" : "DARKNESS",
+					"val" : 15,
+					"sourceType" : "OTHER"
+				},
+
+				{
+					"type" : "FULL_MAP_DARKNESS",
+					"addInfo" : 7,
+					"sourceType" : "OTHER"
+				}
+			]
+		}
+	}
+}

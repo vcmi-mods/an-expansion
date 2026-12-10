@@ -14,56 +14,48 @@
 	"trueType" : {
 		"BIGFONT" : {
 			"file" : "heroes.ttf",
-			"size" : 22,
-			"blend" : true
+			"size" : 20,
+			"noShadow" : true
 		},
-
 		"CALLI10R" : {
 			"file" : "heroes.ttf",
-			"size" : 10,
-			"blend" : true
+			"size" : 12,
+			"noShadow" : true
 		},
-
 		"CREDITS" : {
 			"file" : "heroes.ttf",
-			"size" : 28,
-			"blend" : true
+			"size" : 25,
+			"noShadow" : true
 		},
-
 		"HISCORE" : {
 			"file" : "heroes.ttf",
-			"size" : 13,
-			"blend" : true
+			"size" : 18,
+			"noShadow" : true
 		},
-
 		"MEDFONT" : {
 			"file" : "heroes.ttf",
 			"size" : 16,
-			"blend" : true
+			"noShadow" : true
 		},
-
 		"SMALFONT" : {
 			"file" : "heroes.ttf",
 			"size" : 13,
-			"blend" : true
+			"noShadow" : true
 		},
-
 		"TIMES08R" : {
 			"file" : "heroes.ttf",
-			"size" : 11,
-			"blend" : true
+			"size" : 9,
+			"noShadow" : true
 		},
-
 		"TINY" : {
 			"file" : "heroes.ttf",
-			"size" : 10,
-			"blend" : true
+			"size" : 9,
+			"noShadow" : true
 		},
-
 		"VERD10B" : {
 			"file" : "heroes.ttf",
 			"size" : 13,
-			"blend" : true
+			"noShadow" : true
 		}
 	}
 }

@@ -1,0 +1,70 @@
+{
+	"name" : "Dark",
+	"description" : "Bots produce the shroud around heroes, towns and map",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"contact" : "https://vudachoangan.com",
+	"modType" : "AI",
+	"keepDisabled" : true,
+
+	"conflicts" : [
+		"an-expansion.light-dark.light"
+	],
+
+	"changelog" : {
+		"pawn" : [
+			"Cover 10 square radius around heroes and towns"
+		],
+
+		"knight" : [
+			"Cover 10 square radius around heroes and towns",
+			"Cover full map every 28 days (1 month)"
+		],
+
+		"rook" : [
+			"Cover 10 square radius around heroes and towns",
+			"Cover full map every 21 days (3 weeks)"
+		],
+
+		"queen" : [
+			"Cover 10 square radius around heroes and towns",
+			"Cover full map every 14 days (2 weeks)"
+		],
+
+		"king" : [
+			"Cover 15 square radius around heroes and towns",
+			"Cover full map every 7 days (1 week)"
+		]
+	},
+
+	"vietnamese" : {
+		"name" : "Tối",
+		"description" : "Máy tạo màn sương xung quanh tướng, thành và bản đồ",
+		"author" : "Vũ Đắc Hoàng Ân",
+		"changelog" : {
+			"Tốt" : [
+				"Phủ bán kính 10 ô xung quanh tướng và thành"
+			],
+
+			"Mã" : [
+				"Phủ bán kính 10 ô xung quanh tướng và thành",
+				"Phủ toàn bản đồ mỗi 28 ngày (1 tháng)"
+			],
+
+			"Xe" : [
+				"Phủ bán kính 10 ô xung quanh tướng và thành",
+				"Phủ toàn bản đồ mỗi 21 ngày (3 tuần)"
+			],
+
+			"Hậu" : [
+				"Phủ bán kính 10 ô xung quanh tướng và thành",
+				"Phủ toàn bản đồ mỗi 14 ngày (2 tuần)"
+			],
+
+			"Vua" : [
+				"Phủ bán kính 15 ô xung quanh tướng và thành",
+				"Phủ toàn bản đồ mỗi 7 ngày (1 tuần)"
+			]
+		}
+	}
+}

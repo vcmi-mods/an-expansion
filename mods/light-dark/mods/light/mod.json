@@ -1,25 +1,29 @@
 {
 	"name" : "Light",
-	"description" : "Increase scouting range of heroes to 9, towns to 15, Lookout Tower to 30",
+	"description" : "Increase scouting range of heroes to 7, towns to 10, Lookout Tower to 25",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Mechanics",
 	"keepDisabled" : true,
 
+	"conflicts" : [
+		"an-expansion.light-dark.dark"
+	],
+
 	"vietnamese" : {
 		"name" : "Sáng",
-		"description" : "Tăng tầm nhìn của tướng lên 9, các thành lên 15, Tháp Quan Sát lên 30",
+		"description" : "Tăng tầm nhìn của tướng lên 7, các thành lên 10, Tháp Quan Sát lên 25",
 		"author" : "Vũ Đắc Hoàng Ân"
 	},
 
 	"settings" : {
 		"heroes" : {
-			"baseScoutingRange" : 9
+			"baseScoutingRange" : 7
 		},
 
 		"towns" : {
-			"baseScoutingRange" : 15
+			"baseScoutingRange" : 10
 		}
 	}
 }

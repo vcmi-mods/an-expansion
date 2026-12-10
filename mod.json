@@ -42,6 +42,9 @@
 		}
 	},
 	"changelog" : {
+		"3.4.4" : [
+			"Add Dark"
+		],
 		"3.4.3" : [
 			"Heroes now have up to 16 skills",
 			"Rebalance skills",
@@ -84,6 +87,9 @@
 		"name" : "An's Expansion",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"changelog" : {
+			"3.4.4" : [
+				"Thêm Tối"
+			],
 			"3.4.3" : [
 				"Tướng có 16 kĩ năng",
 				"Cân bằng kĩ năng",
