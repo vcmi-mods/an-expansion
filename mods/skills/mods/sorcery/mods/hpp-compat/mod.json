@@ -13,7 +13,7 @@
 	],
 	"english" : {
 		"translations" : [
-			"translation/ans-hpp-compat/english.json"
+			"translation/ans-hpp-compat/ans-hpp-english.json"
 		]
 	}
 }
