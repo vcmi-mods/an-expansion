@@ -1,87 +1,87 @@
 {
-	"an-expansion.skills.warfare:warfare": {
-		"basic": {
-			"effects": {
-				"hppFirstAidTentCap": {
-					"limiters": [
+	"an-expansion.skills.warfare:warfare" : {
+		"basic" : {
+			"effects" : {
+				"hppFirstAidTentCap" : {
+					"limiters" : [
 						"anyOf",
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:firstAidTent"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
 						}
 					]
 				}
 			}
 		},
-		"advanced": {
-			"effects": {
-				"hppFirstAidTentCap": {
-					"limiters": [
+		"advanced" : {
+			"effects" : {
+				"hppFirstAidTentCap" : {
+					"limiters" : [
 						"anyOf",
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:firstAidTent"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
 						}
 					]
 				}
 			}
 		},
-		"expert": {
-			"effects": {
-				"hppFirstAidTentCap": {
-					"limiters": [
+		"expert" : {
+			"effects" : {
+				"hppFirstAidTentCap" : {
+					"limiters" : [
 						"anyOf",
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:firstAidTent"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel2"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel3"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel4"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent:tentLevel5"
 						}
 					]
 				}

@@ -1,14 +1,14 @@
 {
-  "courtyard:aristocrat": {
-    "secondarySkills": {
-      "logistics": 0,
-      "pathfinding": 0
-    }
-  },
-  "courtyard:philosopher": {
-    "secondarySkills": {
-      "logistics": 0,
-      "pathfinding": 0
-    }
-  }
+	"courtyard:aristocrat" : {
+		"secondarySkills" : {
+			"logistics" : 0,
+			"pathfinding" : 0
+		}
+	},
+	"courtyard:philosopher" : {
+		"secondarySkills" : {
+			"logistics" : 0,
+			"pathfinding" : 0
+		}
+	}
 }

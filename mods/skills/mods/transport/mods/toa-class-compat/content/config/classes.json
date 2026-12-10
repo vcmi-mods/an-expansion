@@ -1,38 +1,38 @@
 {
-	"tears-of-ashan:plaguespreader": {
-		"secondarySkills": {
-			"pathfinding": 0,
-			"logistics": 0
+	"tears-of-ashan:plaguespreader" : {
+		"secondarySkills" : {
+			"pathfinding" : 0,
+			"logistics" : 0
 		}
 	},
-	"tears-of-ashan:deathKnightNew": {
-		"secondarySkills": {
-			"logistics": 0,
-			"pathfinding": 0
+	"tears-of-ashan:deathKnightNew" : {
+		"secondarySkills" : {
+			"logistics" : 0,
+			"pathfinding" : 0
 		}
 	},
-	"tears-of-ashan:gatekeeperSuccubusSpec": {
-		"secondarySkills": {
-			"pathfinding": 0,
-			"logistics": 0
+	"tears-of-ashan:gatekeeperSuccubusSpec" : {
+		"secondarySkills" : {
+			"pathfinding" : 0,
+			"logistics" : 0
 		}
 	},
-	"tears-of-ashan:gatekeeperDevilSpec": {
-		"secondarySkills": {
-			"pathfinding": 0,
-			"logistics": 0
+	"tears-of-ashan:gatekeeperDevilSpec" : {
+		"secondarySkills" : {
+			"pathfinding" : 0,
+			"logistics" : 0
 		}
 	},
-	"tears-of-ashan:gatekeeper": {
-		"secondarySkills": {
-			"pathfinding": 0,
-			"logistics": 0
+	"tears-of-ashan:gatekeeper" : {
+		"secondarySkills" : {
+			"pathfinding" : 0,
+			"logistics" : 0
 		}
 	},
-	"tears-of-ashan:gatekeeperNightmareSpec": {
-		"secondarySkills": {
-			"pathfinding": 0,
-			"logistics": 0
+	"tears-of-ashan:gatekeeperNightmareSpec" : {
+		"secondarySkills" : {
+			"pathfinding" : 0,
+			"logistics" : 0
 		}
 	}
 }

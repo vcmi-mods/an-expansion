@@ -1,13 +1,13 @@
 {
-	"tears-of-ashan.toa-dwarven-bulwark:53svea": {
-		"skills": [
+	"tears-of-ashan.toa-dwarven-bulwark:53svea" : {
+		"skills" : [
 			{
-				"skill": "tears-of-ashan:runelore",
-				"level": "basic"
+				"skill" : "tears-of-ashan:runelore",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			}
 		]
 	}

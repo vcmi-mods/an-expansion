@@ -1,74 +1,74 @@
 {
-	"core:birdOfPerception": {
-		"bonuses": {
-			"eagleEye": {
-				"limiters": [
+	"core:birdOfPerception" : {
+		"bonuses" : {
+			"eagleEye" : {
+				"limiters" : [
 					"anyOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
-						"bonusSourceType": "SECONDARY_SKILL",
-						"bonusSourceID": "learning"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "learning"
 					},
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
-						"bonusSourceType": "SECONDARY_SKILL",
-						"bonusSourceID": "eagleEye"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "eagleEye"
 					}
 				]
 			}
 		},
-		"text": {
-			"description": "{Bird of Perception}\n\nAdds {5} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye."
+		"text" : {
+			"description" : "{Bird of Perception}\n\nAdds {5} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye."
 		}
 	},
-	"core:stoicWatchman": {
-		"bonuses": {
-			"eagleEye": {
-				"limiters": [
+	"core:stoicWatchman" : {
+		"bonuses" : {
+			"eagleEye" : {
+				"limiters" : [
 					"anyOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
-						"bonusSourceType": "SECONDARY_SKILL",
-						"bonusSourceID": "learning"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "learning"
 					},
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
-						"bonusSourceType": "SECONDARY_SKILL",
-						"bonusSourceID": "eagleEye"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "eagleEye"
 					}
 				]
 			}
 		},
-		"text": {
-			"description": "{Stoic Watchman}\n\nAdds {10} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye."
+		"text" : {
+			"description" : "{Stoic Watchman}\n\nAdds {10} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye."
 		}
 	},
-	"core:emblemOfCognizance": {
-		"bonuses": {
-			"eagleEye": {
-				"limiters": [
+	"core:emblemOfCognizance" : {
+		"bonuses" : {
+			"eagleEye" : {
+				"limiters" : [
 					"anyOf",
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
-						"bonusSourceType": "SECONDARY_SKILL",
-						"bonusSourceID": "learning"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "learning"
 					},
 					{
-						"type": "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType": "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
-						"bonusSourceType": "SECONDARY_SKILL",
-						"bonusSourceID": "eagleEye"
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "eagleEye"
 					}
 				]
 			}
 		},
-		"text": {
-			"description": "{Emblem of Cognizance}\n\nAdds {15} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye."
+		"text" : {
+			"description" : "{Emblem of Cognizance}\n\nAdds {15} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye."
 		}
 	}
 }

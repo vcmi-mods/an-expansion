@@ -1,14 +1,14 @@
 {
-	"name": "Transport — The Great Expansion compatibility",
-	"description": "Replaces obsolete starting Logistics and Pathfinding with Transport; preserves other starting skills and specialties.",
-	"version": "1.0.0",
-	"author": "An’s Expansion compatibility contributors",
-	"modType": "Compatibility",
-	"keepDisabled": true,
-	"depends": [
+	"name" : "Transport — The Great Expansion compatibility",
+	"description" : "Replaces obsolete starting Logistics and Pathfinding with Transport; preserves other starting skills and specialties.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
 		"the-great-expansion"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/heroes.json"
 	]
 }

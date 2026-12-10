@@ -1,0 +1,11 @@
+{
+	"hero.core.gem.specialty.description" : "Improves the creature Health bonus granted by Warfare while equipped with a First Aid Tent.",
+	"hero.core.gem.specialty.name" : "Warfare",
+	"hero.core.gem.specialty.tooltip" : "Secondary skill bonus: Warfare (Health).",
+	"hero.core.rion.specialty.description" : "Improves the creature Health bonus granted by Warfare while equipped with a First Aid Tent.",
+	"hero.core.rion.specialty.name" : "Warfare",
+	"hero.core.rion.specialty.tooltip" : "Secondary skill bonus: Warfare (Health).",
+	"hero.core.verdish.specialty.description" : "Improves the creature Health bonus granted by Warfare while equipped with a First Aid Tent.",
+	"hero.core.verdish.specialty.name" : "Warfare",
+	"hero.core.verdish.specialty.tooltip" : "Secondary skill bonus: Warfare (Health)."
+}

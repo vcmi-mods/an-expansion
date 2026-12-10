@@ -1,9 +1,9 @@
 {
-  "hohch.antagonists:chro_kurl": {
-    "skills": {
-      "modify@2": {
-        "skill": "an-expansion.skills.warfare:warfare"
-      }
-    }
-  }
+	"hohch.antagonists:chro_kurl" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "an-expansion.skills.warfare:warfare"
+			}
+		}
+	}
 }

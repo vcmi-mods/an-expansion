@@ -1,64 +1,64 @@
 {
-	"an-expansion.skills.warfare:warfare": {
-		"basic": {
-			"effects": {
-				"hppFirstAidTentCap": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"valueType": "AT_MOST",
-					"propagator": "ARMY",
-					"val": 40,
-					"limiters": [
+	"an-expansion.skills.warfare:warfare" : {
+		"basic" : {
+			"effects" : {
+				"hppFirstAidTentCap" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"valueType" : "AT_MOST",
+					"propagator" : "ARMY",
+					"val" : 40,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:firstAidTent",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent",
+							"includeUpgrades" : true
 						}
 					]
 				}
 			}
 		},
-		"advanced": {
-			"effects": {
-				"hppFirstAidTentCap": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"valueType": "AT_MOST",
-					"propagator": "ARMY",
-					"val": 30,
-					"limiters": [
+		"advanced" : {
+			"effects" : {
+				"hppFirstAidTentCap" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"valueType" : "AT_MOST",
+					"propagator" : "ARMY",
+					"val" : 30,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:firstAidTent",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent",
+							"includeUpgrades" : true
 						}
 					]
 				}
 			}
 		},
-		"expert": {
-			"effects": {
-				"hppFirstAidTentCap": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"valueType": "AT_MOST",
-					"propagator": "ARMY",
-					"val": 20,
-					"limiters": [
+		"expert" : {
+			"effects" : {
+				"hppFirstAidTentCap" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"valueType" : "AT_MOST",
+					"propagator" : "ARMY",
+					"val" : 20,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:firstAidTent",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent",
+							"includeUpgrades" : true
 						}
 					]
 				},
-				"hppFirstAidCartCap": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"valueType": "AT_MOST",
-					"propagator": "ARMY",
-					"val": 20,
-					"limiters": [
+				"hppFirstAidCartCap" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"valueType" : "AT_MOST",
+					"propagator" : "ARMY",
+					"val" : 20,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:ammoCart",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ammoCart",
+							"includeUpgrades" : true
 						}
 					]
 				}

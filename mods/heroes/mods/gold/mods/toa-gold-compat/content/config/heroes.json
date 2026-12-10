@@ -1,141 +1,141 @@
 {
-	"core:caitlin": {
-		"specialty": {
-			"bonuses": {
-				"gold": {
-					"val": 450
+	"core:caitlin" : {
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"val" : 450
 				},
-				"more": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "resource.gold",
-					"val": 50,
-					"updater": "TIMES_HERO_LEVEL"
+				"more" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
 			}
 		}
 	},
-	"core:jenova": {
-		"specialty": {
-			"bonuses": {
-				"gold": {
-					"val": 450
+	"core:jenova" : {
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"val" : 450
 				},
-				"more": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "resource.gold",
-					"val": 50,
-					"updater": "TIMES_HERO_LEVEL"
+				"more" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
 			}
 		}
 	},
-	"core:aine": {
-		"specialty": {
-			"bonuses": {
-				"gold": {
-					"val": 450
+	"core:aine" : {
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"val" : 450
 				},
-				"more": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "resource.gold",
-					"val": 50,
-					"updater": "TIMES_HERO_LEVEL"
+				"more" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
 			}
 		}
 	},
-	"core:octavia": {
-		"specialty": {
-			"bonuses": {
-				"gold": {
-					"val": 450
+	"core:octavia" : {
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"val" : 450
 				},
-				"more": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "resource.gold",
-					"val": 50,
-					"updater": "TIMES_HERO_LEVEL"
+				"more" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
 			}
 		}
 	},
-	"core:clavius": {
-		"specialty": {
-			"bonuses": {
-				"gold": {
-					"val": 450
+	"core:clavius" : {
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"val" : 450
 				},
-				"more": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "resource.gold",
-					"val": 50,
-					"updater": "TIMES_HERO_LEVEL"
+				"more" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
 			}
 		}
 	},
-	"core:damacon": {
-		"specialty": {
-			"bonuses": {
-				"gold": {
-					"val": 450
+	"core:damacon" : {
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"val" : 450
 				},
-				"more": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "resource.gold",
-					"val": 50,
-					"updater": "TIMES_HERO_LEVEL"
+				"more" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
 			}
 		}
 	},
-	"core:grindan": {
-		"specialty": {
-			"bonuses": {
-				"gold": {
-					"val": 450
+	"core:grindan" : {
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"val" : 450
 				},
-				"more": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "resource.gold",
-					"val": 50,
-					"updater": "TIMES_HERO_LEVEL"
+				"more" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level."
 			}
 		}
 	}

@@ -1,13 +1,13 @@
 {
-	"core:torosar": {
-		"skills": [
+	"core:torosar" : {
+		"skills" : [
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			},
 			{
-				"skill": "core:tactics",
-				"level": "basic"
+				"skill" : "core:tactics",
+				"level" : "basic"
 			}
 		]
 	}

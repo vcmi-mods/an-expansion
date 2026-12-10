@@ -1,12 +1,12 @@
 {
-	"tears-of-ashan.toa-cathedral-town:inquisitorClass": {
-		"secondarySkills": {
-			"eagleEye": 0
+	"tears-of-ashan.toa-cathedral-town:inquisitorClass" : {
+		"secondarySkills" : {
+			"eagleEye" : 0
 		}
 	},
-	"tears-of-ashan.toa-cathedral-town:chaplainClass": {
-		"secondarySkills": {
-			"eagleEye": 0
+	"tears-of-ashan.toa-cathedral-town:chaplainClass" : {
+		"secondarySkills" : {
+			"eagleEye" : 0
 		}
 	}
 }

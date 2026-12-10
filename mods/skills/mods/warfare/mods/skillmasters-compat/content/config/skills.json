@@ -1,35 +1,35 @@
 {
-  "an-expansion.skills.warfare:warfare": {
-    "base": {
-      "effects": {
-        "exHeroesArtilleryMastery": {
-          "type": "skillmasters:SEVENDOR_ARTILLERY_MASTERY",
-          "val": 0,
-          "hidden": true,
-          "valueType": "BASE_NUMBER"
-        }
-      }
-    },
-    "basic": {
-      "effects": {
-        "exHeroesArtilleryMastery": {
-          "val": 1
-        }
-      }
-    },
-    "advanced": {
-      "effects": {
-        "exHeroesArtilleryMastery": {
-          "val": 2
-        }
-      }
-    },
-    "expert": {
-      "effects": {
-        "exHeroesArtilleryMastery": {
-          "val": 3
-        }
-      }
-    }
-  }
+	"an-expansion.skills.warfare:warfare" : {
+		"base" : {
+			"effects" : {
+				"exHeroesArtilleryMastery" : {
+					"type" : "skillmasters:SEVENDOR_ARTILLERY_MASTERY",
+					"val" : 0,
+					"hidden" : true,
+					"valueType" : "BASE_NUMBER"
+				}
+			}
+		},
+		"basic" : {
+			"effects" : {
+				"exHeroesArtilleryMastery" : {
+					"val" : 1
+				}
+			}
+		},
+		"advanced" : {
+			"effects" : {
+				"exHeroesArtilleryMastery" : {
+					"val" : 2
+				}
+			}
+		},
+		"expert" : {
+			"effects" : {
+				"exHeroesArtilleryMastery" : {
+					"val" : 3
+				}
+			}
+		}
+	}
 }

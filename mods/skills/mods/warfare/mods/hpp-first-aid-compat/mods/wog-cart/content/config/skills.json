@@ -1,29 +1,29 @@
 {
-	"an-expansion.skills.warfare:warfare": {
-		"expert": {
-			"effects": {
-				"hppFirstAidCartCap": {
-					"limiters": [
+	"an-expansion.skills.warfare:warfare" : {
+		"expert" : {
+			"effects" : {
+				"hppFirstAidCartCap" : {
+					"limiters" : [
 						"anyOf",
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:ammoCart"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ammoCart"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
 						},
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
 						}
 					]
 				}

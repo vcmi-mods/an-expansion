@@ -1,16 +1,16 @@
 {
-	"tears-of-ashan.toa-sanctuary-town:monkClass": {
-		"secondarySkills": {
-			"artillery": 0,
-			"ballistics": 0,
-			"firstAid": 0
+	"tears-of-ashan.toa-sanctuary-town:monkClass" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
 		}
 	},
-	"tears-of-ashan.toa-sanctuary-town:samuraiClass": {
-		"secondarySkills": {
-			"artillery": 0,
-			"ballistics": 0,
-			"firstAid": 0
+	"tears-of-ashan.toa-sanctuary-town:samuraiClass" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
 		}
 	}
 }

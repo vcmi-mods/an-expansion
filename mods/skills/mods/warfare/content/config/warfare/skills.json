@@ -52,7 +52,12 @@
 
 				"xtra" : {
 					"type" : "ADDITIONAL_ATTACK",
-					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "core:ballista" } ],
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista"
+						}
+					],
 					"valueType" : "BASE_NUMBER"
 				},
 

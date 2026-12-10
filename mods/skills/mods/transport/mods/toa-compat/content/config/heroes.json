@@ -1,85 +1,85 @@
 {
-	"tears-of-ashan:01tempest": {
-		"skills": [
+	"tears-of-ashan:01tempest" : {
+		"skills" : [
 			{
-				"skill": "airMagic",
-				"level": "basic"
+				"skill" : "airMagic",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.transport:transport",
-				"level": "basic"
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:02raelag": {
-		"skills": [
+	"tears-of-ashan:02raelag" : {
+		"skills" : [
 			{
-				"skill": "an-expansion.skills.transport:transport",
-				"level": "basic"
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
 			},
 			{
-				"skill": "sorcery",
-				"level": "basic"
+				"skill" : "sorcery",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:02urghat": {
-		"skills": [
+	"tears-of-ashan:02urghat" : {
+		"skills" : [
 			{
-				"skill": "an-expansion.skills.transport:transport",
-				"level": "basic"
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
 			},
 			{
-				"skill": "scouting",
-				"level": "basic"
+				"skill" : "scouting",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:07gerhart": {
-		"skills": [
+	"tears-of-ashan:07gerhart" : {
+		"skills" : [
 			{
-				"skill": "leadership",
-				"level": "basic"
+				"skill" : "leadership",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.transport:transport",
-				"level": "basic"
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:51dirael": {
-		"skills": [
+	"tears-of-ashan:51dirael" : {
+		"skills" : [
 			{
-				"skill": "earthMagic",
-				"level": "basic"
+				"skill" : "earthMagic",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.transport:transport",
-				"level": "basic"
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:52ludmilla": {
-		"skills": [
+	"tears-of-ashan:52ludmilla" : {
+		"skills" : [
 			{
-				"skill": "necromancy",
-				"level": "basic"
+				"skill" : "necromancy",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.transport:transport",
-				"level": "basic"
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
 			}
 		]
 	},
-	"core:monere": {
-		"specialty#override": {
-			"secondary": "an-expansion.skills.transport:transport"
+	"core:monere" : {
+		"specialty#override" : {
+			"secondary" : "an-expansion.skills.transport:transport"
 		},
-		"texts": {
-			"specialty": {
-				"name": "Transport",
-				"description": "Receives a 5% per level bonus to the movement point bonus of Transport.",
-				"tooltip": "Secondary Skill Bonus: Transport"
+		"texts" : {
+			"specialty" : {
+				"name" : "Transport",
+				"description" : "Receives a 5% per level bonus to the movement point bonus of Transport.",
+				"tooltip" : "Secondary Skill Bonus: Transport"
 			}
 		}
 	}

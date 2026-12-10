@@ -1,14 +1,14 @@
 {
-	"tears-of-ashan.toa-sanctuary-town:monkClass": {
-		"secondarySkills": {
-			"logistics": 0,
-			"pathfinding": 0
+	"tears-of-ashan.toa-sanctuary-town:monkClass" : {
+		"secondarySkills" : {
+			"logistics" : 0,
+			"pathfinding" : 0
 		}
 	},
-	"tears-of-ashan.toa-sanctuary-town:samuraiClass": {
-		"secondarySkills": {
-			"logistics": 0,
-			"pathfinding": 0
+	"tears-of-ashan.toa-sanctuary-town:samuraiClass" : {
+		"secondarySkills" : {
+			"logistics" : 0,
+			"pathfinding" : 0
 		}
 	}
 }

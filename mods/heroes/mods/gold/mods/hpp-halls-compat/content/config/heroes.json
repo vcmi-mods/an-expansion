@@ -1,82 +1,82 @@
 {
-	"core:octavia": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:octavia" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	},
-	"core:nagash": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:nagash" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	},
-	"core:jenova": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:jenova" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	},
-	"core:grindan": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:grindan" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	},
-	"core:gelare": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:gelare" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	},
-	"core:damacon": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:damacon" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	},
-	"core:clavius": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:clavius" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	},
-	"core:caitlin": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:caitlin" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	},
-	"core:aine": {
-		"texts": {
-			"specialty": {
-				"name": "Gold",
-				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
-				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+	"core:aine" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip" : "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
 			}
 		}
 	}

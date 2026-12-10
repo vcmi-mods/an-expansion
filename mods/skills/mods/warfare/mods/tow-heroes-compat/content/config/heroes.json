@@ -1,9 +1,9 @@
 {
-  "tides-of-war.heroes:mdtVerstan": {
-    "skills": {
-      "modify@2": {
-        "skill": "an-expansion.skills.warfare:warfare"
-      }
-    }
-  }
+	"tides-of-war.heroes:mdtVerstan" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "an-expansion.skills.warfare:warfare"
+			}
+		}
+	}
 }

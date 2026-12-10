@@ -1,218 +1,218 @@
 {
-	"an-expansion.skills.warfare:warfare": {
-		"basic": {
-			"effects": {
-				"marker_ballista": {
-					"type": "MAGIC_SCHOOL_SKILL",
-					"subtype": "spellSchool.air",
-					"valueType": "BASE_NUMBER",
-					"propagator": "ARMY",
-					"val": 1,
-					"limiters": [
+	"an-expansion.skills.warfare:warfare" : {
+		"basic" : {
+			"effects" : {
+				"marker_ballista" : {
+					"type" : "MAGIC_SCHOOL_SKILL",
+					"subtype" : "spellSchool.air",
+					"valueType" : "BASE_NUMBER",
+					"propagator" : "ARMY",
+					"val" : 1,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:ballista"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista"
 						}
 					]
 				},
-				"marker_cannon": {
-					"type": "MAGIC_SCHOOL_SKILL",
-					"subtype": "spellSchool.air",
-					"valueType": "BASE_NUMBER",
-					"propagator": "ARMY",
-					"val": 1,
-					"limiters": [
+				"marker_cannon" : {
+					"type" : "MAGIC_SCHOOL_SKILL",
+					"subtype" : "spellSchool.air",
+					"valueType" : "BASE_NUMBER",
+					"propagator" : "ARMY",
+					"val" : 1,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "hota.cannon:cannon"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cannon:cannon"
 						}
 					]
 				},
-				"damageCapAmmoCartBallistaPath": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"propagator": "ARMY",
-					"val": 50,
-					"valueType": "AT_MOST",
-					"limiters": [
+				"damageCapAmmoCartBallistaPath" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"val" : 50,
+					"valueType" : "AT_MOST",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.ammoCart"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ammoCart"
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "MAGIC_SCHOOL_SKILL",
-							"bonusSubtype": "spellSchool.water",
-							"bonusMinValue": 1
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "MAGIC_SCHOOL_SKILL",
+							"bonusSubtype" : "spellSchool.water",
+							"bonusMinValue" : 1
 						}
 					]
 				},
-				"damageCapAmmoCartCannonPath": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"propagator": "ARMY",
-					"val": 40,
-					"valueType": "AT_MOST",
-					"limiters": [
+				"damageCapAmmoCartCannonPath" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"val" : 40,
+					"valueType" : "AT_MOST",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.ammoCart"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ammoCart"
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "MAGIC_SCHOOL_SKILL",
-							"bonusSubtype": "spellSchool.fire",
-							"bonusMinValue": 1
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "MAGIC_SCHOOL_SKILL",
+							"bonusSubtype" : "spellSchool.fire",
+							"bonusMinValue" : 1
 						}
 					]
 				},
-				"val4": {
-					"val": 40
+				"val4" : {
+					"val" : 40
 				},
-				"damageCapCannon": {
-					"val": 40
+				"damageCapCannon" : {
+					"val" : 40
 				}
 			}
 		},
-		"advanced": {
-			"effects": {
-				"marker_ballista": {
-					"type": "MAGIC_SCHOOL_SKILL",
-					"subtype": "spellSchool.air",
-					"valueType": "BASE_NUMBER",
-					"propagator": "ARMY",
-					"val": 2,
-					"limiters": [
+		"advanced" : {
+			"effects" : {
+				"marker_ballista" : {
+					"type" : "MAGIC_SCHOOL_SKILL",
+					"subtype" : "spellSchool.air",
+					"valueType" : "BASE_NUMBER",
+					"propagator" : "ARMY",
+					"val" : 2,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:ballista"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista"
 						}
 					]
 				},
-				"marker_cannon": {
-					"type": "MAGIC_SCHOOL_SKILL",
-					"subtype": "spellSchool.air",
-					"valueType": "BASE_NUMBER",
-					"propagator": "ARMY",
-					"val": 2,
-					"limiters": [
+				"marker_cannon" : {
+					"type" : "MAGIC_SCHOOL_SKILL",
+					"subtype" : "spellSchool.air",
+					"valueType" : "BASE_NUMBER",
+					"propagator" : "ARMY",
+					"val" : 2,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "hota.cannon:cannon"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cannon:cannon"
 						}
 					]
 				},
-				"damageCapAmmoCartBallistaPath": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"propagator": "ARMY",
-					"val": 40,
-					"valueType": "AT_MOST",
-					"limiters": [
+				"damageCapAmmoCartBallistaPath" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"val" : 40,
+					"valueType" : "AT_MOST",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.ammoCart"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ammoCart"
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "MAGIC_SCHOOL_SKILL",
-							"bonusSubtype": "spellSchool.water",
-							"bonusMinValue": 1
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "MAGIC_SCHOOL_SKILL",
+							"bonusSubtype" : "spellSchool.water",
+							"bonusMinValue" : 1
 						}
 					]
 				},
-				"damageCapAmmoCartCannonPath": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"propagator": "ARMY",
-					"val": 30,
-					"valueType": "AT_MOST",
-					"limiters": [
+				"damageCapAmmoCartCannonPath" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"val" : 30,
+					"valueType" : "AT_MOST",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.ammoCart"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ammoCart"
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "MAGIC_SCHOOL_SKILL",
-							"bonusSubtype": "spellSchool.fire",
-							"bonusMinValue": 1
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "MAGIC_SCHOOL_SKILL",
+							"bonusSubtype" : "spellSchool.fire",
+							"bonusMinValue" : 1
 						}
 					]
 				},
-				"val4": {
-					"val": 40
+				"val4" : {
+					"val" : 40
 				},
-				"damageCapCannon": {
-					"val": 30
+				"damageCapCannon" : {
+					"val" : 30
 				}
 			}
 		},
-		"expert": {
-			"effects": {
-				"marker_ballista": {
-					"type": "MAGIC_SCHOOL_SKILL",
-					"subtype": "spellSchool.air",
-					"valueType": "BASE_NUMBER",
-					"propagator": "ARMY",
-					"val": 3,
-					"limiters": [
+		"expert" : {
+			"effects" : {
+				"marker_ballista" : {
+					"type" : "MAGIC_SCHOOL_SKILL",
+					"subtype" : "spellSchool.air",
+					"valueType" : "BASE_NUMBER",
+					"propagator" : "ARMY",
+					"val" : 3,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:ballista"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista"
 						}
 					]
 				},
-				"marker_cannon": {
-					"type": "MAGIC_SCHOOL_SKILL",
-					"subtype": "spellSchool.air",
-					"valueType": "BASE_NUMBER",
-					"propagator": "ARMY",
-					"val": 3,
-					"limiters": [
+				"marker_cannon" : {
+					"type" : "MAGIC_SCHOOL_SKILL",
+					"subtype" : "spellSchool.air",
+					"valueType" : "BASE_NUMBER",
+					"propagator" : "ARMY",
+					"val" : 3,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "hota.cannon:cannon"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cannon:cannon"
 						}
 					]
 				},
-				"damageCapAmmoCartBallistaPath": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"propagator": "ARMY",
-					"val": 30,
-					"valueType": "AT_MOST",
-					"limiters": [
+				"damageCapAmmoCartBallistaPath" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"val" : 30,
+					"valueType" : "AT_MOST",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.ammoCart"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ammoCart"
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "MAGIC_SCHOOL_SKILL",
-							"bonusSubtype": "spellSchool.water",
-							"bonusMinValue": 1
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "MAGIC_SCHOOL_SKILL",
+							"bonusSubtype" : "spellSchool.water",
+							"bonusMinValue" : 1
 						}
 					]
 				},
-				"damageCapAmmoCartCannonPath": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"propagator": "ARMY",
-					"val": 20,
-					"valueType": "AT_MOST",
-					"limiters": [
+				"damageCapAmmoCartCannonPath" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"val" : 20,
+					"valueType" : "AT_MOST",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "creature.ammoCart"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ammoCart"
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "MAGIC_SCHOOL_SKILL",
-							"bonusSubtype": "spellSchool.fire",
-							"bonusMinValue": 1
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "MAGIC_SCHOOL_SKILL",
+							"bonusSubtype" : "spellSchool.fire",
+							"bonusMinValue" : 1
 						}
 					]
 				},
-				"val4": {
-					"val": 30
+				"val4" : {
+					"val" : 30
 				},
-				"damageCapCannon": {
-					"val": 20
+				"damageCapCannon" : {
+					"val" : 20
 				}
 			}
 		}

@@ -1,0 +1,11 @@
+{
+	"hero.core.dessa.specialty.description" : "Increases the land movement-point bonus from Transport by 5% per hero level.",
+	"hero.core.dessa.specialty.name" : "Transport",
+	"hero.core.dessa.specialty.tooltip" : "Secondary skill bonus: Transport.",
+	"hero.core.gunnar.specialty.description" : "Increases the land movement-point bonus from Transport by 5% per hero level.",
+	"hero.core.gunnar.specialty.name" : "Transport",
+	"hero.core.gunnar.specialty.tooltip" : "Secondary skill bonus: Transport.",
+	"hero.core.kyrre.specialty.description" : "Increases the land movement-point bonus from Transport by 5% per hero level.",
+	"hero.core.kyrre.specialty.name" : "Transport",
+	"hero.core.kyrre.specialty.tooltip" : "Secondary skill bonus: Transport."
+}

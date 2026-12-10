@@ -1,17 +1,17 @@
 {
-	"core:birdOfPerception": {
-		"text": {
-			"description": "{Bird of Perception}\n\nAdds {5} percentage points to post-victory spell learning. Learning already has a 100% chance to learn eligible spells with Obsolete Eagle Eye enabled."
+	"core:birdOfPerception" : {
+		"text" : {
+			"description" : "{Bird of Perception}\n\nAdds {5} percentage points to post-victory spell learning. Learning already has a 100% chance to learn eligible spells with Obsolete Eagle Eye enabled."
 		}
 	},
-	"core:stoicWatchman": {
-		"text": {
-			"description": "{Stoic Watchman}\n\nAdds {10} percentage points to post-victory spell learning. Learning already has a 100% chance to learn eligible spells with Obsolete Eagle Eye enabled."
+	"core:stoicWatchman" : {
+		"text" : {
+			"description" : "{Stoic Watchman}\n\nAdds {10} percentage points to post-victory spell learning. Learning already has a 100% chance to learn eligible spells with Obsolete Eagle Eye enabled."
 		}
 	},
-	"core:emblemOfCognizance": {
-		"text": {
-			"description": "{Emblem of Cognizance}\n\nAdds {15} percentage points to post-victory spell learning. Learning already has a 100% chance to learn eligible spells with Obsolete Eagle Eye enabled."
+	"core:emblemOfCognizance" : {
+		"text" : {
+			"description" : "{Emblem of Cognizance}\n\nAdds {15} percentage points to post-victory spell learning. Learning already has a 100% chance to learn eligible spells with Obsolete Eagle Eye enabled."
 		}
 	}
 }

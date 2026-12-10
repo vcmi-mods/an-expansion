@@ -1,23 +1,23 @@
 {
-  "hohch:chro_magnus": {
-    "skills": {
-      "modify@2": {
-        "skill": "an-expansion.skills.warfare:warfare"
-      }
-    }
-  },
-  "hohch:chro_rabarak": {
-    "skills": {
-      "modify@2": {
-        "skill": "an-expansion.skills.warfare:warfare"
-      }
-    }
-  },
-  "hohch:chro_zarm": {
-    "skills": {
-      "modify@1": {
-        "skill": "an-expansion.skills.warfare:warfare"
-      }
-    }
-  }
+	"hohch:chro_magnus" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "an-expansion.skills.warfare:warfare"
+			}
+		}
+	},
+	"hohch:chro_rabarak" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "an-expansion.skills.warfare:warfare"
+			}
+		}
+	},
+	"hohch:chro_zarm" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "an-expansion.skills.warfare:warfare"
+			}
+		}
+	}
 }

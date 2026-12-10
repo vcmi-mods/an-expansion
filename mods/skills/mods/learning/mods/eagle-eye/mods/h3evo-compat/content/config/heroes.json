@@ -1,13 +1,13 @@
 {
-	"core:ash": {
-		"skills": [
+	"core:ash" : {
+		"skills" : [
 			{
-				"skill": "wisdom",
-				"level": "basic"
+				"skill" : "wisdom",
+				"level" : "basic"
 			},
 			{
-				"skill": "fireMagic",
-				"level": "basic"
+				"skill" : "fireMagic",
+				"level" : "basic"
 			}
 		]
 	}

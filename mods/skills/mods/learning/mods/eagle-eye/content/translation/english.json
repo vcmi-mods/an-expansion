@@ -19,8 +19,5 @@
 	"hero.core.serena.specialty.tooltip" : "Secondary skill bonus: Learning (experience).",
 	"hero.core.tiva.specialty.description" : "Increases the experience bonus from Learning by 5% per hero level. Does not increase the spell-learning chance.",
 	"hero.core.tiva.specialty.name" : "Learning",
-	"hero.core.tiva.specialty.tooltip" : "Secondary skill bonus: Learning (experience).",
-	"skill.core.learning.description.advanced" : "{Advanced Learning}\n\nIncreases earned experience by {50%}. After a victory, learns eligible spells of levels 1–4 cast by the enemy, with a 100% chance, subject to Wisdom.",
-	"skill.core.learning.description.basic" : "{Basic Learning}\n\nIncreases earned experience by {25%}. After a victory, learns eligible spells of levels 1–3 cast by the enemy, with a 100% chance, subject to Wisdom.",
-	"skill.core.learning.description.expert" : "{Expert Learning}\n\nIncreases earned experience by {75%}. After a victory, learns eligible spells of levels 1–5 cast by the enemy, with a 100% chance, subject to Wisdom."
+	"hero.core.tiva.specialty.tooltip" : "Secondary skill bonus: Learning (experience)."
 }

@@ -1,20 +1,20 @@
 {
-	"name": "Learning — HotA Eagle Eye compatibility",
-	"description": "Restores HotA pre-battle spell learning and Eagle Eye artifacts when ANS merges Eagle Eye into Learning.",
-	"version": "1.0.0",
-	"author": "An’s Expansion compatibility contributors",
-	"modType": "Compatibility",
-	"keepDisabled": true,
-	"depends": [
+	"name" : "Learning — HotA Eagle Eye compatibility",
+	"description" : "Restores HotA pre-battle spell learning and Eagle Eye artifacts when ANS merges Eagle Eye into Learning.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
 		"hota.gamebalance.skills.eagleeye"
 	],
-	"softDepends": [
+	"softDepends" : [
 		"hota.gamebalance.skills.learning"
 	],
-	"skills": [
+	"skills" : [
 		"config/skills.json"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/artifacts.json"
 	]
 }

@@ -1,65 +1,65 @@
 {
-	"an-expansion.skills.warfare:warfare": {
-		"base": {
-			"effects": {
-				"toaAmmoCap": {
-					"type": "DAMAGE_RECEIVED_CAP",
-					"propagator": "ARMY",
-					"limiters": [
+	"an-expansion.skills.warfare:warfare" : {
+		"base" : {
+			"effects" : {
+				"toaAmmoCap" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"propagator" : "ARMY",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:ammoCart"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ammoCart"
 						}
 					],
-					"valueType": "AT_MOST"
+					"valueType" : "AT_MOST"
 				}
 			}
 		},
-		"basic": {
-			"effects": {
-				"xtra": {
-					"val": 0
+		"basic" : {
+			"effects" : {
+				"xtra" : {
+					"val" : 0
 				},
-				"toaAmmoCap": {
-					"val": 40
+				"toaAmmoCap" : {
+					"val" : 40
 				}
 			}
 		},
-		"advanced": {
-			"effects": {
-				"xtra": {
-					"val": 1
+		"advanced" : {
+			"effects" : {
+				"xtra" : {
+					"val" : 1
 				},
-				"toaAmmoCap": {
-					"val": 40
+				"toaAmmoCap" : {
+					"val" : 40
 				}
 			}
 		},
-		"expert": {
-			"effects": {
-				"xtra": {
-					"val": 2
+		"expert" : {
+			"effects" : {
+				"xtra" : {
+					"val" : 2
 				},
-				"toaAmmoCap": {
-					"val": 40
+				"toaAmmoCap" : {
+					"val" : 40
 				},
-				"noDistancePenaltyBallista": {
-					"type": "NO_DISTANCE_PENALTY",
-					"limiters": [
+				"noDistancePenaltyBallista" : {
+					"type" : "NO_DISTANCE_PENALTY",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "core:ballista",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"noDistancePenaltyCannon": {
-					"type": "NO_DISTANCE_PENALTY",
-					"limiters": [
+				"noDistancePenaltyCannon" : {
+					"type" : "NO_DISTANCE_PENALTY",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "hota.cannon:cannon",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cannon:cannon",
+							"includeUpgrades" : false
 						}
 					]
 				}

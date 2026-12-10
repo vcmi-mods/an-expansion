@@ -1,20 +1,20 @@
 {
-	"tears-of-ashan.toa-forge-town:cyborgClass": {
-		"secondarySkills": {
-			"logistics": 0,
-			"pathfinding": 0
+	"tears-of-ashan.toa-forge-town:cyborgClass" : {
+		"secondarySkills" : {
+			"logistics" : 0,
+			"pathfinding" : 0
 		}
 	},
-	"tears-of-ashan.toa-forge-town:technicianClass": {
-		"secondarySkills": {
-			"logistics": 0,
-			"pathfinding": 0
+	"tears-of-ashan.toa-forge-town:technicianClass" : {
+		"secondarySkills" : {
+			"logistics" : 0,
+			"pathfinding" : 0
 		}
 	},
-	"tears-of-ashan.toa-forge-town:ancientClass": {
-		"secondarySkills": {
-			"logistics": 0,
-			"pathfinding": 0
+	"tears-of-ashan.toa-forge-town:ancientClass" : {
+		"secondarySkills" : {
+			"logistics" : 0,
+			"pathfinding" : 0
 		}
 	}
 }

@@ -1,37 +1,37 @@
 {
-	"tears-of-ashan.toa-forge-town:04Vaathon": {
-		"skills": [
+	"tears-of-ashan.toa-forge-town:04Vaathon" : {
+		"skills" : [
 			{
-				"skill": "core:archery",
-				"level": "basic"
+				"skill" : "core:archery",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan.toa-forge-town:56Gurvich": {
-		"skills": [
+	"tears-of-ashan.toa-forge-town:56Gurvich" : {
+		"skills" : [
 			{
-				"skill": "core:wisdom",
-				"level": "basic"
+				"skill" : "core:wisdom",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan.toa-forge-town:57Sheikleen": {
-		"skills": [
+	"tears-of-ashan.toa-forge-town:57Sheikleen" : {
+		"skills" : [
 			{
-				"skill": "core:wisdom",
-				"level": "basic"
+				"skill" : "core:wisdom",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			}
 		]
 	}

@@ -1,0 +1,8 @@
+{
+	"artifact.core.birdOfPerception.description" : "{Bird of Perception}\n\nAdds {5} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye.",
+	"artifact.core.emblemOfCognizance.description" : "{Emblem of Cognizance}\n\nAdds {15} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye.",
+	"artifact.core.stoicWatchman.description" : "{Stoic Watchman}\n\nAdds {10} percentage points to the chance of learning eligible enemy spells before combat with Learning or legacy Eagle Eye.",
+	"skill.core.learning.description.advanced" : "{Advanced Learning}\n\nIncreases earned experience by 50%. Gives a 40% chance to learn enemy spells of levels 1–4 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved.",
+	"skill.core.learning.description.basic" : "{Basic Learning}\n\nIncreases earned experience by 25%. Gives a 30% chance to learn enemy spells of levels 1–3 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved.",
+	"skill.core.learning.description.expert" : "{Expert Learning}\n\nIncreases earned experience by 75%. Gives a 50% chance to learn enemy spells of levels 1–5 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved."
+}

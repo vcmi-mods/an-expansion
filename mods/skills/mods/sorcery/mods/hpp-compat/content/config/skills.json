@@ -1,37 +1,37 @@
 {
-	"core:sorcery": {
-		"base": {
-			"effects": {
-				"ansSpellDamage": {
-					"type": "SPELL_DAMAGE",
-					"subtype": "any",
-					"valueType": "BASE_NUMBER"
+	"core:sorcery" : {
+		"base" : {
+			"effects" : {
+				"ansSpellDamage" : {
+					"type" : "SPELL_DAMAGE",
+					"subtype" : "any",
+					"valueType" : "BASE_NUMBER"
 				}
 			}
 		},
-		"basic": {
-			"effects": {
-				"ansSpellDamage": {
-					"val": 10
+		"basic" : {
+			"effects" : {
+				"ansSpellDamage" : {
+					"val" : 10
 				}
 			},
-			"description": "{Basic Sorcery}\n\nAdds {10%} spell damage in combat, {1} Spell Power and {10%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect."
+			"description" : "{Basic Sorcery}\n\nAdds {10%} spell damage in combat, {1} Spell Power and {10%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect."
 		},
-		"advanced": {
-			"effects": {
-				"ansSpellDamage": {
-					"val": 20
+		"advanced" : {
+			"effects" : {
+				"ansSpellDamage" : {
+					"val" : 20
 				}
 			},
-			"description": "{Advanced Sorcery}\n\nAdds {20%} spell damage in combat, {2} Spell Power and {20%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect."
+			"description" : "{Advanced Sorcery}\n\nAdds {20%} spell damage in combat, {2} Spell Power and {20%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect."
 		},
-		"expert": {
-			"effects": {
-				"ansSpellDamage": {
-					"val": 30
+		"expert" : {
+			"effects" : {
+				"ansSpellDamage" : {
+					"val" : 30
 				}
 			},
-			"description": "{Expert Sorcery}\n\nAdds {30%} spell damage in combat, {3} Spell Power and {30%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect."
+			"description" : "{Expert Sorcery}\n\nAdds {30%} spell damage in combat, {3} Spell Power and {30%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect."
 		}
 	}
 }

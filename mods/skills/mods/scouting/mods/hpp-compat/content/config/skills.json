@@ -1,13 +1,13 @@
 {
-	"core:scouting": {
-		"basic": {
-			"description": "{Basic Scouting}\n\nIncreases scouting radius by {1} tile(s), generates {1 mithril} per day and reveals team tavern information as if the team had {1} additional tavern(s)."
+	"core:scouting" : {
+		"basic" : {
+			"description" : "{Basic Scouting}\n\nIncreases scouting radius by {1} tile(s), generates {1 mithril} per day and reveals team tavern information as if the team had {1} additional tavern(s)."
 		},
-		"advanced": {
-			"description": "{Advanced Scouting}\n\nIncreases scouting radius by {3} tile(s), generates {1 mithril} per day and reveals team tavern information as if the team had {2} additional tavern(s)."
+		"advanced" : {
+			"description" : "{Advanced Scouting}\n\nIncreases scouting radius by {3} tile(s), generates {1 mithril} per day and reveals team tavern information as if the team had {2} additional tavern(s)."
 		},
-		"expert": {
-			"description": "{Expert Scouting}\n\nIncreases scouting radius by {5} tile(s), generates {1 mithril} per day and reveals team tavern information as if the team had {3} additional tavern(s)."
+		"expert" : {
+			"description" : "{Expert Scouting}\n\nIncreases scouting radius by {5} tile(s), generates {1 mithril} per day and reveals team tavern information as if the team had {3} additional tavern(s)."
 		}
 	}
 }

@@ -1,20 +1,20 @@
 {
-	"name": "Gold — HPP Halls Bulwark",
-	"description": "Optional integration of An’s Expansion and Hirki’s Plus Patch.",
-	"version": "1.0.0",
-	"author": "An’s Expansion compatibility contributors",
-	"modType": "Compatibility",
-	"keepDisabled": true,
-	"depends": [
+	"name" : "Gold — HPP Halls Bulwark",
+	"description" : "Optional integration of An’s Expansion and Hirki’s Plus Patch.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
 		"an-expansion.heroes.gold.hota.bulwark",
 		"hirki-plus-patch.towns.gold specialist halls"
 	],
-	"english": {
-		"translations": [
+	"english" : {
+		"translations" : [
 			"translation/ans-hpp-compat/english.json"
 		]
 	},
-	"heroes": [
+	"heroes" : [
 		"config/heroes.json"
 	]
 }

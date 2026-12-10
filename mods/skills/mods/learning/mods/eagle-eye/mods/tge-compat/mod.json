@@ -1,14 +1,14 @@
 {
-	"name": "Obsolete Eagle Eye — The Great Expansion compatibility",
-	"description": "Migrates Forbest to Learning when Obsolete Eagle Eye is enabled, preserving Mana Reserves and the Blind specialty.",
-	"version": "1.0.0",
-	"author": "An’s Expansion compatibility contributors",
-	"modType": "Compatibility",
-	"keepDisabled": true,
-	"depends": [
+	"name" : "Obsolete Eagle Eye — The Great Expansion compatibility",
+	"description" : "Migrates Forbest to Learning when Obsolete Eagle Eye is enabled, preserving Mana Reserves and the Blind specialty.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
 		"the-great-expansion"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/heroes.json"
 	]
 }

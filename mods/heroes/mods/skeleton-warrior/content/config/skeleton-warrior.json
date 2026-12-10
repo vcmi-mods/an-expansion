@@ -3,7 +3,12 @@
 		"abilities" : {
 			"warrior" : {
 				"type" : "SPECIAL_UPGRADE",
-				"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "core:skeleton" } ],
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "core:skeleton"
+					}
+				],
 				"addInfo" : "creature.skeletonWarrior",
 				"propagator" : "HERO"
 			}

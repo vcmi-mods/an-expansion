@@ -1,43 +1,43 @@
 {
-	"tears-of-ashan:plaguespreader": {
-		"secondarySkills": {
-			"ballistics": 0,
-			"artillery": 0,
-			"firstAid": 0
+	"tears-of-ashan:plaguespreader" : {
+		"secondarySkills" : {
+			"ballistics" : 0,
+			"artillery" : 0,
+			"firstAid" : 0
 		}
 	},
-	"tears-of-ashan:deathKnightNew": {
-		"secondarySkills": {
-			"artillery": 0,
-			"ballistics": 0
+	"tears-of-ashan:deathKnightNew" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0
 		}
 	},
-	"tears-of-ashan:gatekeeperSuccubusSpec": {
-		"secondarySkills": {
-			"ballistics": 0,
-			"artillery": 0,
-			"firstAid": 0
+	"tears-of-ashan:gatekeeperSuccubusSpec" : {
+		"secondarySkills" : {
+			"ballistics" : 0,
+			"artillery" : 0,
+			"firstAid" : 0
 		}
 	},
-	"tears-of-ashan:gatekeeperDevilSpec": {
-		"secondarySkills": {
-			"ballistics": 0,
-			"artillery": 0,
-			"firstAid": 0
+	"tears-of-ashan:gatekeeperDevilSpec" : {
+		"secondarySkills" : {
+			"ballistics" : 0,
+			"artillery" : 0,
+			"firstAid" : 0
 		}
 	},
-	"tears-of-ashan:gatekeeper": {
-		"secondarySkills": {
-			"ballistics": 0,
-			"artillery": 0,
-			"firstAid": 0
+	"tears-of-ashan:gatekeeper" : {
+		"secondarySkills" : {
+			"ballistics" : 0,
+			"artillery" : 0,
+			"firstAid" : 0
 		}
 	},
-	"tears-of-ashan:gatekeeperNightmareSpec": {
-		"secondarySkills": {
-			"ballistics": 0,
-			"artillery": 0,
-			"firstAid": 0
+	"tears-of-ashan:gatekeeperNightmareSpec" : {
+		"secondarySkills" : {
+			"ballistics" : 0,
+			"artillery" : 0,
+			"firstAid" : 0
 		}
 	}
 }

@@ -1,49 +1,49 @@
 {
-	"core:learning": {
-		"base": {
-			"effects": {
-				"preBattleChance": {
-					"type": "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
-					"valueType": "BASE_NUMBER"
+	"core:learning" : {
+		"base" : {
+			"effects" : {
+				"preBattleChance" : {
+					"type" : "LEARN_BATTLE_SPELL_CHANCE_PRE_BATTLE",
+					"valueType" : "BASE_NUMBER"
 				},
-				"preBattleLevel": {
-					"type": "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
-					"valueType": "BASE_NUMBER"
+				"preBattleLevel" : {
+					"type" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
+					"valueType" : "BASE_NUMBER"
 				}
 			}
 		},
-		"basic": {
-			"effects": {
-				"preBattleChance": {
-					"val": 30
+		"basic" : {
+			"effects" : {
+				"preBattleChance" : {
+					"val" : 30
 				},
-				"preBattleLevel": {
-					"val": 3
+				"preBattleLevel" : {
+					"val" : 3
 				}
 			},
-			"description": "{Basic Learning}\n\nIncreases earned experience by 25%. Gives a 30% chance to learn enemy spells of levels 1–3 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved."
+			"description" : "{Basic Learning}\n\nIncreases earned experience by 25%. Gives a 30% chance to learn enemy spells of levels 1–3 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved."
 		},
-		"advanced": {
-			"effects": {
-				"preBattleChance": {
-					"val": 40
+		"advanced" : {
+			"effects" : {
+				"preBattleChance" : {
+					"val" : 40
 				},
-				"preBattleLevel": {
-					"val": 4
+				"preBattleLevel" : {
+					"val" : 4
 				}
 			},
-			"description": "{Advanced Learning}\n\nIncreases earned experience by 50%. Gives a 40% chance to learn enemy spells of levels 1–4 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved."
+			"description" : "{Advanced Learning}\n\nIncreases earned experience by 50%. Gives a 40% chance to learn enemy spells of levels 1–4 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved."
 		},
-		"expert": {
-			"effects": {
-				"preBattleChance": {
-					"val": 50
+		"expert" : {
+			"effects" : {
+				"preBattleChance" : {
+					"val" : 50
 				},
-				"preBattleLevel": {
-					"val": 5
+				"preBattleLevel" : {
+					"val" : 5
 				}
 			},
-			"description": "{Expert Learning}\n\nIncreases earned experience by 75%. Gives a 50% chance to learn enemy spells of levels 1–5 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved."
+			"description" : "{Expert Learning}\n\nIncreases earned experience by 75%. Gives a 50% chance to learn enemy spells of levels 1–5 before battle and a 100% chance to learn those used by the enemy after a victory, subject to Wisdom. With HotA Learning enabled, also grants an additional hero level when learned or improved."
 		}
 	}
 }

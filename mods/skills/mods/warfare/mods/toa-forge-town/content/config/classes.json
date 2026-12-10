@@ -1,23 +1,23 @@
 {
-	"tears-of-ashan.toa-forge-town:cyborgClass": {
-		"secondarySkills": {
-			"artillery": 0,
-			"ballistics": 0,
-			"firstAid": 0
+	"tears-of-ashan.toa-forge-town:cyborgClass" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
 		}
 	},
-	"tears-of-ashan.toa-forge-town:technicianClass": {
-		"secondarySkills": {
-			"artillery": 0,
-			"ballistics": 0,
-			"firstAid": 0
+	"tears-of-ashan.toa-forge-town:technicianClass" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
 		}
 	},
-	"tears-of-ashan.toa-forge-town:ancientClass": {
-		"secondarySkills": {
-			"artillery": 0,
-			"ballistics": 0,
-			"firstAid": 0
+	"tears-of-ashan.toa-forge-town:ancientClass" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
 		}
 	}
 }

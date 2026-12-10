@@ -16,10 +16,10 @@
 			"secondary" : "transport"
 		},
 		"texts" : {
-			"specialty": {
-				"name": "Transport",
-				"description": "Increases the land movement-point bonus from Transport by 5% per hero level.",
-				"tooltip": "Secondary skill bonus: Transport."
+			"specialty" : {
+				"name" : "Transport",
+				"description" : "Increases the land movement-point bonus from Transport by 5% per hero level.",
+				"tooltip" : "Secondary skill bonus: Transport."
 			}
 		}
 	},
@@ -55,10 +55,10 @@
 			"secondary" : "transport"
 		},
 		"texts" : {
-			"specialty": {
-				"name": "Transport",
-				"description": "Increases the land movement-point bonus from Transport by 5% per hero level.",
-				"tooltip": "Secondary skill bonus: Transport."
+			"specialty" : {
+				"name" : "Transport",
+				"description" : "Increases the land movement-point bonus from Transport by 5% per hero level.",
+				"tooltip" : "Secondary skill bonus: Transport."
 			}
 		}
 	},
@@ -94,10 +94,10 @@
 			"secondary" : "transport"
 		},
 		"texts" : {
-			"specialty": {
-				"name": "Transport",
-				"description": "Increases the land movement-point bonus from Transport by 5% per hero level.",
-				"tooltip": "Secondary skill bonus: Transport."
+			"specialty" : {
+				"name" : "Transport",
+				"description" : "Increases the land movement-point bonus from Transport by 5% per hero level.",
+				"tooltip" : "Secondary skill bonus: Transport."
 			}
 		}
 	},

@@ -1,208 +1,208 @@
 {
-	"core:uland": {
-		"skills": [
+	"core:uland" : {
+		"skills" : [
 			{
-				"skill": "core:wisdom",
-				"level": "basic"
+				"skill" : "core:wisdom",
+				"level" : "basic"
 			},
 			{
-				"skill": "tears-of-ashan:avenger",
-				"level": "basic"
+				"skill" : "tears-of-ashan:avenger",
+				"level" : "basic"
 			}
 		]
 	},
-	"core:torosar": {
-		"skills": [
+	"core:torosar" : {
+		"skills" : [
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			},
 			{
-				"skill": "core:tactics",
-				"level": "basic"
+				"skill" : "core:tactics",
+				"level" : "basic"
 			}
 		]
 	},
-	"core:zubin": {
-		"skills": [
+	"core:zubin" : {
+		"skills" : [
 			{
-				"skill": "core:wisdom",
-				"level": "basic"
+				"skill" : "core:wisdom",
+				"level" : "basic"
 			},
 			{
-				"skill": "core:airMagic",
-				"level": "basic"
+				"skill" : "core:airMagic",
+				"level" : "basic"
 			}
 		]
 	},
-	"core:pasis": {
-		"skills": [
+	"core:pasis" : {
+		"skills" : [
 			{
-				"skill": "core:offence",
-				"level": "basic"
+				"skill" : "core:offence",
+				"level" : "basic"
 			},
 			{
-				"skill": "core:intelligence",
-				"level": "basic"
+				"skill" : "core:intelligence",
+				"level" : "basic"
 			}
 		]
 	},
-	"core:ignissa": {
-		"skills": [
+	"core:ignissa" : {
+		"skills" : [
 			{
-				"skill": "core:offence",
-				"level": "basic"
+				"skill" : "core:offence",
+				"level" : "basic"
 			},
 			{
-				"skill": "core:fireMagic",
-				"level": "basic"
+				"skill" : "core:fireMagic",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:01havez": {
-		"skills": [
+	"tears-of-ashan:01havez" : {
+		"skills" : [
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:03karloff": {
-		"skills": [
+	"tears-of-ashan:03karloff" : {
+		"skills" : [
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "advanced"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "advanced"
 			}
 		]
 	},
-	"tears-of-ashan:86deleb": {
-		"skills": [
+	"tears-of-ashan:86deleb" : {
+		"skills" : [
 			{
-				"skill": "tears-of-ashan:gating",
-				"level": "basic"
+				"skill" : "tears-of-ashan:gating",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:54kengi": {
-		"skills": [
+	"tears-of-ashan:54kengi" : {
+		"skills" : [
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			},
 			{
-				"skill": "core:estates",
-				"level": "basic"
+				"skill" : "core:estates",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:51kaspar": {
-		"skills": [
+	"tears-of-ashan:51kaspar" : {
+		"skills" : [
 			{
-				"skill": "core:necromancy",
-				"level": "basic"
+				"skill" : "core:necromancy",
+				"level" : "basic"
 			},
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "basic"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "basic"
 			}
 		]
 	},
-	"tears-of-ashan:02stratus": {
-		"skills": [
+	"tears-of-ashan:02stratus" : {
+		"skills" : [
 			{
-				"skill": "an-expansion.skills.warfare:warfare",
-				"level": "advanced"
+				"skill" : "an-expansion.skills.warfare:warfare",
+				"level" : "advanced"
 			}
 		]
 	},
-	"core:rion": {
-		"specialty#override": {
-			"bonuses": {
-				"bonusHealth": {
-					"val": 1,
-					"type": "STACK_HEALTH",
-					"valueType": "PERCENT_TO_BASE",
-					"propagator": "ARMY",
-					"limiters": [
+	"core:rion" : {
+		"specialty#override" : {
+			"bonuses" : {
+				"bonusHealth" : {
+					"val" : 1,
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE",
+					"propagator" : "ARMY",
+					"limiters" : [
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "FIRST_AID_AVAILABLE"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FIRST_AID_AVAILABLE"
 						}
 					],
-					"updater": {
-						"type": "TIMES_HERO_LEVEL",
-						"stepSize": 1
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 1
 					}
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"name": "First Aid",
-				"tooltip": "Secondary Skill Bonus: First Aid",
-				"description": "Creatures receive a 1% per level bonus to their Health while equipped with a First Aid Tent."
+		"texts" : {
+			"specialty" : {
+				"name" : "First Aid",
+				"tooltip" : "Secondary Skill Bonus: First Aid",
+				"description" : "Creatures receive a 1% per level bonus to their Health while equipped with a First Aid Tent."
 			}
 		}
 	},
-	"core:gem": {
-		"specialty#override": {
-			"bonuses": {
-				"bonusHealth": {
-					"val": 1,
-					"type": "STACK_HEALTH",
-					"valueType": "PERCENT_TO_BASE",
-					"propagator": "ARMY",
-					"limiters": [
+	"core:gem" : {
+		"specialty#override" : {
+			"bonuses" : {
+				"bonusHealth" : {
+					"val" : 1,
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE",
+					"propagator" : "ARMY",
+					"limiters" : [
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "FIRST_AID_AVAILABLE"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FIRST_AID_AVAILABLE"
 						}
 					],
-					"updater": {
-						"type": "TIMES_HERO_LEVEL",
-						"stepSize": 1
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 1
 					}
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"name": "First Aid",
-				"tooltip": "Secondary Skill Bonus: First Aid",
-				"description": "Creatures receive a 1% per level bonus to their Health while equipped with a First Aid Tent."
+		"texts" : {
+			"specialty" : {
+				"name" : "First Aid",
+				"tooltip" : "Secondary Skill Bonus: First Aid",
+				"description" : "Creatures receive a 1% per level bonus to their Health while equipped with a First Aid Tent."
 			}
 		}
 	},
-	"core:verdish": {
-		"specialty#override": {
-			"bonuses": {
-				"bonusHealth": {
-					"val": 1,
-					"type": "STACK_HEALTH",
-					"valueType": "PERCENT_TO_BASE",
-					"propagator": "ARMY",
-					"limiters": [
+	"core:verdish" : {
+		"specialty#override" : {
+			"bonuses" : {
+				"bonusHealth" : {
+					"val" : 1,
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE",
+					"propagator" : "ARMY",
+					"limiters" : [
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "FIRST_AID_AVAILABLE"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FIRST_AID_AVAILABLE"
 						}
 					],
-					"updater": {
-						"type": "TIMES_HERO_LEVEL",
-						"stepSize": 1
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 1
 					}
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"name": "First Aid",
-				"tooltip": "Secondary Skill Bonus: First Aid",
-				"description": "Creatures receive a 1% per level bonus to their Health while equipped with a First Aid Tent."
+		"texts" : {
+			"specialty" : {
+				"name" : "First Aid",
+				"tooltip" : "Secondary Skill Bonus: First Aid",
+				"description" : "Creatures receive a 1% per level bonus to their Health while equipped with a First Aid Tent."
 			}
 		}
 	}

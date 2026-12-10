@@ -1,15 +1,15 @@
 {
-	"name": "Obsolete Eagle Eye — Tears of Ashan / cathedral-town",
-	"description": "Preserves Tears of Ashan mechanics while integrating An’s Expansion merged skills.",
-	"version": "1.0.0",
-	"author": "An’s Expansion compatibility contributors",
-	"modType": "Compatibility",
-	"keepDisabled": true,
-	"depends": [
+	"name" : "Obsolete Eagle Eye — Tears of Ashan / cathedral-town",
+	"description" : "Preserves Tears of Ashan mechanics while integrating An’s Expansion merged skills.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
 		"tears-of-ashan.toa-cathedral-town",
 		"tears-of-ashan"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/classes.json"
 	]
 }

@@ -1,16 +1,16 @@
 {
-  "courtyard:01caballe": {
-    "skills": {
-      "modify@1": {
-        "skill": "an-expansion.skills.warfare:warfare"
-      }
-    }
-  },
-  "courtyard:08audred": {
-    "skills": {
-      "modify@1": {
-        "skill": "an-expansion.skills.warfare:warfare"
-      }
-    }
-  }
+	"courtyard:01caballe" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "an-expansion.skills.warfare:warfare"
+			}
+		}
+	},
+	"courtyard:08audred" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "an-expansion.skills.warfare:warfare"
+			}
+		}
+	}
 }

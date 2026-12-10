@@ -1,17 +1,17 @@
 {
-  "name": "Learning — Forge2K compatibility",
-  "description": "Migrates obsolete secondary skills in Forge2K and H3Evo.",
-  "version": "1.0.0",
-  "author": "An’s Expansion compatibility contributors",
-  "modType": "Compatibility",
-  "keepDisabled": true,
-  "depends": [
-    "forge2k"
-  ],
-  "softDepends": [
-    "h3evo.forge2kmodifications"
-  ],
-  "heroClasses": [
-    "config/classes.json"
-  ]
+	"name" : "Learning — Forge2K compatibility",
+	"description" : "Migrates obsolete secondary skills in Forge2K and H3Evo.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
+		"forge2k"
+	],
+	"softDepends" : [
+		"h3evo.forge2kmodifications"
+	],
+	"heroClasses" : [
+		"config/classes.json"
+	]
 }

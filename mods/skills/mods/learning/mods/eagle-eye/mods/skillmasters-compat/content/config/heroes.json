@@ -1,131 +1,131 @@
 {
-  "skillmasters:fasha": {
-    "skills": {
-      "modify@1": {
-        "skill": "core:learning"
-      }
-    },
-    "specialty": {
-      "bonuses": {
-        "preBattleChance": {
-          "limiters": [
-            "anyOf",
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
-              "bonusSourceType": "SECONDARY_SKILL",
-              "bonusSourceID": "secondarySkill.learning",
-              "bonusMinValue": 1
-            },
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
-              "bonusSourceType": "SECONDARY_SKILL",
-              "bonusSourceID": "secondarySkill.learning",
-              "bonusMinValue": 1
-            }
-          ]
-        },
-        "postBattleLevel": {
-          "limiters": [
-            "allOf",
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
-              "bonusSourceType": "SECONDARY_SKILL",
-              "bonusSourceID": "secondarySkill.learning",
-              "bonusMinValue": 1,
-              "bonusMaxValue": 4
-            },
-            [
-              "noneOf",
-              {
-                "type": "HAS_ANOTHER_BONUS_LIMITER",
-                "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
-                "bonusSourceType": "SECONDARY_SKILL",
-                "bonusSourceID": "secondarySkill.learning",
-                "bonusMinValue": 1
-              }
-            ]
-          ]
-        },
-        "preBattleLevel3": {
-          "limiters": [
-            "allOf",
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
-              "bonusSourceType": "SECONDARY_SKILL",
-              "bonusSourceID": "secondarySkill.learning",
-              "bonusMinValue": 3
-            },
-            [
-              "noneOf",
-              {
-                "type": "HAS_ANOTHER_BONUS_LIMITER",
-                "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
-                "bonusSourceType": "SECONDARY_SKILL",
-                "bonusSourceID": "secondarySkill.learning",
-                "bonusMinValue": 1
-              }
-            ]
-          ],
-          "val": 4
-        },
-        "preBattleLevel4": {
-          "limiters": [
-            "allOf",
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
-              "bonusSourceType": "SECONDARY_SKILL",
-              "bonusSourceID": "secondarySkill.learning",
-              "bonusMinValue": 4
-            },
-            [
-              "noneOf",
-              {
-                "type": "HAS_ANOTHER_BONUS_LIMITER",
-                "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
-                "bonusSourceType": "SECONDARY_SKILL",
-                "bonusSourceID": "secondarySkill.learning",
-                "bonusMinValue": 1
-              }
-            ]
-          ],
-          "val": 5
-        },
-        "preBattleLevel5": {
-          "limiters": [
-            "allOf",
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
-              "bonusSourceType": "SECONDARY_SKILL",
-              "bonusSourceID": "secondarySkill.learning",
-              "bonusMinValue": 5
-            },
-            [
-              "noneOf",
-              {
-                "type": "HAS_ANOTHER_BONUS_LIMITER",
-                "bonusType": "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
-                "bonusSourceType": "SECONDARY_SKILL",
-                "bonusSourceID": "secondarySkill.learning",
-                "bonusMinValue": 1
-              }
-            ]
-          ],
-          "val": 5
-        }
-      }
-    },
-    "texts": {
-      "specialty": {
-        "name": "Learning",
-        "description": "Adds a 20 percentage point chance to learn each eligible spell from the enemy hero’s spellbook before combat. If Learning does not already grant pre-battle spell learning, raises its spell-level limit by one (up to level 5) before and after combat. Creatures have at least a 15% chance to reflect eligible hostile spells through Magic Mirror. Wisdom requirements apply.",
-        "tooltip": "Secondary skill bonus: Learning."
-      }
-    }
-  }
+	"skillmasters:fasha" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "core:learning"
+			}
+		},
+		"specialty" : {
+			"bonuses" : {
+				"preBattleChance" : {
+					"limiters" : [
+						"anyOf",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "secondarySkill.learning",
+							"bonusMinValue" : 1
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "secondarySkill.learning",
+							"bonusMinValue" : 1
+						}
+					]
+				},
+				"postBattleLevel" : {
+					"limiters" : [
+						"allOf",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "secondarySkill.learning",
+							"bonusMinValue" : 1,
+							"bonusMaxValue" : 4
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
+								"bonusSourceType" : "SECONDARY_SKILL",
+								"bonusSourceID" : "secondarySkill.learning",
+								"bonusMinValue" : 1
+							}
+						]
+					]
+				},
+				"preBattleLevel3" : {
+					"limiters" : [
+						"allOf",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "secondarySkill.learning",
+							"bonusMinValue" : 3
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
+								"bonusSourceType" : "SECONDARY_SKILL",
+								"bonusSourceID" : "secondarySkill.learning",
+								"bonusMinValue" : 1
+							}
+						]
+					],
+					"val" : 4
+				},
+				"preBattleLevel4" : {
+					"limiters" : [
+						"allOf",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "secondarySkill.learning",
+							"bonusMinValue" : 4
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
+								"bonusSourceType" : "SECONDARY_SKILL",
+								"bonusSourceID" : "secondarySkill.learning",
+								"bonusMinValue" : 1
+							}
+						]
+					],
+					"val" : 5
+				},
+				"preBattleLevel5" : {
+					"limiters" : [
+						"allOf",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "secondarySkill.learning",
+							"bonusMinValue" : 5
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "LEARN_BATTLE_SPELL_LEVEL_LIMIT_PRE_BATTLE",
+								"bonusSourceType" : "SECONDARY_SKILL",
+								"bonusSourceID" : "secondarySkill.learning",
+								"bonusMinValue" : 1
+							}
+						]
+					],
+					"val" : 5
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"name" : "Learning",
+				"description" : "Adds a 20 percentage point chance to learn each eligible spell from the enemy hero’s spellbook before combat. If Learning does not already grant pre-battle spell learning, raises its spell-level limit by one (up to level 5) before and after combat. Creatures have at least a 15% chance to reflect eligible hostile spells through Magic Mirror. Wisdom requirements apply.",
+				"tooltip" : "Secondary skill bonus: Learning."
+			}
+		}
+	}
 }

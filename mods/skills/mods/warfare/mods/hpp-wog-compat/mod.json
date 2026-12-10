@@ -1,11 +1,11 @@
 {
-	"name": "Warfare — HPP and WoG machine compatibility",
-	"description": "Extends HPP Warfare synergy and linked Ammo Cart protection to standard Enhanced War Machines upgrades. Does not replace WoG ammunition refund or resurrection.",
-	"version": "1.0.0",
-	"author": "An’s Expansion compatibility contributors",
-	"modType": "Compatibility",
-	"keepDisabled": true,
-	"depends": [
+	"name" : "Warfare — HPP and WoG machine compatibility",
+	"description" : "Extends HPP Warfare synergy and linked Ammo Cart protection to standard Enhanced War Machines upgrades. Does not replace WoG ammunition refund or resurrection.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
 		"an-expansion.skills.warfare.hpp-artillery-compat",
 		"wake-of-gods.mapobjects.enhanced-war-machines-i.anwarfare",
 		"wake-of-gods.mapobjects.enhanced-war-machines-i.hpparchery",
@@ -13,10 +13,10 @@
 		"wake-of-gods.mapobjects.enhanced-war-machines-i",
 		"hota.cannon"
 	],
-	"skills": [
+	"skills" : [
 		"config/skills.json"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/artifacts.json"
 	]
 }

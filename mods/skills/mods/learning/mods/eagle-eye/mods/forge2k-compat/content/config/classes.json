@@ -1,12 +1,12 @@
 {
-  "forge2k:cyborg2k": {
-    "secondarySkills": {
-      "eagleEye": 0
-    }
-  },
-  "forge2k:technoJunk2k": {
-    "secondarySkills": {
-      "eagleEye": 0
-    }
-  }
+	"forge2k:cyborg2k" : {
+		"secondarySkills" : {
+			"eagleEye" : 0
+		}
+	},
+	"forge2k:technoJunk2k" : {
+		"secondarySkills" : {
+			"eagleEye" : 0
+		}
+	}
 }

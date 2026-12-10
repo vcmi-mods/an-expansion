@@ -1,23 +1,23 @@
 {
-  "forge2k:cyb_flamius2k": {
-    "skills": {
-      "modify@1": {
-        "skill": "an-expansion.skills.transport:transport"
-      }
-    }
-  },
-  "forge2k:cyb_jules2k": {
-    "skills": {
-      "modify@2": {
-        "skill": "an-expansion.skills.transport:transport"
-      }
-    }
-  },
-  "forge2k:cyb_sprinter2k": {
-    "skills": {
-      "modify@2": {
-        "skill": "an-expansion.skills.transport:transport"
-      }
-    }
-  }
+	"forge2k:cyb_flamius2k" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "an-expansion.skills.transport:transport"
+			}
+		}
+	},
+	"forge2k:cyb_jules2k" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "an-expansion.skills.transport:transport"
+			}
+		}
+	},
+	"forge2k:cyb_sprinter2k" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "an-expansion.skills.transport:transport"
+			}
+		}
+	}
 }

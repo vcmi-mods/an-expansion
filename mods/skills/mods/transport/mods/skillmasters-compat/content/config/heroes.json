@@ -1,16 +1,16 @@
 {
-  "skillmasters:shondu": {
-    "skills": {
-      "modify@2": {
-        "skill": "an-expansion.skills.transport:transport"
-      }
-    }
-  },
-  "skillmasters:tabis": {
-    "skills": {
-      "modify@1": {
-        "skill": "an-expansion.skills.transport:transport"
-      }
-    }
-  }
+	"skillmasters:shondu" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "an-expansion.skills.transport:transport"
+			}
+		}
+	},
+	"skillmasters:tabis" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "an-expansion.skills.transport:transport"
+			}
+		}
+	}
 }
