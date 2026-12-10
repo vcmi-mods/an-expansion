@@ -3,8 +3,9 @@
 		"base" : {
 			"effects" : {
 				"enchant" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.fortune",
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : { "spell" : "core:fortune", "massive" : false },
 					"val" : 3,
 					"valueType" : "BASE_NUMBER"
 				}

@@ -1,0 +1,16 @@
+{
+	"hota.bulwark:chieftain" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
+		}
+	},
+	"hota.bulwark:elder" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
+		}
+	}
+}

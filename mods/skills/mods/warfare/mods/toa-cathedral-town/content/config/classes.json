@@ -1,0 +1,16 @@
+{
+	"tears-of-ashan.toa-cathedral-town:inquisitorClass": {
+		"secondarySkills": {
+			"artillery": 0,
+			"ballistics": 0,
+			"firstAid": 0
+		}
+	},
+	"tears-of-ashan.toa-cathedral-town:chaplainClass": {
+		"secondarySkills": {
+			"artillery": 0,
+			"ballistics": 0,
+			"firstAid": 0
+		}
+	}
+}

@@ -3,8 +3,9 @@
 		"base" : {
 			"effects" : {
 				"enchant" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.mirth",
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : { "spell" : "core:mirth", "massive" : false },
 					"val" : 3,
 					"valueType" : "BASE_NUMBER"
 				}

@@ -25,5 +25,8 @@
 
 	"heroes" : [
 		"config/eagle-eye/heroes"
+	],
+	"artifacts" : [
+		"config/eagle-eye/ans-artifact-texts.json"
 	]
 }

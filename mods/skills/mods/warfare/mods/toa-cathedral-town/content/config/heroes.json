@@ -1,0 +1,14 @@
+{
+	"tears-of-ashan.toa-cathedral-town:55laurielle": {
+		"skills": [
+			{
+				"skill": "core:wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "an-expansion.skills.warfare:warfare",
+				"level": "basic"
+			}
+		]
+	}
+}

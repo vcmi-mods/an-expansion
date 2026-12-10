@@ -1,0 +1,44 @@
+{
+  "an-expansion.skills.warfare:warfare": {
+    "base": {
+      "effects": {
+        "potionsExtra": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "core:enchanted",
+          "addInfo": {
+            "spell": "courtyard:potionSupply"
+          },
+          "val": 0,
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "courtyard:potionCartCreature",
+              "includeUpgrades": false
+            }
+          ]
+        }
+      }
+    },
+    "basic": {
+      "effects": {
+        "potionsExtra": {
+          "val": 1
+        }
+      }
+    },
+    "advanced": {
+      "effects": {
+        "potionsExtra": {
+          "val": 2
+        }
+      }
+    },
+    "expert": {
+      "effects": {
+        "potionsExtra": {
+          "val": 3
+        }
+      }
+    }
+  }
+}

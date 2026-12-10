@@ -2,7 +2,13 @@
 	"core:enchanter" : {
 		"abilities" : {
 			"friendly" : {
-				"type" : "NONEVIL_ALIGNMENT_MIX",
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
+				"propagator" : "ARMY"
+			},
+			"friendlyNeutral" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentNeutral",
 				"propagator" : "ARMY"
 			}
 		}
@@ -11,7 +17,13 @@
 	"core:sharpshooter" : {
 		"abilities" : {
 			"friendly" : {
-				"type" : "NONEVIL_ALIGNMENT_MIX",
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
+				"propagator" : "ARMY"
+			},
+			"friendlyNeutral" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentNeutral",
 				"propagator" : "ARMY"
 			}
 		}
@@ -20,7 +32,13 @@
 	"core:peasant" : {
 		"abilities" : {
 			"friendly" : {
-				"type" : "NONEVIL_ALIGNMENT_MIX",
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
+				"propagator" : "ARMY"
+			},
+			"friendlyNeutral" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentNeutral",
 				"propagator" : "ARMY"
 			}
 		}
@@ -29,7 +47,13 @@
 	"core:rogue" : {
 		"abilities" : {
 			"friendly" : {
-				"type" : "NONEVIL_ALIGNMENT_MIX",
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
+				"propagator" : "ARMY"
+			},
+			"friendlyNeutral" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentNeutral",
 				"propagator" : "ARMY"
 			}
 		}

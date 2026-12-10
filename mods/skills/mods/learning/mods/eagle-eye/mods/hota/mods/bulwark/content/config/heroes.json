@@ -1,0 +1,14 @@
+{
+	"hota.bulwark:15vehr" : {
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "learning",
+				"level" : "basic"
+			}
+		]
+	}
+}

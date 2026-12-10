@@ -4,25 +4,13 @@
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
-	"modType" : "Skills",
-
+	"modType" : "Compatibility",
 	"depends" : [
-		"hota.cove",
-		"hota.factory",
-		"hota.bulwark"
+		"hota"
 	],
-
 	"vietnamese" : {
 		"name" : "Vận Chuyển > HOTA",
 		"description" : "Hỗ trợ bản mở rộng HOTA",
 		"author" : "Vũ Đắc Hoàng Ân"
-	},
-
-	"heroClasses" : [
-		"config/hota/class"
-	],
-
-	"heroes" : [
-		"config/hota/hero"
-	]
+	}
 }

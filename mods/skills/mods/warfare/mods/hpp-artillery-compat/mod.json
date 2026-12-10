@@ -1,0 +1,20 @@
+{
+	"name" : "Warfare — HPP Artillery compatibility",
+	"description" : "Restores HPP Archery synergy markers and progressive machine protection without duplicating Warfare attacks. Retains the stronger ANS Basic cap.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
+		"hirki-plus-patch.new ranged.skills.artillery",
+		"an-expansion.skills.warfare.hota",
+		"hota.cannon",
+		"an-expansion.skills.warfare.hota.cannon"
+	],
+	"softDepends" : [
+		"hirki-plus-patch.new ranged.skills.archery"
+	],
+	"skills" : [
+		"config/skills.json"
+	]
+}

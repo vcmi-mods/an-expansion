@@ -4,7 +4,7 @@
 			"shell" : {
 				"type" : "DAMAGE_RECEIVED_CAP",
 				"val" : 40,
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"propagator" : "ARMY",
 				"limiters" : [
 					{

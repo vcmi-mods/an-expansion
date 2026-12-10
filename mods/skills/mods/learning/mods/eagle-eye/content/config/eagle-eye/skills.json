@@ -16,7 +16,7 @@
 		},
 
 		"basic" : {
-			"description" : "{Basic Learning}\n\nIncreases hero's earned experience by 25%. Can learn any spell up to 3rd level used in combat",
+			"description" : "{Basic Learning}\n\nIncreases earned experience by {25%}. After a victory, learns eligible spells of levels 1–3 cast by the enemy, with a 100% chance, subject to Wisdom.",
 			"effects" : {
 				"eagle" : {
 					"val" : 3
@@ -25,7 +25,7 @@
 		},
 
 		"advanced" : {
-			"description" : "{Advanced Learning}\n\nIncreases hero's earned experience by 50%. Can learn any spell up to 4th level used in combat",
+			"description" : "{Advanced Learning}\n\nIncreases earned experience by {50%}. After a victory, learns eligible spells of levels 1–4 cast by the enemy, with a 100% chance, subject to Wisdom.",
 			"effects" : {
 				"eagle" : {
 					"val" : 4
@@ -34,7 +34,7 @@
 		},
 
 		"expert" : {
-			"description" : "{Expert Learning}\n\nIncreases hero's earned experience by 75%. Can learn any spell up to 5th level used in combat",
+			"description" : "{Expert Learning}\n\nIncreases earned experience by {75%}. After a victory, learns eligible spells of levels 1–5 cast by the enemy, with a 100% chance, subject to Wisdom.",
 			"effects" : {
 				"eagle" : {
 					"val" : 5
@@ -44,7 +44,6 @@
 	},
 
 	"core:eagleEye" : {
-		"special" : true,
 		"tags" : {
 			"special" : true,
 			"bannedForWitchHut" : true,

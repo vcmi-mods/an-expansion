@@ -1,0 +1,70 @@
+{
+	"hota.bulwark:08ergon" : {
+		"skills" : [
+			{
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
+			},
+			{
+				"skill" : "scouting",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"baseTileCost" : {
+					"limiters" : {
+						"bonusSourceID" : "an-expansion.skills.transport:transport"
+					}
+				},
+				"terrainCostReduction" : {
+					"limiters" : {
+						"bonusSourceID" : "an-expansion.skills.transport:transport"
+					}
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "With Transport, reduces base tile movement cost by 10 and rough terrain movement cost by an additional 10.",
+				"tooltip" : "Transport: Pathfinding specialty"
+			}
+		}
+	},
+	"hota.bulwark:06spadum" : {
+		"skills" : [
+			{
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
+			},
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			}
+		]
+	},
+	"hota.bulwark:04eikthurn" : {
+		"skills" : [
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			},
+			{
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
+			}
+		]
+	},
+	"hota.bulwark:01dhuin" : {
+		"skills" : [
+			{
+				"skill" : "archery",
+				"level" : "basic"
+			},
+			{
+				"skill" : "an-expansion.skills.transport:transport",
+				"level" : "basic"
+			}
+		]
+	}
+}

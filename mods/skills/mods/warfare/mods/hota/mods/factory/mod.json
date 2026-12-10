@@ -1,0 +1,21 @@
+{
+	"name" : "Warfare > HOTA — Factory",
+	"description" : "Compatibility with HotA Factory.",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"contact" : "https://vudachoangan.com",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.factory",
+		"an-expansion.skills.warfare"
+	],
+	"softDepends" : [
+		"hota.gamebalance.heroes"
+	],
+	"heroes" : [
+		"config/heroes"
+	],
+	"heroClasses" : [
+		"config/heroClasses"
+	]
+}

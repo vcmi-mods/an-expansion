@@ -1,0 +1,26 @@
+{
+	"tears-of-ashan.toa-dwarven-bulwark:01vilma": {
+		"skills": [
+			{
+				"skill": "core:armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "an-expansion.skills.transport:transport",
+				"level": "basic"
+			}
+		]
+	},
+	"tears-of-ashan.toa-dwarven-bulwark:07brigid": {
+		"skills": [
+			{
+				"skill": "core:estates",
+				"level": "basic"
+			},
+			{
+				"skill": "an-expansion.skills.transport:transport",
+				"level": "basic"
+			}
+		]
+	}
+}

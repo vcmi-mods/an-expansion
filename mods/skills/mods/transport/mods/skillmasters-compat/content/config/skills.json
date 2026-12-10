@@ -1,0 +1,34 @@
+{
+  "an-expansion.skills.transport:transport": {
+    "base": {
+      "effects": {
+        "tabisRank": {
+          "type": "skillmasters:TABIS_PATH_RANK",
+          "hidden": true,
+          "valueType": "BASE_NUMBER"
+        }
+      }
+    },
+    "basic": {
+      "effects": {
+        "tabisRank": {
+          "val": 1
+        }
+      }
+    },
+    "advanced": {
+      "effects": {
+        "tabisRank": {
+          "val": 2
+        }
+      }
+    },
+    "expert": {
+      "effects": {
+        "tabisRank": {
+          "val": 3
+        }
+      }
+    }
+  }
+}

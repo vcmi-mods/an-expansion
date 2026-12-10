@@ -1,0 +1,14 @@
+{
+	"name": "Warfare — HPP First Aid / WoG tent",
+	"description": "Extends HPP First Aid protection to standard Enhanced War Machines upgrades.",
+	"version": "1.0.0",
+	"author": "An’s Expansion compatibility contributors",
+	"modType": "Compatibility",
+	"keepDisabled": true,
+	"depends": [
+		"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent"
+	],
+	"skills": [
+		"config/skills.json"
+	]
+}

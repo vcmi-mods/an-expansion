@@ -1,0 +1,13 @@
+{
+	"core:estates": {
+		"basic": {
+			"description": "{Basic Estates}\n\nGenerates {250} gold, {1 wood} and {1 ore} per day for the owner. Improves marketplace exchange rates for the entire team as if it had {1} additional marketplace(s)."
+		},
+		"advanced": {
+			"description": "{Advanced Estates}\n\nGenerates {500} gold, {1 wood} and {1 ore} per day for the owner. Improves marketplace exchange rates for the entire team as if it had {2} additional marketplace(s)."
+		},
+		"expert": {
+			"description": "{Expert Estates}\n\nGenerates {1000} gold, {1 wood} and {1 ore} per day for the owner. Improves marketplace exchange rates for the entire team as if it had {3} additional marketplace(s)."
+		}
+	}
+}

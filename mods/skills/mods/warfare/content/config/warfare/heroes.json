@@ -28,6 +28,13 @@
 
 		"specialty" : {
 			"secondary" : "warfare"
+		},
+		"texts" : {
+			"specialty": {
+				"name": "Warfare",
+				"description": "Improves the creature Health bonus granted by Warfare while equipped with a First Aid Tent.",
+				"tooltip": "Secondary skill bonus: Warfare (Health)."
+			}
 		}
 	},
 
@@ -46,6 +53,13 @@
 
 		"specialty" : {
 			"secondary" : "warfare"
+		},
+		"texts" : {
+			"specialty": {
+				"name": "Warfare",
+				"description": "Improves the creature Health bonus granted by Warfare while equipped with a First Aid Tent.",
+				"tooltip": "Secondary skill bonus: Warfare (Health)."
+			}
 		}
 	},
 
@@ -204,6 +218,13 @@
 
 		"specialty" : {
 			"secondary" : "warfare"
+		},
+		"texts" : {
+			"specialty": {
+				"name": "Warfare",
+				"description": "Improves the creature Health bonus granted by Warfare while equipped with a First Aid Tent.",
+				"tooltip": "Secondary skill bonus: Warfare (Health)."
+			}
 		}
 	},
 

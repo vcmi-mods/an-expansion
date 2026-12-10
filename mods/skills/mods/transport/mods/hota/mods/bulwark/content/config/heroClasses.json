@@ -1,0 +1,14 @@
+{
+	"hota.bulwark:chieftain" : {
+		"secondarySkills" : {
+			"pathfinding" : 0,
+			"logistics" : 0
+		}
+	},
+	"hota.bulwark:elder" : {
+		"secondarySkills" : {
+			"pathfinding" : 0,
+			"logistics" : 0
+		}
+	}
+}

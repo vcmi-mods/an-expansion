@@ -1,6 +1,6 @@
 {
 	"name" : "Friendly Creature",
-	"description" : "Some neutral creatures can mix with other factions without reduce morale (Peasant, Rogue, Enchanter, Sharpshooter)",
+	"description" : "Peasants, Rogues, Enchanters and Sharpshooters allow good and neutral alignments to mix without their usual faction morale penalties. Evil and undead penalties still apply.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",

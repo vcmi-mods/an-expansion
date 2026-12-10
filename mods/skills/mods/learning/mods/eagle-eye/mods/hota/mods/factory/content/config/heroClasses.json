@@ -1,0 +1,12 @@
+{
+	"hota.factory:mercenary" : {
+		"secondarySkills" : {
+			"eagleEye" : 0
+		}
+	},
+	"hota.factory:artificer" : {
+		"secondarySkills" : {
+			"eagleEye" : 0
+		}
+	}
+}

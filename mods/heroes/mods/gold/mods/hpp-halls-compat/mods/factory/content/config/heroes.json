@@ -1,0 +1,11 @@
+{
+	"hota.factory:14bertram": {
+		"texts": {
+			"specialty": {
+				"name": "Gold",
+				"description": "Increases kingdom's income by {300} gold per day plus {50} gold per hero level. Eligible for the HPP weekly {4000 gold} City Hall reward.",
+				"tooltip": "300 gold + 50 per hero level daily; eligible for the weekly 4000 gold City Hall reward."
+			}
+		}
+	}
+}

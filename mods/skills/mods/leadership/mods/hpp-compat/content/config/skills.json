@@ -1,0 +1,13 @@
+{
+	"core:leadership": {
+		"basic": {
+			"description": "{Basic Leadership}\n\nIncreases morale by {1} and grants permanent Mirth. {Inspired March}: a visit to a supported object granting positive morale for the next battle adds {100} movement points."
+		},
+		"advanced": {
+			"description": "{Advanced Leadership}\n\nIncreases morale by {2} and grants permanent Mirth. {Inspired March}: a visit to a supported object granting positive morale for the next battle adds {200} movement points."
+		},
+		"expert": {
+			"description": "{Expert Leadership}\n\nIncreases morale by {3} and grants permanent Mirth. {Inspired March}: a visit to a supported object granting positive morale for the next battle adds {300} movement points."
+		}
+	}
+}

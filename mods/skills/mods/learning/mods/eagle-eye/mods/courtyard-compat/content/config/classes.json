@@ -1,0 +1,12 @@
+{
+  "courtyard:aristocrat": {
+    "secondarySkills": {
+      "eagleEye": 0
+    }
+  },
+  "courtyard:philosopher": {
+    "secondarySkills": {
+      "eagleEye": 0
+    }
+  }
+}

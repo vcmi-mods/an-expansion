@@ -1,0 +1,16 @@
+{
+  "courtyard:aristocrat": {
+    "secondarySkills": {
+      "artillery": 0,
+      "ballistics": 0,
+      "firstAid": 0
+    }
+  },
+  "courtyard:philosopher": {
+    "secondarySkills": {
+      "artillery": 0,
+      "ballistics": 0,
+      "firstAid": 0
+    }
+  }
+}

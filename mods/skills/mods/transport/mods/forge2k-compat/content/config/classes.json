@@ -1,0 +1,14 @@
+{
+  "forge2k:cyborg2k": {
+    "secondarySkills": {
+      "logistics": 0,
+      "pathfinding": 0
+    }
+  },
+  "forge2k:technoJunk2k": {
+    "secondarySkills": {
+      "logistics": 0,
+      "pathfinding": 0
+    }
+  }
+}

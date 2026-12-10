@@ -1,0 +1,200 @@
+{
+	"core:ballista": {
+		"bonuses": {
+			"ansHppEwmCartPathMarker": {
+				"type": "MAGIC_SCHOOL_SKILL",
+				"subtype": "spellSchool.water",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "ARMY",
+				"hidden": true,
+				"limiters": [
+					[
+						"anyOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+						}
+					]
+				]
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel2": {
+		"bonuses": {
+			"ansHppEwmCartPathMarker": {
+				"type": "MAGIC_SCHOOL_SKILL",
+				"subtype": "spellSchool.water",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "ARMY",
+				"hidden": true,
+				"limiters": [
+					[
+						"anyOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+						}
+					]
+				]
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel3": {
+		"bonuses": {
+			"ansHppEwmCartPathMarker": {
+				"type": "MAGIC_SCHOOL_SKILL",
+				"subtype": "spellSchool.water",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "ARMY",
+				"hidden": true,
+				"limiters": [
+					[
+						"anyOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+						}
+					]
+				]
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel4": {
+		"bonuses": {
+			"ansHppEwmCartPathMarker": {
+				"type": "MAGIC_SCHOOL_SKILL",
+				"subtype": "spellSchool.water",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "ARMY",
+				"hidden": true,
+				"limiters": [
+					[
+						"anyOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+						}
+					]
+				]
+			}
+		}
+	},
+	"wake-of-gods.mapobjects.enhanced-war-machines-i:ballistaLevel5": {
+		"bonuses": {
+			"ansHppEwmCartPathMarker": {
+				"type": "MAGIC_SCHOOL_SKILL",
+				"subtype": "spellSchool.water",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "ARMY",
+				"hidden": true,
+				"limiters": [
+					[
+						"anyOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+						}
+					]
+				]
+			}
+		}
+	},
+	"hota.cannon:cannon": {
+		"bonuses": {
+			"ansHppEwmCartPathMarker": {
+				"type": "MAGIC_SCHOOL_SKILL",
+				"subtype": "spellSchool.fire",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "ARMY",
+				"hidden": true,
+				"limiters": [
+					[
+						"anyOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel2"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel3"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel4"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wake-of-gods.mapobjects.enhanced-war-machines-i:cartLevel5"
+						}
+					]
+				]
+			}
+		}
+	}
+}

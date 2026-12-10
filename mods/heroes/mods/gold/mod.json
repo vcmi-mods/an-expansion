@@ -1,6 +1,6 @@
 {
 	"name" : "Gold",
-	"description" : "Improve heroes gold specialties (9 origin factions)",
+	"description" : "Gold specialists generate 300 gold per day plus 50 per hero level.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",

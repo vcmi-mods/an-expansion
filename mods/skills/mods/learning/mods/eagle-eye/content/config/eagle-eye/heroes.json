@@ -3,8 +3,8 @@
 		"texts" : {
 			"specialty" : {
 				"name" : "Learning",
-				"description" : "Receives a 5% per level bonus to {Learning} skill percentage",
-				"tooltip" : "Skill: Learning"
+				"description" : "Increases the experience bonus from Learning by 5% per hero level. Does not increase the spell-learning chance.",
+				"tooltip" : "Secondary skill bonus: Learning (experience)."
 			}
 		},
 
@@ -36,8 +36,8 @@
 		"texts" : {
 			"specialty" : {
 				"name" : "Learning",
-				"description" : "Receives a 5% per level bonus to {Learning} skill percentage",
-				"tooltip" : "Skill: Learning"
+				"description" : "Increases the experience bonus from Learning by 5% per hero level. Does not increase the spell-learning chance.",
+				"tooltip" : "Secondary skill bonus: Learning (experience)."
 			}
 		},
 
@@ -69,8 +69,8 @@
 		"texts" : {
 			"specialty" : {
 				"name" : "Learning",
-				"description" : "Receives a 5% per level bonus to {Learning} skill percentage",
-				"tooltip" : "Skill: Learning"
+				"description" : "Increases the experience bonus from Learning by 5% per hero level. Does not increase the spell-learning chance.",
+				"tooltip" : "Secondary skill bonus: Learning (experience)."
 			}
 		},
 
@@ -116,8 +116,8 @@
 		"texts" : {
 			"specialty" : {
 				"name" : "Learning",
-				"description" : "Receives a 5% per level bonus to {Learning} skill percentage",
-				"tooltip" : "Skill: Learning"
+				"description" : "Increases the experience bonus from Learning by 5% per hero level. Does not increase the spell-learning chance.",
+				"tooltip" : "Secondary skill bonus: Learning (experience)."
 			}
 		},
 
@@ -149,8 +149,8 @@
 		"texts" : {
 			"specialty" : {
 				"name" : "Learning",
-				"description" : "Receives a 5% per level bonus to {Learning} skill percentage",
-				"tooltip" : "Skill: Learning"
+				"description" : "Increases the experience bonus from Learning by 5% per hero level. Does not increase the spell-learning chance.",
+				"tooltip" : "Secondary skill bonus: Learning (experience)."
 			}
 		},
 
@@ -182,8 +182,8 @@
 		"texts" : {
 			"specialty" : {
 				"name" : "Learning",
-				"description" : "Receives a 5% per level bonus to {Learning} skill percentage",
-				"tooltip" : "Skill: Learning"
+				"description" : "Increases the experience bonus from Learning by 5% per hero level. Does not increase the spell-learning chance.",
+				"tooltip" : "Secondary skill bonus: Learning (experience)."
 			}
 		},
 
@@ -215,8 +215,8 @@
 		"texts" : {
 			"specialty" : {
 				"name" : "Learning",
-				"description" : "Receives a 5% per level bonus to {Learning} skill percentage",
-				"tooltip" : "Skill: Learning"
+				"description" : "Increases the experience bonus from Learning by 5% per hero level. Does not increase the spell-learning chance.",
+				"tooltip" : "Secondary skill bonus: Learning (experience)."
 			}
 		},
 

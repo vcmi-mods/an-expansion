@@ -1,0 +1,23 @@
+{
+	"hota.bulwark:15vehr": {
+		"specialty": {
+			"bonuses": {
+				"gold": {
+					"val": 450
+				},
+				"more": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 50,
+					"updater": "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases kingdom's income by 500 gold per day at level 1, plus 50 gold for each additional hero level.",
+				"name": "Gold"
+			}
+		}
+	}
+}

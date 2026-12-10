@@ -1,0 +1,15 @@
+{
+	"name": "Warfare — Tears of Ashan / sanctuary-town",
+	"description": "Preserves Tears of Ashan mechanics while integrating An’s Expansion merged skills.",
+	"version": "1.0.0",
+	"author": "An’s Expansion compatibility contributors",
+	"modType": "Compatibility",
+	"keepDisabled": true,
+	"depends": [
+		"tears-of-ashan.toa-sanctuary-town",
+		"tears-of-ashan"
+	],
+	"heroClasses": [
+		"config/classes.json"
+	]
+}

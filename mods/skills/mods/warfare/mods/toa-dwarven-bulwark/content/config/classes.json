@@ -1,0 +1,23 @@
+{
+	"tears-of-ashan.toa-dwarven-bulwark:jarl": {
+		"secondarySkills": {
+			"artillery": 0,
+			"ballistics": 0,
+			"firstAid": 0
+		}
+	},
+	"tears-of-ashan.toa-dwarven-bulwark:runemage": {
+		"secondarySkills": {
+			"artillery": 0,
+			"ballistics": 0,
+			"firstAid": 0
+		}
+	},
+	"tears-of-ashan.toa-dwarven-bulwark:runemageIngaSpec": {
+		"secondarySkills": {
+			"artillery": 0,
+			"ballistics": 0,
+			"firstAid": 0
+		}
+	}
+}

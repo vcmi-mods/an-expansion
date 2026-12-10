@@ -1,13 +1,13 @@
 {
 	"name" : "An's Expansion",
-	"version" : "3.4.4",
+	"version" : "3.4.5",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://github.com/vdhan/an-expansion",
 	"modType" : "Expansion",
 	"licenseName" : "Creative Commons Attribution-NonCommercial-ShareAlike",
 	"licenseURL" : "https://creativecommons.org/licenses/by-nc-sa/4.0/",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"settings" : {
 		"heroes" : {
@@ -42,6 +42,12 @@
 		}
 	},
 	"changelog" : {
+		"3.4.5" : [
+			"Update to VCMI 1.8 and migrate deprecated bonuses",
+			"Improve optional compatibility with HotA, WoG, HPP, The Great Expansion, Tears of Ashan and other supported mods",
+			"Preserve replaced-skill specializations and starting skills",
+			"Update English descriptions and preserve existing translations"
+		],
 		"3.4.4" : [
 			"Add Dark"
 		],

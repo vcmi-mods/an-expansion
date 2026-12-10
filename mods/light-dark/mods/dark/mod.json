@@ -1,6 +1,6 @@
 {
 	"name" : "Dark",
-	"description" : "Bots produce the shroud around heroes, towns and map",
+	"description" : "AI heroes and towns create shroud; higher difficulties periodically shroud the entire map except currently observed tiles.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",

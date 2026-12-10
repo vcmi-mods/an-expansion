@@ -1,0 +1,26 @@
+{
+	"the-great-expansion:aery": {
+		"skills": [
+			{
+				"skill": "an-expansion.skills.transport:transport",
+				"level": "basic"
+			},
+			{
+				"skill": "the-great-expansion:eliteTraining",
+				"level": "basic"
+			}
+		]
+	},
+	"the-great-expansion:amani": {
+		"skills": [
+			{
+				"skill": "the-great-expansion:infliction",
+				"level": "basic"
+			},
+			{
+				"skill": "an-expansion.skills.transport:transport",
+				"level": "basic"
+			}
+		]
+	}
+}

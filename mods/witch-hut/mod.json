@@ -1,6 +1,6 @@
 {
 	"name" : "Witch Hut",
-	"description" : "Witch hut can teach high level skill",
+	"description" : "Witch Huts can teach or improve an eligible secondary skill up to Expert, subject to the hero’s skill limit.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",

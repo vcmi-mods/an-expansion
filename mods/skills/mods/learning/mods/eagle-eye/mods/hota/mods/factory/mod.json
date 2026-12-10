@@ -1,0 +1,17 @@
+{
+	"name" : "Eagle Eye > HOTA towns — Factory",
+	"description" : "Compatibility with HotA Factory.",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"contact" : "https://vudachoangan.com",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.factory"
+	],
+	"softDepends" : [
+		"hota.gamebalance.heroes"
+	],
+	"heroClasses" : [
+		"config/heroClasses"
+	]
+}

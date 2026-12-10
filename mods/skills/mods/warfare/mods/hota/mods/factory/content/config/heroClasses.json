@@ -1,0 +1,16 @@
+{
+	"hota.factory:mercenary" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
+		}
+	},
+	"hota.factory:artificer" : {
+		"secondarySkills" : {
+			"artillery" : 0,
+			"ballistics" : 0,
+			"firstAid" : 0
+		}
+	}
+}

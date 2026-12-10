@@ -1,0 +1,17 @@
+{
+  "name": "Transport — courtyard compatibility",
+  "description": "Migrates obsolete skills and preserves associated mechanics.",
+  "version": "1.0.0",
+  "author": "An’s Expansion compatibility contributors",
+  "modType": "Compatibility",
+  "keepDisabled": true,
+  "depends": [
+    "courtyard"
+  ],
+  "heroes": [
+    "config/heroes.json"
+  ],
+  "heroClasses": [
+    "config/classes.json"
+  ]
+}

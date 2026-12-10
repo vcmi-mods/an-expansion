@@ -1,0 +1,17 @@
+{
+  "skillmasters:palaur": {
+    "skills": [
+      {
+        "skill": "an-expansion.skills.warfare:warfare",
+        "level": "basic"
+      }
+    ]
+  },
+  "skillmasters:sevendor": {
+    "skills": {
+      "modify@1": {
+        "skill": "an-expansion.skills.warfare:warfare"
+      }
+    }
+  }
+}

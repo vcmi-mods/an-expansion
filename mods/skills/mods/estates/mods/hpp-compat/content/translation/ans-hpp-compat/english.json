@@ -1,0 +1,5 @@
+{
+	"skill.core.estates.description.basic": "{Basic Estates}\n\nGenerates {250} gold, {1 wood} and {1 ore} per day for the owner. Improves marketplace exchange rates for the entire team as if it had {1} additional marketplace(s).",
+	"skill.core.estates.description.advanced": "{Advanced Estates}\n\nGenerates {500} gold, {1 wood} and {1 ore} per day for the owner. Improves marketplace exchange rates for the entire team as if it had {2} additional marketplace(s).",
+	"skill.core.estates.description.expert": "{Expert Estates}\n\nGenerates {1000} gold, {1 wood} and {1 ore} per day for the owner. Improves marketplace exchange rates for the entire team as if it had {3} additional marketplace(s)."
+}

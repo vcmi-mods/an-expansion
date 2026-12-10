@@ -1,0 +1,16 @@
+{
+  "forge2k:cyborg2k": {
+    "secondarySkills": {
+      "artillery": 0,
+      "ballistics": 0,
+      "firstAid": 0
+    }
+  },
+  "forge2k:technoJunk2k": {
+    "secondarySkills": {
+      "artillery": 0,
+      "ballistics": 0,
+      "firstAid": 0
+    }
+  }
+}

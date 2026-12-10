@@ -1,0 +1,24 @@
+{
+	"name" : "Warfare — Tears of Ashan compatibility",
+	"description" : "Preserves ToA Artillery mastery, replaces obsolete starting skills with Warfare, and retains ToA alternative skills and First Aid specialties.",
+	"version" : "1.0.0",
+	"author" : "An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
+		"tears-of-ashan",
+		"an-expansion.skills.warfare.hota",
+		"hota.cannon",
+		"hota.gamebalance.skills.firstaid",
+		"an-expansion.skills.warfare.hota.cannon"
+	],
+	"softDepends" : [
+		"an-expansion.skills.transport.warfare-transport"
+	],
+	"skills" : [
+		"config/skills.json"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"hota.factory:14bertram" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "Increases kingdom's income by 300 gold per day, plus 50 gold for each level gained"
+			}
+		},
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"val" : 300
+				},
+				"more" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
+				}
+			}
+		}
+	}
+}

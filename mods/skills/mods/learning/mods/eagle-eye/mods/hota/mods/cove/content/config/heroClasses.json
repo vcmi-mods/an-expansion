@@ -1,0 +1,12 @@
+{
+	"hota.cove:captain" : {
+		"secondarySkills" : {
+			"eagleEye" : 0
+		}
+	},
+	"hota.cove:navigator" : {
+		"secondarySkills" : {
+			"eagleEye" : 0
+		}
+	}
+}

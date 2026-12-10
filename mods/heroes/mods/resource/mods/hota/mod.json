@@ -4,14 +4,10 @@
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
-	"modType" : "Creatures",
-
+	"modType" : "Compatibility",
 	"depends" : [
-		"hota.cove",
-		"hota.factory",
-		"hota.bulwark"
+		"hota"
 	],
-
 	"changelog" : {
 		"Cove" : [
 			"Earn 250 gold per day"
@@ -23,7 +19,6 @@
 			"Earn 1 gem per day"
 		]
 	},
-
 	"vietnamese" : {
 		"name" : "Tài Nguyên > HOTA",
 		"description" : "Hỗ trợ bản mở rộng HOTA",
@@ -39,9 +34,5 @@
 				"Thêm 1 ngọc mỗi ngày"
 			]
 		}
-	},
-
-	"creatures" : [
-		"config/resource-hota"
-	]
+	}
 }

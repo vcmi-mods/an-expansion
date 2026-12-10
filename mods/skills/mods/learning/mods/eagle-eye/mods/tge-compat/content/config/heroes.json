@@ -1,0 +1,14 @@
+{
+	"the-great-expansion:forbest": {
+		"skills": [
+			{
+				"skill": "core:learning",
+				"level": "basic"
+			},
+			{
+				"skill": "the-great-expansion:manaReserves",
+				"level": "basic"
+			}
+		]
+	}
+}

@@ -1,6 +1,6 @@
 {
 	"name" : "Light",
-	"description" : "Increase scouting range of heroes to 7, towns to 10, Lookout Tower to 25",
+	"description" : "Increases base scouting radius to 7 for heroes and 10 for towns (25 with Lookout Tower).",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",

@@ -1,0 +1,14 @@
+{
+	"name" : "Resource > HOTA — Factory",
+	"description" : "Compatibility with HotA Factory.",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"contact" : "https://vudachoangan.com",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.factory"
+	],
+	"creatures" : [
+		"config/creatures"
+	]
+}

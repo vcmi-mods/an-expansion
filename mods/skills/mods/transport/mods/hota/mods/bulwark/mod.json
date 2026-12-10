@@ -1,0 +1,21 @@
+{
+	"name" : "Transport > HOTA — Bulwark",
+	"description" : "Compatibility with HotA Bulwark.",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"contact" : "https://vudachoangan.com",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.bulwark",
+		"an-expansion.skills.transport"
+	],
+	"softDepends" : [
+		"hota.gamebalance.heroes"
+	],
+	"heroes" : [
+		"config/heroes"
+	],
+	"heroClasses" : [
+		"config/heroClasses"
+	]
+}

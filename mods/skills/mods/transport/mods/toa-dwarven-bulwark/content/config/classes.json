@@ -1,0 +1,20 @@
+{
+	"tears-of-ashan.toa-dwarven-bulwark:jarl": {
+		"secondarySkills": {
+			"logistics": 0,
+			"pathfinding": 0
+		}
+	},
+	"tears-of-ashan.toa-dwarven-bulwark:runemage": {
+		"secondarySkills": {
+			"logistics": 0,
+			"pathfinding": 0
+		}
+	},
+	"tears-of-ashan.toa-dwarven-bulwark:runemageIngaSpec": {
+		"secondarySkills": {
+			"logistics": 0,
+			"pathfinding": 0
+		}
+	}
+}

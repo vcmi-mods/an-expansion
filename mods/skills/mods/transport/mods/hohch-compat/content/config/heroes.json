@@ -1,0 +1,30 @@
+{
+  "hohch:chro_fograr": {
+    "skills": {
+      "modify@2": {
+        "skill": "an-expansion.skills.transport:transport"
+      }
+    }
+  },
+  "hohch:chro_mensor": {
+    "skills": {
+      "modify@2": {
+        "skill": "an-expansion.skills.transport:transport"
+      }
+    }
+  },
+  "hohch:chro_ponific": {
+    "skills": {
+      "modify@2": {
+        "skill": "an-expansion.skills.transport:transport"
+      }
+    }
+  },
+  "hohch:chro_zarm": {
+    "skills": {
+      "modify@2": {
+        "skill": "an-expansion.skills.transport:transport"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+	"hota.factory:cowboy" : {
+		"abilities" : {
+			"earn" : {
+				"type" : "GENERATE_RESOURCE",
+				"subtype" : "resource.wood",
+				"val" : 1,
+				"propagator" : "HERO"
+			},
+			"earn2" : {
+				"type" : "GENERATE_RESOURCE",
+				"subtype" : "resource.ore",
+				"val" : 1,
+				"propagator" : "HERO"
+			}
+		}
+	}
+}

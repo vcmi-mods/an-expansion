@@ -1,0 +1,15 @@
+{
+	"name" : "Warfare > HOTA — Cannon",
+	"description" : "Compatibility with HotA Cannon.",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"contact" : "https://vudachoangan.com",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.cannon",
+		"an-expansion.skills.warfare"
+	],
+	"skills" : [
+		"config/skills"
+	]
+}
