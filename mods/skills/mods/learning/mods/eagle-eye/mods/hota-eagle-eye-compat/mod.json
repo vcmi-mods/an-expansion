@@ -16,5 +16,10 @@
 	],
 	"artifacts" : [
 		"config/artifacts.json"
-	]
+	],
+	"vietnamese" : {
+		"translations" : [
+			"translation/vietnamese.json"
+		]
+	}
 }
