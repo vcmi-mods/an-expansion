@@ -59,7 +59,7 @@
 	"mod.light-dark.dark.name" : "Dark",
 	"mod.light-dark.dark.description" : "AI heroes and towns create shroud; higher difficulties periodically shroud the entire map except currently observed tiles.",
 	"mod.light-dark.light.name" : "Light",
-	"mod.light-dark.light.description" : "Increases base scouting radius to 7 for heroes and 10 for towns (25 with Lookout Tower).",
+	"mod.light-dark.light.description" : "Increases base scouting radius to 8 for heroes and 10 for towns (25 with Lookout Tower).",
 	"mod.long-live-paletxtin.name" : "Long Live Peasant",
 	"mod.long-live-paletxtin.description" : "Peasants now have 2 hit points and damage 1 - 2",
 	"mod.modern-font.name" : "Modern Font",
