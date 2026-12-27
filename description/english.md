@@ -5,8 +5,6 @@
 - Long Live Peasant: Peasants have 2 Health and 1–2 damage
 - Witch Huts can teach or improve an eligible skill up to Expert, subject to the skill limit
 - Friendly Creature lets Peasants, Rogues, Enchanters and Sharpshooters support mixing various alignments. Undead morale penalties still apply
-- Light increases base hero/town sight radii to 8/10; Lookout Tower raises town sight to 25
-- Dark grants AI heroes and towns on Pawn/Knight/Rook/Queen/King a shroud radius of 10/11/12/13/15. On Knight/Rook/Queen/King the full map is shrouded every 28/21/14/7 days, excluding currently observed tiles. Light and Dark are mutually exclusive
 
 ## Neutral upgrades
 - Peasant → Rogue; Gold Golem → Diamond Golem; Boar → Nomad (other mods may supply different upgrades)
@@ -22,6 +20,13 @@
 - More Skills raises the skill limit to 16; other expansions can override the limit.
 - Transport merges Logistics and Pathfinding: +5/10/20% land movement, −5/10/15 base tile cost, and 25/50/75% reduction in rough terrain penalties
 - Warfare merges Artillery, First Aid and Ballistics: manual machine control, +5/10/15% creature Health with a First Aid Tent, 100/150/200 tent healing power, 50/75/100% chance of double ballista damage, an additional ballista attack at Advanced and Expert, and a catapult shot bonus of 1/2/3. Standard ballista, tent and catapult damage caps are 40% of maximum Health per damage event
-- Optional compatibility components automatically activate when their dependencies are satisfied; HPP, WoG, ToA and other expansions can alter specific Warfare effects. See ANS compatibility notes for details
 
-If there is any compatibility problem, please open an issue on [https://github.com/vdhan/an-expansion](https://github.com/vdhan/an-expansion) or email me vdhan@yandex.com
+## Light & Dark
+- Light increases base hero/town/Lookout Tower sight radii
+- Dark grants AI heroes and towns a shroud. On Knight/Rook/Queen/King the full map is also shrouded, excluding currently observed tiles. Read more on Changelog of respective submod
+- Light and Dark are mutually exclusive
+
+## Compatibility
+- If there is any compatibility problem, please open an issue on [https://github.com/vdhan/an-expansion](https://github.com/vdhan/an-expansion) or email me vdhan@yandex.com
+
+*I do not approve of any changes made to this mod without my consent. I only approve of translations and formatting updates being made without my input so that the mod remains accessible to everyone*

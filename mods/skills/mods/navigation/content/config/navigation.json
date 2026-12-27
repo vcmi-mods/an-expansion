@@ -2,8 +2,9 @@
 	"core:navigation" : {
 		"base" : {
 			"effects" : {
-				"xtra" : {
-					"type" : "FREE_SHIP_BOARDING"
+				"them" : {
+					"type" : "FREE_SHIP_BOARDING",
+					"subtype" : "shipBoardingSail"
 				}
 			}
 		},

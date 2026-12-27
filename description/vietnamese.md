@@ -35,3 +35,6 @@ Tướng 1 số thành có thể tạo tài nguyên:
 ## Sáng & Tối
 - Sáng: Tăng tầm nhìn của tướng, thành
 - Tối: Máy tạo màn sương xung quanh tướng, thành và bản đồ
+
+## Tương thích
+Nếu có vấn đề về tương thích giữa các bản sửa đổi, hãy mở 1 issue trên [https://github.com/vdhan/an-expansion](https://github.com/vdhan/an-expansion) hoặc gửi email vdhan@yandex.com

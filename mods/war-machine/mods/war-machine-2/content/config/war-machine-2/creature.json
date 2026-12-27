@@ -5,7 +5,6 @@
 				"type" : "DAMAGE_RECEIVED_CAP",
 				"val" : 40,
 				"valueType" : "AT_MOST",
-				"propagator" : "ARMY",
 				"limiters" : [
 					{
 						"type" : "CREATURE_TYPE_LIMITER",
