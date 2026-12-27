@@ -27,6 +27,6 @@
 - Light and Dark are mutually exclusive
 
 ## Compatibility
-- If there is any compatibility problem, please open an issue on [https://github.com/vdhan/an-expansion](https://github.com/vdhan/an-expansion) or email me vdhan@yandex.com
+If there is any compatibility problem, please open an issue on [https://github.com/vdhan/an-expansion](https://github.com/vdhan/an-expansion) or email me vdhan@yandex.com
 
 *I do not approve of any changes made to this mod without my consent. I only approve of translations and formatting updates being made without my input so that the mod remains accessible to everyone*
