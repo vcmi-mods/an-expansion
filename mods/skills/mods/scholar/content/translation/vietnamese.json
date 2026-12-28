@@ -1,1 +1,5 @@
-{}
+{
+	"skill.core.scholar.description.basic" : "{Dạy Học sơ cấp}\n\nTướng dạy lẫn nhau phép đến cấp 2 và tăng 1 trí",
+	"skill.core.scholar.description.advanced" : "{Dạy Học trung cấp}\n\nTướng dạy lẫn nhau phép đến cấp 3 và tăng 2 trí",
+	"skill.core.scholar.description.expert" : "{Dạy Học cao cấp}\n\nTướng dạy lẫn nhau phép đến cấp 5 và tăng 3 trí"
+}
