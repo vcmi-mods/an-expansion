@@ -10,12 +10,16 @@
 		"hota.gamebalance.skills.estates"
 	],
 
+	"conflicts" : [
+		"hirki-plus-patch.skills.estates"
+	],
+
 	"vietnamese" : {
 		"name" : "Tài Sản",
 		"description" : "Tài Sản tăng 250/500/1000 vàng, 1 gỗ và 1 quặng mỗi ngày",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
-			"translation/estates/vietnamese"
+			"translation/vietnamese"
 		]
 	},
 

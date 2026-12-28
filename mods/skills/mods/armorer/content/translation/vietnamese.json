@@ -1,1 +1,5 @@
-{}
+{
+	"skill.core.armorer.description.basic" : "{Giáp sơ cấp}\nGiảm 5% sát thương vật lí và đầu trận ếm Thạch Bì cho 10 vòng",
+	"skill.core.armorer.description.advanced" : "{Giáp trung cấp}\nGiảm 10% sát thương vật lí và đầu trận ếm Thạch Bì cho 20 vòng",
+	"skill.core.armorer.description.expert" : "{Giáp cao cấp}\nGiảm 15% sát thương vật lí và đầu trận ếm Thạch Bì cho 40 vòng"
+}

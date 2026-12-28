@@ -1,1 +1,5 @@
-{}
+{
+	"skill.core.luck.description.basic" : "{May Mắn sơ cấp}\nTăng 1 may mắn và ếm Vận May vĩnh cửu",
+	"skill.core.luck.description.advanced" : "{May Mắn trung cấp}\nTăng 2 may mắn và ếm Vận May vĩnh cửu",
+	"skill.core.luck.description.expert" : "{May Mắn cao cấp}\nTăng 3 may mắn và ếm Vận May vĩnh cửu"
+}

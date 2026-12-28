@@ -5,26 +5,26 @@
 				"enchant" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
+					"val" : 2,
 					"addInfo" : {
 						"spell" : "core:fortune",
-						"massive" : false
+						"massive" : true
 					},
-					"val" : 3,
 					"valueType" : "BASE_NUMBER"
 				}
 			}
 		},
 
 		"basic" : {
-			"description" : "{Basic Luck}\nIncreases luck by 1 and casts Fortune permanently"
+			"description" : "{Basic Luck}\nIncreases luck by 1 and casts mass Fortune permanently"
 		},
 
 		"advanced" : {
-			"description" : "{Advanced Luck}\nIncreases luck by 2 and casts Fortune permanently"
+			"description" : "{Advanced Luck}\nIncreases luck by 2 and casts mass Fortune permanently"
 		},
 
 		"expert" : {
-			"description" : "{Expert Luck}\nIncreases luck by 3 and casts Fortune permanently"
+			"description" : "{Expert Luck}\nIncreases luck by 3 and casts mass Fortune permanently"
 		}
 	}
 }
