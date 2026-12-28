@@ -1,5 +1,5 @@
 {
-	"skill.core.luck.description.advanced" : "{Advanced Luck}\nIncreases luck by 2 and casts Fortune permanently",
-	"skill.core.luck.description.basic" : "{Basic Luck}\nIncreases luck by 1 and casts Fortune permanently",
-	"skill.core.luck.description.expert" : "{Expert Luck}\nIncreases luck by 3 and casts Fortune permanently"
+	"skill.core.luck.description.advanced" : "{Advanced Luck}\nIncreases luck by 2 and casts mass Fortune permanently",
+	"skill.core.luck.description.basic" : "{Basic Luck}\nIncreases luck by 1 and casts mass Fortune permanently",
+	"skill.core.luck.description.expert" : "{Expert Luck}\nIncreases luck by 3 and casts mass Fortune permanently"
 }
