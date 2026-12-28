@@ -17,17 +17,17 @@
 		],
 
 		"knight" : [
-			"Cover 10 square radius around heroes and towns",
+			"Cover 11 square radius around heroes and towns",
 			"Cover full map every 28 days (1 month)"
 		],
 
 		"rook" : [
-			"Cover 10 square radius around heroes and towns",
+			"Cover 12 square radius around heroes and towns",
 			"Cover full map every 21 days (3 weeks)"
 		],
 
 		"queen" : [
-			"Cover 10 square radius around heroes and towns",
+			"Cover 13 square radius around heroes and towns",
 			"Cover full map every 14 days (2 weeks)"
 		],
 
@@ -47,17 +47,17 @@
 			],
 
 			"Mã" : [
-				"Phủ bán kính 10 ô xung quanh tướng và thành",
+				"Phủ bán kính 11 ô xung quanh tướng và thành",
 				"Phủ toàn bản đồ mỗi 28 ngày (1 tháng)"
 			],
 
 			"Xe" : [
-				"Phủ bán kính 10 ô xung quanh tướng và thành",
+				"Phủ bán kính 12 ô xung quanh tướng và thành",
 				"Phủ toàn bản đồ mỗi 21 ngày (3 tuần)"
 			],
 
 			"Hậu" : [
-				"Phủ bán kính 10 ô xung quanh tướng và thành",
+				"Phủ bán kính 13 ô xung quanh tướng và thành",
 				"Phủ toàn bản đồ mỗi 14 ngày (2 tuần)"
 			],
 

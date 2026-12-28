@@ -1,6 +1,6 @@
 {
 	"name" : "An's Expansion",
-	"version" : "3.4.5",
+	"version" : "3.4.6",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://github.com/vdhan/an-expansion",
 	"modType" : "Expansion",
@@ -35,7 +35,8 @@
 			"monthPlagueProbability" : 0
 		},
 		"pathfinder" : {
-			"useMonolithOneWayUnique" : true
+			"useMonolithOneWayUnique" : true,
+			"useMonolithOneWayRandom" : true
 		},
 		"spells" : {
 			"dimensionDoorTriggersGuards" : true
@@ -93,6 +94,9 @@
 		"name" : "An's Expansion",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"changelog" : {
+			"3.4.5" : [
+				"Cập nhật lên VCMI 1.8"
+			],
 			"3.4.4" : [
 				"Thêm Tối"
 			],

@@ -13,5 +13,10 @@
 	],
 	"heroes" : [
 		"config/heroes"
-	]
+	],
+	"vietnamese" : {
+		"translations" : [
+			"translation/vietnamese.json"
+		]
+	}
 }

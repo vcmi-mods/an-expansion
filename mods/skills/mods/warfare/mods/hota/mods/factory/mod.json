@@ -17,5 +17,10 @@
 	],
 	"heroClasses" : [
 		"config/heroClasses"
-	]
+	],
+	"vietnamese" : {
+		"translations" : [
+			"translation/vietnamese.json"
+		]
+	}
 }

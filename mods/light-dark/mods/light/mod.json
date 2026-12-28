@@ -1,6 +1,6 @@
 {
 	"name" : "Light",
-	"description" : "Increases base scouting radius to 7 for heroes and 10 for towns (25 with Lookout Tower).",
+	"description" : "Increases base scouting radius to 8 for heroes and 10 for towns (25 with Lookout Tower).",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
@@ -13,13 +13,13 @@
 
 	"vietnamese" : {
 		"name" : "Sáng",
-		"description" : "Tăng tầm nhìn của tướng lên 7, các thành lên 10, Tháp Quan Sát lên 25",
+		"description" : "Tăng tầm nhìn của tướng lên 8, các thành lên 10, Tháp Quan Sát lên 25",
 		"author" : "Vũ Đắc Hoàng Ân"
 	},
 
 	"settings" : {
 		"heroes" : {
-			"baseScoutingRange" : 7
+			"baseScoutingRange" : 8
 		},
 
 		"towns" : {

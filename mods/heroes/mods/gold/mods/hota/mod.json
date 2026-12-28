@@ -4,16 +4,13 @@
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
-	"modType" : "Compatibility",
+	"modType" : "Heroes",
 	"depends" : [
 		"hota"
 	],
 	"vietnamese" : {
 		"name" : "Vàng > HOTA",
 		"description" : "Hỗ trợ bản mở rộng HOTA",
-		"author" : "Vũ Đắc Hoàng Ân",
-		"translations" : [
-			"translation/gold-hota/vietnamese"
-		]
+		"author" : "Vũ Đắc Hoàng Ân"
 	}
 }

@@ -1,17 +1,21 @@
 {
 	"name" : "Leadership",
-	"description" : "Leadership also casts Mirth permanently",
+	"description" : "Leadership also increase 150/250/400 land movement per day",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Skills",
 
+	"conflicts" : [
+		"hirki-plus-patch.skills.leadership"
+	],
+
 	"vietnamese" : {
 		"name" : "Lãnh Đạo",
-		"description" : "Lãnh Đạo còn ếm Khích Lệ vĩnh cửu",
+		"description" : "Lãnh Đạo còn tăng 150/250/400 di chuyển trên bộ mỗi ngày",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
-			"translation/leadership/vietnamese"
+			"translation/vietnamese"
 		]
 	},
 

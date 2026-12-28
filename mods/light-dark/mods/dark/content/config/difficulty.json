@@ -14,7 +14,7 @@
 			"globalBonuses" : [
 				{
 					"type" : "DARKNESS",
-					"val" : 10,
+					"val" : 11,
 					"sourceType" : "OTHER"
 				},
 
@@ -30,7 +30,7 @@
 			"globalBonuses" : [
 				{
 					"type" : "DARKNESS",
-					"val" : 10,
+					"val" : 12,
 					"sourceType" : "OTHER"
 				},
 
@@ -46,7 +46,7 @@
 			"globalBonuses" : [
 				{
 					"type" : "DARKNESS",
-					"val" : 10,
+					"val" : 13,
 					"sourceType" : "OTHER"
 				},
 

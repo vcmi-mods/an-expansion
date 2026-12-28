@@ -2,29 +2,39 @@
 	"core:leadership" : {
 		"base" : {
 			"effects" : {
-				"enchant" : {
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "core:mirth",
-						"massive" : false
-					},
-					"val" : 3,
-					"valueType" : "BASE_NUMBER"
+				"thanToc" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"valueType" : "ADDITIVE_VALUE"
 				}
 			}
 		},
 
 		"basic" : {
-			"description" : "{Basic Leadership}\nIncreases morale by 1 and casts Mirth permanently"
+			"description" : "{Basic Leadership}\nIncreases morale by 1 and 150 land movement per day",
+			"effects" : {
+				"thanToc" : {
+					"val" : 150
+				}
+			}
 		},
 
 		"advanced" : {
-			"description" : "{Advanced Leadership}\nIncreases morale by 2 and casts Mirth permanently"
+			"description" : "{Advanced Leadership}\nIncreases morale by 2 and 250 land movement per day",
+			"effects" : {
+				"thanToc" : {
+					"val" : 250
+				}
+			}
 		},
 
 		"expert" : {
-			"description" : "{Expert Leadership}\nIncreases morale by 3 and casts Mirth permanently"
+			"description" : "{Expert Leadership}\nIncreases morale by 3 and 400 land movement per day",
+			"effects" : {
+				"thanToc" : {
+					"val" : 400
+				}
+			}
 		}
 	}
 }

@@ -1,14 +1,21 @@
 {
 	"core:enchanter" : {
 		"abilities" : {
-			"friendly" : {
+			"thanThien" : {
 				"type" : "ALIGNMENT_MIX",
-				"subtype" : "alignmentGood",
+				"subtype" : "alignmentNone",
 				"propagator" : "ARMY"
 			},
-			"friendlyNeutral" : {
+
+			"thanThien2" : {
 				"type" : "ALIGNMENT_MIX",
 				"subtype" : "alignmentNeutral",
+				"propagator" : "ARMY"
+			},
+
+			"thanThien1" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
 				"propagator" : "ARMY"
 			}
 		}
@@ -16,14 +23,21 @@
 
 	"core:sharpshooter" : {
 		"abilities" : {
-			"friendly" : {
+			"thanThien" : {
 				"type" : "ALIGNMENT_MIX",
-				"subtype" : "alignmentGood",
+				"subtype" : "alignmentNone",
 				"propagator" : "ARMY"
 			},
-			"friendlyNeutral" : {
+
+			"thanThien2" : {
 				"type" : "ALIGNMENT_MIX",
 				"subtype" : "alignmentNeutral",
+				"propagator" : "ARMY"
+			},
+
+			"thanThien1" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
 				"propagator" : "ARMY"
 			}
 		}
@@ -31,14 +45,27 @@
 
 	"core:peasant" : {
 		"abilities" : {
-			"friendly" : {
+			"thanThien" : {
 				"type" : "ALIGNMENT_MIX",
-				"subtype" : "alignmentGood",
+				"subtype" : "alignmentNone",
 				"propagator" : "ARMY"
 			},
-			"friendlyNeutral" : {
+
+			"thanThien3" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentEvil",
+				"propagator" : "ARMY"
+			},
+
+			"thanThien2" : {
 				"type" : "ALIGNMENT_MIX",
 				"subtype" : "alignmentNeutral",
+				"propagator" : "ARMY"
+			},
+
+			"thanThien1" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
 				"propagator" : "ARMY"
 			}
 		}
@@ -46,14 +73,27 @@
 
 	"core:rogue" : {
 		"abilities" : {
-			"friendly" : {
+			"thanThien" : {
 				"type" : "ALIGNMENT_MIX",
-				"subtype" : "alignmentGood",
+				"subtype" : "alignmentNone",
 				"propagator" : "ARMY"
 			},
-			"friendlyNeutral" : {
+
+			"thanThien3" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentEvil",
+				"propagator" : "ARMY"
+			},
+
+			"thanThien2" : {
 				"type" : "ALIGNMENT_MIX",
 				"subtype" : "alignmentNeutral",
+				"propagator" : "ARMY"
+			},
+
+			"thanThien1" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
 				"propagator" : "ARMY"
 			}
 		}

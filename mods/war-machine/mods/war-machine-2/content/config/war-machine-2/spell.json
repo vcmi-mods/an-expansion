@@ -4,17 +4,13 @@
 			"base" : {
 				"battleEffects" : {
 					"cure" : {
-						"type" : "core:dispel",
+						"type" : "dispel",
 						"dispelPositive" : false,
 						"dispelNegative" : true,
 						"dispelNeutral" : false,
 						"optional" : true
 					}
 				}
-			},
-
-			"none" : {
-				"power" : 20
 			},
 
 			"basic" : {

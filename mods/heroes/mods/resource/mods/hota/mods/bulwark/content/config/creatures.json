@@ -3,7 +3,7 @@
 		"abilities" : {
 			"earn" : {
 				"type" : "GENERATE_RESOURCE",
-				"subtype" : "resource.gems",
+				"subtype" : "gems",
 				"val" : 1,
 				"propagator" : "HERO"
 			}

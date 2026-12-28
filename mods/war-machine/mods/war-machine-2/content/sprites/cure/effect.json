@@ -1,65 +1,25 @@
 {
 	"basepath" : "cure/effect/",
-	"images" : [
+	"sequences" : [
 		{
-			"frame" : 0,
-			"file" : "1"
-		},
-		{
-			"frame" : 1,
-			"file" : "2"
-		},
-		{
-			"frame" : 2,
-			"file" : "3"
-		},
-		{
-			"frame" : 3,
-			"file" : "4"
-		},
-		{
-			"frame" : 4,
-			"file" : "5"
-		},
-		{
-			"frame" : 5,
-			"file" : "6"
-		},
-		{
-			"frame" : 6,
-			"file" : "7"
-		},
-		{
-			"frame" : 7,
-			"file" : "8"
-		},
-		{
-			"frame" : 8,
-			"file" : "9"
-		},
-		{
-			"frame" : 9,
-			"file" : "10"
-		},
-		{
-			"frame" : 10,
-			"file" : "11"
-		},
-		{
-			"frame" : 11,
-			"file" : "12"
-		},
-		{
-			"frame" : 12,
-			"file" : "13"
-		},
-		{
-			"frame" : 13,
-			"file" : "14"
-		},
-		{
-			"frame" : 14,
-			"file" : "15"
+			"group" : 0,
+			"frames" : [
+				"1",
+				"2",
+				"3",
+				"4",
+				"5",
+				"6",
+				"7",
+				"8",
+				"9",
+				"10",
+				"11",
+				"12",
+				"13",
+				"14",
+				"15"
+			]
 		}
 	]
 }
