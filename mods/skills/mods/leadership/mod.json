@@ -1,6 +1,6 @@
 {
 	"name" : "Leadership",
-	"description" : "Leadership also increase 150/250/400 land movement per day",
+	"description" : "Leadership also casts Mirth permanently and increases 150/250/400 land movement per day",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
@@ -12,7 +12,7 @@
 
 	"vietnamese" : {
 		"name" : "Lãnh Đạo",
-		"description" : "Lãnh Đạo còn tăng 150/250/400 di chuyển trên bộ mỗi ngày",
+		"description" : "Lãnh Đạo còn ếm Khích Lệ vĩnh cửu và tăng 150/250/400 di chuyển trên bộ mỗi ngày",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
 			"translation/vietnamese"
