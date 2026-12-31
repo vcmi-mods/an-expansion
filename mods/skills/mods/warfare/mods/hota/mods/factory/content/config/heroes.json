@@ -1,18 +1,15 @@
 {
 	"hota.factory:valquest" : {
-		"skills" : [
-			{
-				"skill" : "armorer",
-				"level" : "basic"
-			},
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		],
+		},
+
 		"specialty" : {
 			"secondary" : "warfare"
 		},
+
 		"texts" : {
 			"specialty" : {
 				"name" : "Warfare",
@@ -21,20 +18,18 @@
 			}
 		}
 	},
+
 	"hota.factory:05floribert" : {
-		"skills" : [
-			{
-				"skill" : "armorer",
-				"level" : "basic"
-			},
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		],
+		},
+
 		"specialty" : {
 			"secondary" : "warfare"
 		},
+
 		"texts" : {
 			"specialty" : {
 				"name" : "Warfare",
@@ -43,11 +38,12 @@
 			}
 		}
 	},
+
 	"hota.factory:08morton" : {
 		"skills" : [
 			{
 				"skill" : "warfare",
-				"level" : "basic"
+				"level" : "advanced"
 			}
 		]
 	}

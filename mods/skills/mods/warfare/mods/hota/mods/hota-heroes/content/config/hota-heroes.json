@@ -1,43 +1,25 @@
 {
 	"hota.heroes:ranloo" : {
-		"skills" : [
-			{
-				"skill" : "necromancy",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"hota.heroes:gruezak" : {
-		"skills" : [
-			{
-				"skill" : "offence",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"hota.heroes:areshrak" : {
-		"skills" : [
-			{
-				"skill" : "armorer",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	}
 }

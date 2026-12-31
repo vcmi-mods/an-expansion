@@ -1,15 +1,10 @@
 {
 	"hota.bulwark:13biarma" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		],
+		},
 
 		"specialty" : {
 			"secondary" : "warfare"

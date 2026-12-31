@@ -8,6 +8,7 @@
 	"depends" : [
 		"hota"
 	],
+
 	"vietnamese" : {
 		"name" : "Vàng > HOTA",
 		"description" : "Hỗ trợ bản mở rộng HOTA",

@@ -7,6 +7,7 @@
 				"val" : 1,
 				"propagator" : "HERO"
 			},
+
 			"earn2" : {
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "ore",

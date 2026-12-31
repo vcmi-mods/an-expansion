@@ -5,7 +5,6 @@
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Skills",
-
 	"softDepends" : [
 		"hota.gamebalance.heroes",
 		"hota.gamebalance.skills.firstaid"

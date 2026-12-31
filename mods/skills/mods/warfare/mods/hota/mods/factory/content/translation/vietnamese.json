@@ -1,1 +1,8 @@
-{}
+{
+  "hero.hota.factory.05floribert.specialty.name" : "Khí Tài",
+	"hero.hota.factory.05floribert.specialty.description" : "Khí Tài tăng thêm máu cho quân khi có lều sơ cứu",
+	"hero.hota.factory.05floribert.specialty.tooltip" : "Nội tại: Khí Tài",
+  "hero.hota.factory.valquest.specialty.name" : "Khí Tài",
+	"hero.hota.factory.valquest.specialty.description" : "Khí Tài tăng thêm máu cho quân khi có lều sơ cứu",
+	"hero.hota.factory.valquest.specialty.tooltip" : "Nội tại: Khí Tài"
+}

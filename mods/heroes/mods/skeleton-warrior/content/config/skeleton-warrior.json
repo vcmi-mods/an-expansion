@@ -9,6 +9,7 @@
 						"creature" : "core:skeleton"
 					}
 				],
+
 				"addInfo" : "creature.skeletonWarrior",
 				"propagator" : "HERO"
 			}

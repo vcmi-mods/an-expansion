@@ -9,6 +9,7 @@
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
+
 	"settings" : {
 		"heroes" : {
 			"startingStackChances" : [
@@ -17,12 +18,14 @@
 				100
 			]
 		},
+
 		"towns" : {
 			"startingDwellingChances" : [
 				100,
 				100
 			]
 		},
+
 		"combat" : {
 			"areaShotCanTargetEmptyHex" : true,
 			"badLuckChance" : [
@@ -31,17 +34,21 @@
 				6
 			]
 		},
+
 		"creatures" : {
 			"monthPlagueProbability" : 0
 		},
+
 		"pathfinder" : {
 			"useMonolithOneWayUnique" : true,
 			"useMonolithOneWayRandom" : true
 		},
+
 		"spells" : {
 			"dimensionDoorTriggersGuards" : true
 		}
 	},
+
 	"changelog" : {
 		"3.4.5" : [
 			"Update to VCMI 1.8 and migrate deprecated bonuses",
@@ -90,6 +97,7 @@
 			"Update to VCMI 1.3"
 		]
 	},
+
 	"vietnamese" : {
 		"name" : "An's Expansion",
 		"author" : "Vũ Đắc Hoàng Ân",
@@ -118,6 +126,7 @@
 				"Bỏ Resistance"
 			]
 		},
+
 		"translations" : [
 			"translation/vietnamese.json"
 		]

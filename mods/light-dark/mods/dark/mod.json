@@ -6,7 +6,6 @@
 	"contact" : "https://vudachoangan.com",
 	"modType" : "AI",
 	"keepDisabled" : true,
-
 	"conflicts" : [
 		"an-expansion.light-dark.light"
 	],

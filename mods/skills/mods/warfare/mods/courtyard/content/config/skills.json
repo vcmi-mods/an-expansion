@@ -19,6 +19,7 @@
 				}
 			}
 		},
+
 		"basic" : {
 			"effects" : {
 				"potionsExtra" : {
@@ -26,6 +27,7 @@
 				}
 			}
 		},
+
 		"advanced" : {
 			"effects" : {
 				"potionsExtra" : {
@@ -33,6 +35,7 @@
 				}
 			}
 		},
+
 		"expert" : {
 			"effects" : {
 				"potionsExtra" : {

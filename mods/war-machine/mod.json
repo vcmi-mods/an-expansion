@@ -5,7 +5,6 @@
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Creatures",
-
 	"changelog" : {
 		"Ballista" : [
 			"Now has 5 base damage, increases 1 damage per 5 level, cost 1500 gold"
