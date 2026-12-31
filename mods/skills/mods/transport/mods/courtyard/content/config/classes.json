@@ -5,6 +5,7 @@
 			"pathfinding" : 0
 		}
 	},
+
 	"courtyard:philosopher" : {
 		"secondarySkills" : {
 			"logistics" : 0,

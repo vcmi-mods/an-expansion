@@ -1,5 +1,5 @@
 {
-	"name" : "Gold > HOTA — Bulwark",
+	"name" : "Bulwark",
 	"description" : "Compatibility with HotA Bulwark.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
@@ -8,15 +8,20 @@
 	"depends" : [
 		"hota.bulwark"
 	],
+
 	"softDepends" : [
 		"hota.gamebalance.heroes"
 	],
-	"heroes" : [
-		"config/heroes"
-	],
+
 	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng HotA Bulwark",
+		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
 			"translation/vietnamese.json"
 		]
-	}
+	},
+
+	"heroes" : [
+		"config/heroes"
+	]
 }

@@ -7,13 +7,13 @@
 	"modType" : "Skills",
 
 	"depends" : [
-		"hota.heroes"
+		"hota.heroes",
+		"an-expansion.skills.warfare"
 	],
 
 	"vietnamese" : {
-		"name" : "HOTA Heroes",
-		"description" : "Hỗ trợ HOTA Heroes",
-		"author" : "Vũ Đắc Hoàng Ân"
+		"name" : "Tướng HOTA",
+		"description" : "Hỗ trợ bản mở rộng Tướng HotA"
 	},
 
 	"heroes" : [

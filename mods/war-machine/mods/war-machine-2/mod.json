@@ -23,13 +23,13 @@
 		"description" : "Cải thiện chiến cơ 2",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"changelog" : {
-			"Ballista" : [
+			"Pháo" : [
 				"Tăng 1 sát thương mỗi 4 cấp"
 			],
-			"First Aid Tent" : [
+			"Lều sơ cứu" : [
 				"Có thể xóa hiệu ứng bất lợi"
 			],
-			"Ammo Cart" : [
+			"Xe đạn dược" : [
 				"Sát thương nhận vào là 40% máu tối đa từ 1 nguồn sát thương đơn"
 			]
 		}

@@ -23,13 +23,13 @@
 		"description" : "Cải thiện chiến cơ",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"changelog" : {
-			"Ballista" : [
+			"Pháo" : [
 				"Có 5 sát thương gốc, tăng 1 sát thương mỗi 5 cấp, chi phí 1500 vàng"
 			],
-			"First Aid Tent" : [
+			"Lều sơ cứu" : [
 				"Có 150 máu, tăng cho quái 1 máu mỗi 5 cấp"
 			],
-			"Ammo Cart" : [
+			"Xe đạn dược" : [
 				"Có 200 máu và giảm 1 năng lượng hao phí, tăng cho quái 1 tốc mỗi 5 cấp"
 			]
 		}

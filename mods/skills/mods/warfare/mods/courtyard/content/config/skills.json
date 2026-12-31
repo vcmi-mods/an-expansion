@@ -4,11 +4,11 @@
 			"effects" : {
 				"potionsExtra" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "core:enchanted",
+					"subtype" : "enchanted",
+					"val" : 0,
 					"addInfo" : {
 						"spell" : "courtyard:potionSupply"
 					},
-					"val" : 0,
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",

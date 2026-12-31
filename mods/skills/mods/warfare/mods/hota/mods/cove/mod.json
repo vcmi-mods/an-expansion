@@ -1,5 +1,5 @@
 {
-	"name" : "Warfare > HOTA — Cove",
+	"name" : "Cove",
 	"description" : "Compatibility with HotA Cove.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
@@ -9,12 +9,19 @@
 		"hota.cove",
 		"an-expansion.skills.warfare"
 	],
+
 	"softDepends" : [
 		"hota.gamebalance.heroes"
 	],
+
+	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng HotA Cove"
+	},
+
 	"heroes" : [
 		"config/heroes"
 	],
+
 	"heroClasses" : [
 		"config/heroClasses"
 	]

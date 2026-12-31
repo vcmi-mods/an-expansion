@@ -1,30 +1,18 @@
 {
 	"core:christian" : {
-		"skills" : [
-			{
-				"skill" : "leadership",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:rion" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		],
+		},
 
 		"specialty" : {
 			"secondary" : "warfare"
@@ -40,17 +28,11 @@
 	},
 
 	"core:gem" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		],
+		},
 
 		"specialty" : {
 			"secondary" : "warfare"
@@ -66,157 +48,91 @@
 	},
 
 	"core:uland" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:theodorus" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:pyre" : {
-		"skills" : [
-			{
-				"skill" : "logistics",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@1" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:olema" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:vokial" : {
-		"skills" : [
-			{
-				"skill" : "necromancy",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:arlach" : {
-		"skills" : [
-			{
-				"skill" : "offence",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@1" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:gurnisson" : {
-		"skills" : [
-			{
-				"skill" : "offence",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:yog" : {
-		"skills" : [
-			{
-				"skill" : "offence",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:zubin" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:gerwulf" : {
-		"skills" : [
-			{
-				"skill" : "armorer",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:verdish" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
 			}
-		],
+		},
 
 		"specialty" : {
 			"secondary" : "warfare"
@@ -232,30 +148,18 @@
 	},
 
 	"core:ignissa" : {
-		"skills" : [
-			{
-				"skill" : "offence",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@1" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	},
 
 	"core:pasis" : {
-		"skills" : [
-			{
-				"skill" : "offence",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "warfare",
-				"level" : "basic"
+		"skills" : {
+			"modify@1" : {
+				"skill" : "warfare"
 			}
-		]
+		}
 	}
 }

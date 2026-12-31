@@ -7,12 +7,13 @@
 	"modType" : "Skills",
 
 	"depends" : [
-		"hota.interference"
+		"hota.interference",
+		"an-expansion.skills.transport"
 	],
 
 	"vietnamese" : {
 		"name" : "Interference Transport",
-		"description" : "1 số tướng có kĩ năng ban đầu: HOTA Interference và Vận Chuyển",
+		"description" : "1 số tướng có kĩ năng ban đầu: HOTA Interference và Vận Tải",
 		"author" : "Vũ Đắc Hoàng Ân"
 	},
 

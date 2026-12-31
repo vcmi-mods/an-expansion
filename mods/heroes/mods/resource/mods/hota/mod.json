@@ -8,6 +8,7 @@
 	"depends" : [
 		"hota"
 	],
+
 	"changelog" : {
 		"Cove" : [
 			"Earn 250 gold per day"
@@ -19,6 +20,7 @@
 			"Earn 1 gem per day"
 		]
 	},
+
 	"vietnamese" : {
 		"name" : "Tài Nguyên > HOTA",
 		"description" : "Hỗ trợ bản mở rộng HOTA",

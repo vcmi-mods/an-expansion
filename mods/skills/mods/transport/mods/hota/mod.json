@@ -4,13 +4,9 @@
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
-	"modType" : "Compatibility",
-	"depends" : [
-		"hota"
-	],
+	"modType" : "Skills",
 	"vietnamese" : {
-		"name" : "Vận Chuyển > HOTA",
-		"description" : "Hỗ trợ bản mở rộng HOTA",
-		"author" : "Vũ Đắc Hoàng Ân"
+		"name" : "Vận Tải > HOTA",
+		"description" : "Hỗ trợ bản mở rộng HOTA"
 	}
 }

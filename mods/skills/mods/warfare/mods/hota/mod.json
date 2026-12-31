@@ -5,12 +5,8 @@
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Skills",
-	"depends" : [
-		"hota"
-	],
 	"vietnamese" : {
 		"name" : "Khí Tài > HOTA",
-		"description" : "Hỗ trợ bản mở rộng HOTA",
-		"author" : "Vũ Đắc Hoàng Ân"
+		"description" : "Hỗ trợ bản mở rộng HOTA"
 	}
 }

@@ -31,7 +31,7 @@
 		},
 
 		"basic" : {
-			"description" : "{Basic Transport}\n\nIncreases land movement points by {5%}, reduces the base movement cost per tile by {5} and reduces rough-terrain movement penalties by {25%}.",
+			"description" : "{Basic Transport}\n\nIncreases land movement points by {5%}, reduces the base movement cost per tile by {5} and reduces rough-terrain movement penalties by {25}.",
 			"effects" : {
 				"main" : {
 					"val" : 5
@@ -55,7 +55,7 @@
 		},
 
 		"advanced" : {
-			"description" : "{Advanced Transport}\n\nIncreases land movement points by {10%}, reduces the base movement cost per tile by {10} and reduces rough-terrain movement penalties by {50%}.",
+			"description" : "{Advanced Transport}\n\nIncreases land movement points by {10%}, reduces the base movement cost per tile by {10} and reduces rough-terrain movement penalties by {50}.",
 			"effects" : {
 				"main" : {
 					"val" : 10
@@ -79,7 +79,7 @@
 		},
 
 		"expert" : {
-			"description" : "{Expert Transport}\n\nIncreases land movement points by {20%}, reduces the base movement cost per tile by {15} and reduces rough-terrain movement penalties by {75%}.",
+			"description" : "{Expert Transport}\n\nIncreases land movement points by {20%}, reduces the base movement cost per tile by {15} and reduces rough-terrain movement penalties by {75}.",
 			"effects" : {
 				"main" : {
 					"val" : 20

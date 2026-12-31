@@ -1,6 +1,6 @@
 {
-	"name" : "Warfare > HOTA — Cannon",
-	"description" : "Compatibility with HotA Cannon.",
+	"name" : "Cannon",
+	"description" : "Warfare gives hero control of the HotA Cannon. Cannon shot bonus of 1/2/3, inflicts 100%/200%/300% base Damage to creatures. Cannon cannot be dealt more than 40% of their Health as Damage from any single damage source",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
@@ -9,6 +9,11 @@
 		"hota.cannon",
 		"an-expansion.skills.warfare"
 	],
+
+	"vietnamese" : {
+		"name" : "Đại Bác",
+		"description" : "Khí Tài cho phép điều khiển đại bác Hota. Hỏa lực đại bác tương ứng cấp kĩ năng, gây 100%/200%/300% sát thương cơ bản cho quái. Sát thương lớn nhất mỗi lần nhận vào là 40% máu tối đa của đại bác"
+	},
 
 	"skills" : [
 		"config/skills"

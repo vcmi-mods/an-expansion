@@ -18,7 +18,7 @@
 ## Skills
 - More Skills raises the skill limit; other expansions can override the limit.
 - Transport merges Logistics and Pathfinding: +5/10/20% land movement, −5/10/15 base tile cost, and 25/50/75% reduction in rough terrain penalties
-- Warfare merges Artillery, First Aid and Ballistics: Manual machine control, +5/10/15% creature Health with a First Aid Tent, 100/150/200 tent healing power. 50/75/100% chance of double ballista damage, an additional ballista attack at Advanced and Expert. Catapult and HotA cannon (Cannon) shot bonus of 1/2/3. Cannon deals 100%/200%/300% base damage. Standard ballista, tent, catapult, Cannon damage caps are 40% of maximum Health per damage event
+- Warfare merges Artillery, First Aid and Ballistics: Manual machine control, +5/10/15% creature Health with a First Aid Tent, 100/150/200 tent healing power. 50/75/100% chance of double ballista damage, an additional ballista attack at Advanced and Expert. Catapult shot bonus of 1/2/3. Standard ballista, tent, catapult damage caps are 40% of maximum Health per damage event. Compatibility submods can add more bonus
 
 ## Light & Dark
 - Light increases base hero/town/Lookout Tower sight radii

@@ -1,20 +1,27 @@
 {
-	"name" : "Transport > HOTA — Factory",
+	"name" : "Factory",
 	"description" : "Compatibility with HotA Factory.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
-	"modType" : "Compatibility",
+	"modType" : "Skills",
 	"depends" : [
 		"hota.factory",
 		"an-expansion.skills.transport"
 	],
+
 	"softDepends" : [
 		"hota.gamebalance.heroes"
 	],
+
+	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng HotA Factory"
+	},
+
 	"heroes" : [
 		"config/heroes"
 	],
+
 	"heroClasses" : [
 		"config/heroClasses"
 	]

@@ -1,19 +1,28 @@
 {
-	"name" : "Warfare — courtyard compatibility",
+	"name" : "Warfare > Courtyard",
 	"description" : "Migrates obsolete skills and preserves associated mechanics.",
 	"version" : "1.0.0",
-	"author" : "An’s Expansion compatibility contributors",
-	"modType" : "Compatibility",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"modType" : "Skills",
 	"keepDisabled" : true,
 	"depends" : [
 		"courtyard"
 	],
+
+	"vietnamese" : {
+		"name" : "Khí Tài > Courtyard",
+		"description" : "Hỗ trợ bản mở rộng Courtyard",
+		"author" : "Vũ Đắc Hoàng Ân"
+	},
+
 	"heroes" : [
 		"config/heroes.json"
 	],
+
 	"heroClasses" : [
 		"config/classes.json"
 	],
+
 	"skills" : [
 		"config/skills.json"
 	]
