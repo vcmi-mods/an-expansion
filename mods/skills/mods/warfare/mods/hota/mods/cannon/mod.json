@@ -4,11 +4,12 @@
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
-	"modType" : "Compatibility",
+	"modType" : "Skills",
 	"depends" : [
 		"hota.cannon",
 		"an-expansion.skills.warfare"
 	],
+
 	"skills" : [
 		"config/skills"
 	]

@@ -1,0 +1,37 @@
+{
+	"core:firstAid" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 25
+					}
+				}
+			},
+
+			"basic" : {
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 50
+					}
+				}
+			},
+
+			"advanced" : {
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 75
+					}
+				}
+			},
+
+			"expert" : {
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 100
+					}
+				}
+			}
+		}
+	}
+}

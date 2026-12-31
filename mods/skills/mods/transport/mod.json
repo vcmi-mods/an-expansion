@@ -8,7 +8,7 @@
 
 	"vietnamese" : {
 		"name" : "Vận Tải",
-		"description" : "Vận Tải tăng 5%/10%/20% di chuyển trên bộ, giảm 25%/50%/75% chi phí di chuyển trên địa hình xấu, và giảm 5/10/15 chi phí di chuyển cơ bản",
+		"description" : "Vận Tải tăng 5%/10%/20% di chuyển trên bộ, giảm 25%/50%/75% chi phí di chuyển trên địa hình xấu và 5/10/15 chi phí di chuyển cơ bản",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
 			"translation/vietnamese"

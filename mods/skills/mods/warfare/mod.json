@@ -7,7 +7,8 @@
 	"modType" : "Skills",
 
 	"softDepends" : [
-		"hota.gamebalance.heroes"
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.skills.firstaid"
 	],
 
 	"vietnamese" : {
@@ -37,5 +38,9 @@
 
 	"heroes" : [
 		"config/warfare/heroes"
+	],
+
+	"spells" : [
+		"config/warfare/spell"
 	]
 }
