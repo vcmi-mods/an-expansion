@@ -1,8 +1,8 @@
 {
 	"name" : "Transport > Courtyard",
-	"description" : "Migrates obsolete skills and preserves associated mechanics.",
+	"description" : "Migrates obsolete skills and preserves associated mechanics",
 	"version" : "1.0.0",
-	"author" : "Vũ Đắc Hoàng Ân",
+	"author" : "Vũ Đắc Hoàng Ân, An’s Expansion compatibility contributors",
 	"modType" : "Skills",
 	"keepDisabled" : true,
 	"depends" : [

@@ -2,7 +2,7 @@
 	"forge2k:cyb_sunnith2k" : {
 		"skills" : {
 			"modify@2" : {
-				"skill" : "an-expansion.skills.warfare:warfare"
+				"skill" : "warfare"
 			}
 		}
 	}
