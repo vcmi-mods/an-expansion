@@ -57,9 +57,9 @@
 		},
 
 		"expert" : {
-				"damagePowerCannon" : {
-					"val" : 200
-				},
+			"damagePowerCannon" : {
+				"val" : 200
+			},
 
 			"effects" : {
 				"cannonExtra" : {
