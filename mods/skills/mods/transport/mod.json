@@ -5,6 +5,10 @@
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Skills",
+	"softDepends" : [
+		"hota.interference"
+	],
+
 	"vietnamese" : {
 		"name" : "Vận Tải",
 		"description" : "Vận Tải tăng 5%/10%/20% di chuyển trên bộ, giảm 25/50/75 chi phí di chuyển trên địa hình xấu và 5/10/15 chi phí di chuyển cơ bản",

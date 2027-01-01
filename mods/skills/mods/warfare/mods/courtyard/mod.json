@@ -3,8 +3,7 @@
 	"description" : "Migrates obsolete skills and preserves associated mechanics.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
-	"modType" : "Skills",
-	"keepDisabled" : true,
+	"modType" : "Compatibility",
 	"depends" : [
 		"courtyard"
 	],

@@ -1,0 +1,17 @@
+{
+	"the-great-expansion:aery" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "transport"
+			}
+		}
+	},
+
+	"the-great-expansion:amani" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
+			}
+		}
+	}
+}
