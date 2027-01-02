@@ -50,6 +50,9 @@
 	},
 
 	"changelog" : {
+		"3.4.7" : [
+			"Fix compatibility"
+		],
 		"3.4.5" : [
 			"Update to VCMI 1.8 and migrate deprecated bonuses",
 			"Improve optional compatibility with HotA, WoG, HPP, The Great Expansion, Tears of Ashan and other supported mods",
@@ -102,6 +105,9 @@
 		"name" : "An's Expansion",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"changelog" : {
+			"3.4.7" : [
+				"Sửa lỗi tương thích"
+			],
 			"3.4.5" : [
 				"Cập nhật lên VCMI 1.8"
 			],
