@@ -5,6 +5,7 @@
 			"logistics" : 0
 		}
 	},
+
 	"hota.cove:navigator" : {
 		"secondarySkills" : {
 			"pathfinding" : 0,

@@ -15,7 +15,6 @@
 				"main" : {
 					"type" : "STACK_HEALTH",
 					"valueType" : "PERCENT_TO_BASE",
-					"propagator" : "ARMY",
 					"limiters" : [
 						{
 							"type" : "HAS_ANOTHER_BONUS_LIMITER",
@@ -26,59 +25,59 @@
 
 				"firstAid" : {
 					"type" : "SPECIFIC_SPELL_POWER",
-					"subtype" : "spell.firstAid",
+					"subtype" : "firstAid",
 					"valueType" : "BASE_NUMBER"
 				},
 
-				"val2" : {
+				"val1" : {
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"val" : 40,
 					"valueType" : "AT_MOST",
-					"propagator" : "ARMY",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "firstAidTent"
+							"creature" : "firstAidTent",
+							"includeUpgrades" : true
 						}
 					]
 				},
 
 				"ctrl" : {
 					"type" : "MANUAL_CONTROL",
-					"subtype" : "creature.firstAidTent",
+					"subtype" : "firstAidTent",
 					"val" : 100,
-					"valueType" : "BASE_NUMBER"
-				},
-
-				"xtra" : {
-					"type" : "ADDITIONAL_ATTACK",
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "core:ballista"
-						}
-					],
 					"valueType" : "BASE_NUMBER"
 				},
 
 				"artillery" : {
 					"type" : "BONUS_DAMAGE_CHANCE",
-					"subtype" : "creature.ballista",
+					"subtype" : "ballista",
 					"valueType" : "BASE_NUMBER"
 				},
 
-				"val3" : {
+				"val2" : {
 					"type" : "BONUS_DAMAGE_PERCENTAGE",
-					"subtype" : "creature.ballista",
+					"subtype" : "ballista",
 					"val" : 100,
 					"valueType" : "BASE_NUMBER"
 				},
 
-				"val4" : {
+				"val3" : {
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"val" : 40,
 					"valueType" : "AT_MOST",
-					"propagator" : "ARMY",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "ballista",
+							"includeUpgrades" : true
+						}
+					]
+				},
+
+				"xtra" : {
+					"type" : "ADDITIONAL_ATTACK",
+					"valueType" : "BASE_NUMBER",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
@@ -89,40 +88,40 @@
 
 				"ctrl2" : {
 					"type" : "MANUAL_CONTROL",
-					"subtype" : "creature.ballista",
+					"subtype" : "ballista",
 					"val" : 100,
 					"valueType" : "BASE_NUMBER"
 				},
 
 				"ctrl3" : {
 					"type" : "MANUAL_CONTROL",
-					"subtype" : "creature.arrowTower",
+					"subtype" : "arrowTower",
 					"val" : 100,
 					"valueType" : "BASE_NUMBER"
 				},
 
 				"ctrl4" : {
 					"type" : "MANUAL_CONTROL",
-					"subtype" : "creature.catapult",
+					"subtype" : "catapult",
 					"val" : 100,
 					"valueType" : "BASE_NUMBER"
 				},
 
 				"ballistics" : {
 					"type" : "CATAPULT_EXTRA_SHOTS",
-					"subtype" : "spell.catapultShot",
+					"subtype" : "catapultShot",
 					"valueType" : "BASE_NUMBER"
 				},
 
-				"val5" : {
+				"val4" : {
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"val" : 40,
 					"valueType" : "AT_MOST",
-					"propagator" : "ARMY",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "catapult"
+							"creature" : "catapult",
+							"includeUpgrades" : true
 						}
 					]
 				}
@@ -130,7 +129,7 @@
 		},
 
 		"basic" : {
-			"description" : "{Basic Warfare}\n\nBase ANS: manual control of the ballista, First Aid Tent, catapult and arrow towers. With a First Aid Tent, creatures gain {5%} Health. The tent has {100} healing power. The ballista has {50%} chance to deal double damage. Catapult shot bonus: {1}. Damage to the ballista, tent and catapult is capped at {40%} of their maximum Health per damage event. Active compatibility modules may modify machine effects.",
+			"description" : "{Basic Warfare}\n\nManual control of the Ballista, First Aid Tent, Catapult and arrow towers. With a First Aid Tent, creatures gain {5%} Health. The tent has {100} healing power. Ballista has {50%} chance to deal double damage. Catapult shot bonus: {1}. Damage to the ballista, tent and catapult is capped at {40%} of their maximum Health per damage event",
 			"effects" : {
 				"main" : {
 					"val" : 5
@@ -140,12 +139,13 @@
 					"val" : 100
 				},
 
-				"xtra" : {
-					"val" : 0
-				},
-
 				"artillery" : {
 					"val" : 50
+				},
+
+				"xtra" : {
+					"val" : 0,
+					"hidden" : true
 				},
 
 				"ballistics" : {
@@ -162,7 +162,7 @@
 		},
 
 		"advanced" : {
-			"description" : "{Advanced Warfare}\n\nBase ANS: manual control of the ballista, First Aid Tent, catapult and arrow towers. With a First Aid Tent, creatures gain {10%} Health. The tent has {150} healing power. The ballista has {75%} chance to deal double damage and one additional attack. Catapult shot bonus: {2}. Damage to the ballista, tent and catapult is capped at {40%} of their maximum Health per damage event. Active compatibility modules may modify machine effects.",
+			"description" : "{Advanced Warfare}\n\nManual control of the Ballista, First Aid Tent, Catapult and arrow towers. With a First Aid Tent, creatures gain {10%} Health. The tent has {150} healing power. The ballista has {75%} chance to deal double damage and one additional attack. Catapult shot bonus: {2}. Damage to the ballista, tent and catapult is capped at {40%} of their maximum Health per damage event",
 			"effects" : {
 				"main" : {
 					"val" : 10
@@ -172,12 +172,12 @@
 					"val" : 150
 				},
 
-				"xtra" : {
-					"val" : 1
-				},
-
 				"artillery" : {
 					"val" : 75
+				},
+
+				"xtra" : {
+					"val" : 1
 				},
 
 				"ballistics" : {
@@ -194,7 +194,7 @@
 		},
 
 		"expert" : {
-			"description" : "{Expert Warfare}\n\nBase ANS: manual control of the ballista, First Aid Tent, catapult and arrow towers. With a First Aid Tent, creatures gain {15%} Health. The tent has {200} healing power. The ballista has {100%} chance to deal double damage and one additional attack. Catapult shot bonus: {3}. Damage to the ballista, tent and catapult is capped at {40%} of their maximum Health per damage event. Active compatibility modules may modify machine effects.",
+			"description" : "{Expert Warfare}\n\nManual control of the ballista, First Aid Tent, catapult and arrow towers. With a First Aid Tent, creatures gain {15%} Health. The tent has {200} healing power. The ballista has {100%} chance to deal double damage and one additional attack. Catapult shot bonus: {3}. Damage to the ballista, tent and catapult is capped at {40%} of their maximum Health per damage event",
 			"effects" : {
 				"main" : {
 					"val" : 15
@@ -204,12 +204,12 @@
 					"val" : 200
 				},
 
-				"xtra" : {
-					"val" : 1
-				},
-
 				"artillery" : {
 					"val" : 100
+				},
+
+				"xtra" : {
+					"val" : 1
 				},
 
 				"ballistics" : {
@@ -227,44 +227,44 @@
 	},
 
 	"core:artillery" : {
+		"gainChance" : {
+			"might" : 0,
+			"magic" : 0
+		},
+
 		"tags" : {
 			"special" : true,
 			"bannedForWitchHut" : true,
 			"bannedForUniversity" : true,
 			"bannedForScholar" : true
-		},
-
-		"gainChance" : {
-			"might" : 0,
-			"magic" : 0
 		}
 	},
 
 	"core:firstAid" : {
+		"gainChance" : {
+			"might" : 0,
+			"magic" : 0
+		},
+
 		"tags" : {
 			"special" : true,
 			"bannedForWitchHut" : true,
 			"bannedForUniversity" : true,
 			"bannedForScholar" : true
-		},
-
-		"gainChance" : {
-			"might" : 0,
-			"magic" : 0
 		}
 	},
 
 	"core:ballistics" : {
+		"gainChance" : {
+			"might" : 0,
+			"magic" : 0
+		},
+
 		"tags" : {
 			"special" : true,
 			"bannedForWitchHut" : true,
 			"bannedForUniversity" : true,
 			"bannedForScholar" : true
-		},
-
-		"gainChance" : {
-			"might" : 0,
-			"magic" : 0
 		}
 	}
 }

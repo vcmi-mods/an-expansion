@@ -1,0 +1,19 @@
+{
+	"name" : "Transport > The Great Expansion",
+	"description" : "Replaces obsolete starting Logistics and Pathfinding with Transport; preserves other starting skills and specialties",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân, An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"depends" : [
+		"the-great-expansion"
+	],
+
+	"vietnamese" : {
+		"name" : "Vận Tải > The Great Expansion",
+		"description" : "Thay thế Hậu Cần và Tìm Đường bằng Vận Tải, những cái khác giữ nguyên"
+	},
+
+	"heroes" : [
+		"config/heroes.json"
+	]
+}

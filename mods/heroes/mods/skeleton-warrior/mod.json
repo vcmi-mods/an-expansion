@@ -6,7 +6,6 @@
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Creatures",
 	"keepDisabled" : true,
-
 	"depends" : [
 		"wake-of-gods.commanders"
 	],

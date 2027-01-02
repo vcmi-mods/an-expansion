@@ -29,8 +29,8 @@ Tướng 1 số thành có thể tạo tài nguyên:
 - Cải thiện 1 số kĩ năng
 - Gộp Ưng Nhãn vào Học Tập
 - Tướng có thể học 16 kĩ năng
-- Vận Chuyển: Kết hợp Hậu Cần và Tìm Đường
-- Khí Tài: Kết hợp Pháo Binh, Sơ Cứu và Đạn Đạo
+- Vận Tải hợp nhất Hậu Cần và Tìm Đường
+- Khí Tài hợp nhất Pháo Binh, Sơ Cứu và Đạn Đạo: Có thể điều khiển pháo, lều sơ cứu, máy ném đá, tháp canh, đại bác HotA (đại bác). +5%/10%/15% máu của quân khi có lều sơ cứu, lều sơ cứu hồi 100/150/200 máu. Pháo có xác suất 50%/75%/100% sát thương x2, pháo tấn công 1/2/2 lần. Máy ném đá và đại bác tương ứng cấp kĩ năng. Đại bác gây 100%/200%/300% sát thương cơ bản. Sát thương lớn nhất mỗi lần nhận vào là 40% máu tối đa của pháo/ lều sơ cứu/ máy bắn đá/ đại bác. Các bản mở rộng tương thích có thể thêm thuộc tính mới
 
 ## Sáng & Tối
 - Sáng: Tăng tầm nhìn của tướng, thành

@@ -1,5 +1,5 @@
 {
-	"name" : "Resource > HOTA — Factory",
+	"name" : "Factory",
 	"description" : "Compatibility with HotA Factory.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
@@ -8,6 +8,11 @@
 	"depends" : [
 		"hota.factory"
 	],
+
+	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng HotA Factory"
+	},
+
 	"creatures" : [
 		"config/creatures"
 	]

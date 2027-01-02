@@ -3,6 +3,10 @@
 		"levels" : {
 			"base" : {
 				"battleEffects" : {
+					"heal" : {
+						"minValue" : 25
+					},
+
 					"cure" : {
 						"type" : "dispel",
 						"dispelPositive" : false,
@@ -14,15 +18,27 @@
 			},
 
 			"basic" : {
-				"power" : 100
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 50
+					}
+				}
 			},
 
 			"advanced" : {
-				"power" : 150
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 75
+					}
+				}
 			},
 
 			"expert" : {
-				"power" : 200
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 100
+					}
+				}
 			}
 		},
 

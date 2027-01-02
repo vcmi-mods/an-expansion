@@ -1,5 +1,5 @@
 {
-	"name" : "Resource > HOTA — Bulwark",
+	"name" : "Bulwark",
 	"description" : "Compatibility with HotA Bulwark.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
@@ -8,6 +8,11 @@
 	"depends" : [
 		"hota.bulwark"
 	],
+
+	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng HotA Bulwark"
+	},
+
 	"creatures" : [
 		"config/creatures"
 	]

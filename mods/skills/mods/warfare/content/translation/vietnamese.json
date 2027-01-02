@@ -1,1 +1,16 @@
-{}
+{
+	"skill.an-expansion.skills.warfare.warfare.name" : "Khí Tài",
+	"skill.an-expansion.skills.warfare.warfare.description.basic" : "{Khí Tài sơ cấp}\n\nSơ cấp Pháo Binh, Sơ Cứu và Đạn Đạo",
+	"skill.an-expansion.skills.warfare.warfare.description.advanced" : "{Khí Tài trung cấp}\n\nTrung cấp Pháo Binh, Sơ Cứu và Đạn Đạo",
+	"skill.an-expansion.skills.warfare.warfare.description.expert" : "{Khí Tài cao cấp}\n\nCao cấp Pháo Binh, Sơ Cứu và Đạn Đạo",
+	"core.bonus.FIRST_AID.description" : "{Lều Sơ Cứu}\nCó Lều Sơ Cứu",
+  "hero.core.gem.specialty.name" : "Khí Tài",
+  "hero.core.gem.specialty.description" : "Khí Tài tăng thêm máu cho quân khi có lều sơ cứu",
+	"hero.core.gem.specialty.tooltip" : "Nội tại: Khí Tài",
+  "hero.core.rion.specialty.name" : "Khí Tài",
+	"hero.core.rion.specialty.description" : "Khí Tài tăng thêm máu cho quân khi có lều sơ cứu",
+	"hero.core.rion.specialty.tooltip" : "Nội tại: Khí Tài",
+	"hero.core.verdish.specialty.name" : "Khí Tài",
+  "hero.core.verdish.specialty.description" : "Khí Tài tăng thêm máu cho quân khi có lều sơ cứu",
+	"hero.core.verdish.specialty.tooltip" : "Nội tại: Khí Tài"
+}

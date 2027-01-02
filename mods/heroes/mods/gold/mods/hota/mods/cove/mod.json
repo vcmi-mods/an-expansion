@@ -1,5 +1,5 @@
 {
-	"name" : "Gold > HOTA — Cove",
+	"name" : "Cove",
 	"description" : "Compatibility with HotA Cove.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
@@ -8,15 +8,20 @@
 	"depends" : [
 		"hota.cove"
 	],
+
 	"softDepends" : [
 		"hota.gamebalance.heroes"
 	],
-	"heroes" : [
-		"config/heroes"
-	],
+
 	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng HotA Cove",
+		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
 			"translation/vietnamese.json"
 		]
-	}
+	},
+
+	"heroes" : [
+		"config/heroes"
+	]
 }

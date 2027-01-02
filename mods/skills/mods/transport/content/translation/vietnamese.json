@@ -1,1 +1,15 @@
-{}
+{
+	"skill.an-expansion.skills.transport.transport.name" : "Vận Tải",
+	"skill.an-expansion.skills.transport.transport.description.basic" : "{Vận Tải sơ cấp}\n\nTăng 5% di chuyển trên bộ, giảm 25% chi phí di chuyển trên địa hình xấu và 5 chi phí di chuyển cơ bản",
+	"skill.an-expansion.skills.transport.transport.description.advanced" : "{Vận Tải trung cấp}\n\nTăng 10% di chuyển trên bộ, giảm 50% chi phí di chuyển trên địa hình xấu và 10 chi phí di chuyển cơ bản",
+	"skill.an-expansion.skills.transport.transport.description.expert" : "{Vận Tải cao cấp}\n\nTăng 20% di chuyển trên bộ, giảm 75% chi phí di chuyển trên địa hình xấu và 15 chi phí di chuyển cơ bản",
+	"hero.core.dessa.specialty.name" : "Vận Tải",
+	"hero.core.dessa.specialty.description" : "Thêm 5% di chuyển trên bộ mỗi cấp cho Vận Tải",
+	"hero.core.dessa.specialty.tooltip" : "Nội tại: Vận Tải",
+	"hero.core.gunnar.specialty.name" : "Vận Tải",
+	"hero.core.gunnar.specialty.description" : "Thêm 5% di chuyển trên bộ mỗi cấp cho Vận Tải",
+	"hero.core.gunnar.specialty.tooltip" : "Nội tại: Vận Tải",
+	"hero.core.kyrre.specialty.name" : "Vận Tải",
+	"hero.core.kyrre.specialty.description" : "Thêm 5% di chuyển trên bộ mỗi cấp cho Vận Tải",
+	"hero.core.kyrre.specialty.tooltip" : "Nội tại: Vận Tải"
+}

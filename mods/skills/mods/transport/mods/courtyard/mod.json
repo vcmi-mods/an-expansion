@@ -1,0 +1,23 @@
+{
+	"name" : "Transport > Courtyard",
+	"description" : "Migrates obsolete skills and preserves associated mechanics",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân, An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"depends" : [
+		"courtyard"
+	],
+
+	"vietnamese" : {
+		"name" : "Vận Tải > Courtyard",
+		"description" : "Hỗ trợ bản mở rộng Courtyard"
+	},
+
+	"heroes" : [
+		"config/heroes.json"
+	],
+
+	"heroClasses" : [
+		"config/classes.json"
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"courtyard:03lumiere" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "transport"
+			}
+		}
+	},
+
+	"courtyard:04dizheel" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
+			}
+		}
+	},
+
+	"courtyard:14zana" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "transport"
+			}
+		}
+	}
+}

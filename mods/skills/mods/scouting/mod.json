@@ -14,12 +14,16 @@
 		"hota.gamebalance.skills.scouting"
 	],
 
+	"conflicts" : [
+		"hirki-plus-patch.skills.scouting"
+	],
+
 	"vietnamese" : {
 		"name" : "Do Thám",
 		"description" : "Do Thám cho tướng nhìn xa hơn 1/3/5 ô và tăng 1 mithril mỗi ngày",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
-			"translation/scouting/vietnamese"
+			"translation/vietnamese"
 		]
 	},
 

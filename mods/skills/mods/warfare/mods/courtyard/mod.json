@@ -1,0 +1,27 @@
+{
+	"name" : "Warfare > Courtyard",
+	"description" : "Migrates obsolete skills and preserves associated mechanics.",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"modType" : "Compatibility",
+	"depends" : [
+		"courtyard"
+	],
+
+	"vietnamese" : {
+		"name" : "Khí Tài > Courtyard",
+		"description" : "Hỗ trợ bản mở rộng Courtyard"
+	},
+
+	"heroes" : [
+		"config/heroes.json"
+	],
+
+	"heroClasses" : [
+		"config/classes.json"
+	],
+
+	"skills" : [
+		"config/skills.json"
+	]
+}

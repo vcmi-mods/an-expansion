@@ -8,9 +8,9 @@
 	"depends" : [
 		"hota"
 	],
+
 	"vietnamese" : {
-		"name" : "Vận Chuyển > HOTA",
-		"description" : "Hỗ trợ bản mở rộng HOTA",
-		"author" : "Vũ Đắc Hoàng Ân"
+		"name" : "Vận Tải > HOTA",
+		"description" : "Hỗ trợ bản mở rộng HOTA"
 	}
 }

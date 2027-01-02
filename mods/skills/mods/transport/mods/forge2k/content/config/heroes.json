@@ -1,0 +1,25 @@
+{
+	"forge2k:cyb_flamius2k" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "transport"
+			}
+		}
+	},
+
+	"forge2k:cyb_jules2k" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
+			}
+		}
+	},
+
+	"forge2k:cyb_sprinter2k" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
+			}
+		}
+	}
+}

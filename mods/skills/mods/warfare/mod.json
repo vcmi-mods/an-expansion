@@ -5,9 +5,14 @@
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Skills",
+	"conflicts" : [
+		"hirki-plus-patch.new ranged.skills.artillery",
+		"tears-of-ashan"
+	],
 
 	"softDepends" : [
-		"hota.gamebalance.heroes"
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.skills.firstaid"
 	],
 
 	"vietnamese" : {
@@ -15,7 +20,7 @@
 		"description" : "Khí Tài kết hợp Pháo Binh, Sơ Cứu và Đạn Đạo",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
-			"translation/warfare/vietnamese"
+			"translation/vietnamese"
 		]
 	},
 
@@ -37,5 +42,9 @@
 
 	"heroes" : [
 		"config/warfare/heroes"
+	],
+
+	"spells" : [
+		"config/warfare/spell"
 	]
 }

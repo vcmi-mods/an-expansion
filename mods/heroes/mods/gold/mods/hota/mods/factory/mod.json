@@ -1,5 +1,5 @@
 {
-	"name" : "Gold > HOTA — Factory",
+	"name" : "Factory",
 	"description" : "Compatibility with HotA Factory.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
@@ -8,15 +8,20 @@
 	"depends" : [
 		"hota.factory"
 	],
+
 	"softDepends" : [
 		"hota.gamebalance.heroes"
 	],
-	"heroes" : [
-		"config/heroes"
-	],
+
 	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng HotA Factory",
+		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
 			"translation/vietnamese.json"
 		]
-	}
+	},
+
+	"heroes" : [
+		"config/heroes"
+	]
 }

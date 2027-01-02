@@ -1,20 +1,15 @@
 {
 	"core:kyrre" : {
-		"skills" : [
-			{
-				"skill" : "archery",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "transport",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
 			}
-		],
+		},
 
 		"specialty" : {
 			"secondary" : "transport"
 		},
+
 		"texts" : {
 			"specialty" : {
 				"name" : "Transport",
@@ -25,35 +20,24 @@
 	},
 
 	"core:clancy" : {
-		"skills" : [
-			{
-				"skill" : "transport",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "resistance",
-				"level" : "basic"
+		"skills" : {
+			"modify@1" : {
+				"skill" : "transport"
 			}
-		]
+		}
 	},
 
 	"core:gunnar" : {
-		"skills" : [
-			{
-				"skill" : "transport",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "tactics",
-				"level" : "basic"
+		"skills" : {
+			"modify@1" : {
+				"skill" : "transport"
 			}
-		],
+		},
 
 		"specialty" : {
 			"secondary" : "transport"
 		},
+
 		"texts" : {
 			"specialty" : {
 				"name" : "Transport",
@@ -64,35 +48,24 @@
 	},
 
 	"core:gretchin" : {
-		"skills" : [
-			{
-				"skill" : "offence",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "transport",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
 			}
-		]
+		}
 	},
 
 	"core:dessa" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "transport",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
 			}
-		],
+		},
 
 		"specialty" : {
 			"secondary" : "transport"
 		},
+
 		"texts" : {
 			"specialty" : {
 				"name" : "Transport",
@@ -103,44 +76,26 @@
 	},
 
 	"core:korbac" : {
-		"skills" : [
-			{
-				"skill" : "armorer",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "transport",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
 			}
-		]
+		}
 	},
 
 	"core:monere" : {
-		"skills" : [
-			{
-				"skill" : "transport",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "offence",
-				"level" : "basic"
+		"skills" : {
+			"modify@1" : {
+				"skill" : "transport"
 			}
-		]
+		}
 	},
 
 	"core:pyre" : {
-		"skills" : [
-			{
-				"skill" : "transport",
-				"level" : "basic"
-			},
-
-			{
-				"skill" : "artillery",
-				"level" : "basic"
+		"skills" : {
+			"modify@2" : {
+				"skill" : "transport"
 			}
-		]
+		}
 	}
 }

@@ -1,18 +1,17 @@
 {
 	"name" : "Gold Tower Arrow",
-	"description" : "Support Gold Tower Arrow (WoG)",
+	"description" : "With Gold Tower Arrow (WoG), Arrow towers can shoot 3/4/5 times",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
-	"modType" : "Skills",
-
+	"modType" : "Compatibility",
 	"depends" : [
 		"wake-of-gods.artifacts"
 	],
 
 	"vietnamese" : {
 		"name" : "Gold Tower Arrow",
-		"description" : "Hỗ trợ Gold Tower Arrow (WoG)",
+		"description" : "Với Gold Tower Arrow (WoG), tháp canh có thể bắn 3/4/5 lần",
 		"author" : "Vũ Đắc Hoàng Ân"
 	},
 

@@ -1,0 +1,24 @@
+{
+	"name" : "Transport > Tears of Ashan",
+	"description" : "Support Tears of Ashan mod",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"contact" : "https://vudachoangan.com",
+	"modType" : "Compatibility",
+	"depends" : [
+		"tears-of-ashan"
+	],
+
+	"vietnamese" : {
+		"name" : "Vận Tải > Tears of Ashan",
+		"description" : "Hỗ trợ bản mở rộng Tears of Ashan"
+	},
+
+	"heroes" : [
+		"config/heroes.json"
+	],
+
+	"heroClasses" : [
+		"config/classes.json"
+	]
+}

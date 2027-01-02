@@ -1,5 +1,0 @@
-{
-	"skill.core.sorcery.description.basic": "{Basic Sorcery}\n\nAdds {10%} spell damage in combat, {1} Spell Power and {10%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect.",
-	"skill.core.sorcery.description.advanced": "{Advanced Sorcery}\n\nAdds {20%} spell damage in combat, {2} Spell Power and {20%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect.",
-	"skill.core.sorcery.description.expert": "{Expert Sorcery}\n\nAdds {30%} spell damage in combat, {3} Spell Power and {30%} Spell Power in combat. Sorcery specialists scale the percentage Spell Power effect."
-}

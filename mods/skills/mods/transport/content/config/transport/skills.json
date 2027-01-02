@@ -18,31 +18,31 @@
 					"valueType" : "PERCENT_TO_BASE"
 				},
 
-				"xtra" : {
-					"type" : "BASE_TILE_MOVEMENT_COST",
+				"timDuong" : {
+					"type" : "ROUGH_TERRAIN_DISCOUNT",
 					"valueType" : "BASE_NUMBER"
 				},
 
-				"pathfinding" : {
-					"type" : "ROUGH_TERRAIN_DISCOUNT",
+				"them" : {
+					"type" : "BASE_TILE_MOVEMENT_COST",
 					"valueType" : "BASE_NUMBER"
 				}
 			}
 		},
 
 		"basic" : {
-			"description" : "{Basic Transport}\n\nIncreases land movement points by {5%}, reduces the base movement cost per tile by {5} and reduces rough-terrain movement penalties by {25%}.",
+			"description" : "{Basic Transport}\n\nIncreases land movement points by {5%}, reduces the base movement cost per tile by {5} and reduces rough-terrain movement penalties by {25}.",
 			"effects" : {
 				"main" : {
 					"val" : 5
 				},
 
-				"xtra" : {
-					"val" : -5
+				"timDuong" : {
+					"val" : 25
 				},
 
-				"pathfinding" : {
-					"val" : 25
+				"them" : {
+					"val" : -5
 				}
 			},
 
@@ -55,18 +55,18 @@
 		},
 
 		"advanced" : {
-			"description" : "{Advanced Transport}\n\nIncreases land movement points by {10%}, reduces the base movement cost per tile by {10} and reduces rough-terrain movement penalties by {50%}.",
+			"description" : "{Advanced Transport}\n\nIncreases land movement points by {10%}, reduces the base movement cost per tile by {10} and reduces rough-terrain movement penalties by {50}.",
 			"effects" : {
 				"main" : {
 					"val" : 10
 				},
 
-				"xtra" : {
-					"val" : -10
+				"timDuong" : {
+					"val" : 50
 				},
 
-				"pathfinding" : {
-					"val" : 50
+				"them" : {
+					"val" : -10
 				}
 			},
 
@@ -79,18 +79,18 @@
 		},
 
 		"expert" : {
-			"description" : "{Expert Transport}\n\nIncreases land movement points by {20%}, reduces the base movement cost per tile by {15} and reduces rough-terrain movement penalties by {75%}.",
+			"description" : "{Expert Transport}\n\nIncreases land movement points by {20%}, reduces the base movement cost per tile by {15} and reduces rough-terrain movement penalties by {75}.",
 			"effects" : {
 				"main" : {
 					"val" : 20
 				},
 
-				"xtra" : {
-					"val" : -15
+				"timDuong" : {
+					"val" : 75
 				},
 
-				"pathfinding" : {
-					"val" : 75
+				"them" : {
+					"val" : -15
 				}
 			},
 
@@ -104,30 +104,30 @@
 	},
 
 	"core:pathfinding" : {
+		"gainChance" : {
+			"might" : 0,
+			"magic" : 0
+		},
+
 		"tags" : {
 			"special" : true,
 			"bannedForWitchHut" : true,
 			"bannedForUniversity" : true,
 			"bannedForScholar" : true
-		},
-
-		"gainChance" : {
-			"might" : 0,
-			"magic" : 0
 		}
 	},
 
 	"core:logistics" : {
+		"gainChance" : {
+			"might" : 0,
+			"magic" : 0
+		},
+
 		"tags" : {
 			"special" : true,
 			"bannedForWitchHut" : true,
 			"bannedForUniversity" : true,
 			"bannedForScholar" : true
-		},
-
-		"gainChance" : {
-			"might" : 0,
-			"magic" : 0
 		}
 	}
 }

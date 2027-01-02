@@ -1,0 +1,21 @@
+{
+	"name" : "HOTA Heroes",
+	"description" : "Support HOTA Heroes",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân",
+	"contact" : "https://vudachoangan.com",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.heroes",
+		"an-expansion.skills.warfare"
+	],
+
+	"vietnamese" : {
+		"name" : "Tướng HOTA",
+		"description" : "Hỗ trợ bản mở rộng Tướng HotA"
+	},
+
+	"heroes" : [
+		"config/hota-heroes"
+	]
+}

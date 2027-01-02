@@ -1,0 +1,23 @@
+{
+	"name" : "Tears of Ashan / dwarven-bulwark",
+	"description" : "Preserves Tears of Ashan mechanics while integrating An’s Expansion merged skills",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân, An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"depends" : [
+		"tears-of-ashan.toa-dwarven-bulwark",
+		"an-expansion.skills.transport"
+	],
+
+	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng Tears of Ashan Crownwork"
+	},
+
+	"heroes" : [
+		"config/heroes.json"
+	],
+
+	"heroClasses" : [
+		"config/classes.json"
+	]
+}

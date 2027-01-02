@@ -1,0 +1,18 @@
+{
+	"name" : "Tides of War Heroes",
+	"description" : "Migrates obsolete skills and preserves associated mechanics",
+	"version" : "1.0.0",
+	"author" : "Vũ Đắc Hoàng Ân, An’s Expansion compatibility contributors",
+	"modType" : "Compatibility",
+	"depends" : [
+		"tides-of-war.heroes"
+	],
+
+	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng Tides of War Heroes"
+	},
+
+	"heroes" : [
+		"config/heroes.json"
+	]
+}

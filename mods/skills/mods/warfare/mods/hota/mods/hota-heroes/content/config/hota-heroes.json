@@ -1,0 +1,25 @@
+{
+	"hota.heroes:ranloo" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
+			}
+		}
+	},
+
+	"hota.heroes:gruezak" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
+			}
+		}
+	},
+
+	"hota.heroes:areshrak" : {
+		"skills" : {
+			"modify@2" : {
+				"skill" : "warfare"
+			}
+		}
+	}
+}

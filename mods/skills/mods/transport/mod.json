@@ -1,17 +1,20 @@
 {
 	"name" : "Transport",
-	"description" : "Transport combines Logistics and Pathfinding",
+	"description" : "Transport +5%/10%/20% land movement, 25/50/75 reduction in rough terrain penalties, and −5/10/15 base tile cost",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Skills",
+	"softDepends" : [
+		"hota.interference"
+	],
 
 	"vietnamese" : {
-		"name" : "Vận Chuyển",
-		"description" : "Vận Chuyển kết hợp Hậu Cần và Tìm Đường",
+		"name" : "Vận Tải",
+		"description" : "Vận Tải tăng 5%/10%/20% di chuyển trên bộ, giảm 25/50/75 chi phí di chuyển trên địa hình xấu và 5/10/15 chi phí di chuyển cơ bản",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"translations" : [
-			"translation/transport/vietnamese"
+			"translation/vietnamese"
 		]
 	},
 

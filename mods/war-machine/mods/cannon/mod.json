@@ -5,7 +5,6 @@
 	"author" : "Vũ Đắc Hoàng Ân",
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Creatures",
-
 	"depends" : [
 		"hota.cannon"
 	],
@@ -16,9 +15,8 @@
 	],
 
 	"vietnamese" : {
-		"name" : "Chiến Cơ: Cannon",
-		"description" : "Hota Cannon giá 2000 vàng",
-		"author" : "Vũ Đắc Hoàng Ân"
+		"name" : "Chiến Cơ: Đại Bác",
+		"description" : "Đại bác HotA giá 2000 vàng"
 	},
 
 	"creatures" : [

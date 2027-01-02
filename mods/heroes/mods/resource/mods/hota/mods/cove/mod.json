@@ -1,5 +1,5 @@
 {
-	"name" : "Resource > HOTA — Cove",
+	"name" : "Cove",
 	"description" : "Compatibility with HotA Cove.",
 	"version" : "1.0.0",
 	"author" : "Vũ Đắc Hoàng Ân",
@@ -8,6 +8,11 @@
 	"depends" : [
 		"hota.cove"
 	],
+
+	"vietnamese" : {
+		"description" : "Hỗ trợ bản mở rộng HotA Cove"
+	},
+
 	"creatures" : [
 		"config/creatures"
 	]

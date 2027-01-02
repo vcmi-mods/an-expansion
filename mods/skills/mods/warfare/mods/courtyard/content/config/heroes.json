@@ -1,0 +1,17 @@
+{
+	"courtyard:01caballe" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "warfare"
+			}
+		}
+	},
+
+	"courtyard:08audred" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "warfare"
+			}
+		}
+	}
+}

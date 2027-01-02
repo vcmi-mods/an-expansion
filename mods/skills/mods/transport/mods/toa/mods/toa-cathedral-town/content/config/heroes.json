@@ -1,0 +1,36 @@
+{
+	"tears-of-ashan.toa-cathedral-town:07rosalie" : {
+		"skills" : [
+			{
+				"skill" : "scouting",
+				"level" : "basic"
+			},
+			{
+				"skill" : "transport",
+				"level" : "basic"
+			}
+		]
+	},
+
+	"tears-of-ashan.toa-cathedral-town:05elisabeth" : {
+		"skills" : [
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			},
+			{
+				"skill" : "transport",
+				"level" : "basic"
+			}
+		]
+	},
+
+	"tears-of-ashan.toa-cathedral-town:09melisande" : {
+		"skills" : [
+			{
+				"skill" : "transport",
+				"level" : "basic"
+			}
+		]
+	}
+}
