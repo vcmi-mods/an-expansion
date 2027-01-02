@@ -1,0 +1,9 @@
+{
+	"core:torosar" : {
+		"skills" : {
+			"modify@1" : {
+				"skill" : "warfare"
+			}
+		}
+	}
+}

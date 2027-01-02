@@ -1,8 +1,8 @@
 # An's expansion mod
 
-Đọc [mô tả](description.md).
+Đọc [mô tả](description/vietnamese.md).
 
-Read [description](description.md).
+Read [description](description/english.md).
 
 Liên hệ: https://vudachoangan.com/
 
