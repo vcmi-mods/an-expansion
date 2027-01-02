@@ -1,0 +1,39 @@
+{
+	"tears-of-ashan.toa-sanctuary-town:01changbo" : {
+		"skills" : [
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			},
+			{
+				"skill" : "transport",
+				"level" : "basic"
+			}
+		]
+	},
+
+	"tears-of-ashan.toa-sanctuary-town:04tsuan" : {
+		"skills" : [
+			{
+				"skill" : "transport",
+				"level" : "basic"
+			},
+			{
+				"skill" : "estates",
+				"level" : "basic"
+			}
+		],
+
+		"specialty" : {
+			"secondary" : "transport"
+		},
+
+		"texts" : {
+			"specialty" : {
+				"name" : "Transport",
+				"tooltip" : "Secondary skill bonus: Transport",
+				"description" : "Increases the land movement-point bonus from Transport by 5% per hero level"
+			}
+		}
+	}
+}
