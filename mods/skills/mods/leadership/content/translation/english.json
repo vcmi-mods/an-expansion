@@ -1,5 +1,5 @@
 {
-	"skill.core.leadership.description.basic" : "{Basic Leadership}\nIncreases morale by 1, 150 land movement per day and casts Mirth permanently",
 	"skill.core.leadership.description.advanced" : "{Advanced Leadership}\nIncreases morale by 2, 250 land movement per day and casts Mirth permanently",
+	"skill.core.leadership.description.basic" : "{Basic Leadership}\nIncreases morale by 1, 150 land movement per day and casts Mirth permanently",
 	"skill.core.leadership.description.expert" : "{Expert Leadership}\nIncreases morale by 3, 400 land movement per day and casts Mirth permanently"
 }
